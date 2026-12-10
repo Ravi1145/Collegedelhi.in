@@ -1,0 +1,212 @@
+{
+  "slug": "class-10-general-olympiad",
+  "class": 10,
+  "track": "General + Olympiad",
+  "title": "Class 10 General & Stream-Decision Roadmap",
+  "tagline": "Still undecided in a board year — here is how to score well and choose properly, in that order",
+  "forWhom": "Class 10 students who have not settled on a stream. That is a normal position, and this year gives you both the marks and the information to decide with.",
+  "duration": "1 year, ending with boards and the Class 11 stream choice",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "NTSE / State Olympiad",
+    "IMO",
+    "NSO",
+    "Board exam"
+  ],
+  "subjects": {
+    "core": [
+      "Mathematics (Part 1 & 2)",
+      "Science (Part 1 & 2)",
+      "Social Science",
+      "English"
+    ],
+    "optional": [
+      "Information Technology",
+      "Fine Arts",
+      "A third language"
+    ],
+    "boardNote": "Class 10 is a board year on every board. Science stays one combined subject and Maths one paper — the split into Physics, Chemistry and Biology happens only in Class 11. The percentage scored here can decide your Class 11 stream and school, so it is not a formality. Since no stream is chosen yet, treat every subject as load-bearing — the board percentage is what buys you a choice at Class 11 stream admission rather than whatever seat is left."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 30
+    },
+    {
+      "subject": "Science",
+      "percent": 25
+    },
+    {
+      "subject": "Social Science",
+      "percent": 25
+    },
+    {
+      "subject": "English",
+      "percent": 20
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Linear Equations, Chemical Reactions, Life Processes, Development. Board syllabus starts immediately.",
+      "prep": "Do not specialise yet. Keep all four subjects strong — a high percentage is what keeps every stream open at admission time.",
+      "milestone": "No subject sitting below your average; the weak one identified and worked on."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Quadratic Equations, Acids and Bases, Control and Coordination, Nationalism in India. First unit tests.",
+      "prep": "Attempt one Maths and one Science olympiad. Also notice which subject you revise without dreading it — that observation is real data.",
+      "milestone": "Two olympiads attempted, with an honest note on which felt engaging."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Statistics, Carbon Compounds, Heredity, Money and Credit. Prelims approach.",
+      "prep": "Now do the actual research: talk to people working in two or three fields you are curious about. Ask what a normal Tuesday looks like, not what the salary is.",
+      "milestone": "A written shortlist of two streams with reasons, not one chosen by elimination."
+    },
+    {
+      "period": "Jan–Mar (boards)",
+      "school": "Board exams, usually late February to March.",
+      "prep": "Boards first. The results gap is when you finalise the Class 11 stream and school shortlist — build it before results, so the decision is not made in panic.",
+      "milestone": "Boards written and a considered Class 11 stream and school shortlist ready."
+    }
+  ],
+  "exams": [
+    {
+      "name": "Board exam (CBSE / state board Class 10)",
+      "when": "Usually late February–March",
+      "months": [
+        2,
+        3
+      ],
+      "eligibility": "Regular Class 10 candidate.",
+      "why": "The percentage can decide your school and, in many schools, which section you get.",
+      "href": "/exams"
+    },
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "months": [
+        11,
+        12
+      ],
+      "eligibility": "Class 10 in most states. Check the current notification for your state.",
+      "why": "Scholarship plus a real benchmark — and it runs on Class 9–10 syllabus, so it overlaps with board preparation.",
+      "href": "/exams"
+    },
+    {
+      "name": "IMO / NSO",
+      "when": "Usually November–December",
+      "months": [
+        11,
+        12
+      ],
+      "eligibility": "School-level participation.",
+      "why": "Two low-cost experiments that tell you something real about what you enjoy.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "PCM → B.Tech. Still fully open."
+    },
+    {
+      "role": "Doctor",
+      "salary": "₹6–12 LPA after internship",
+      "path": "PCB → NEET → MBBS. Also fully open."
+    },
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "Commerce → CA Foundation."
+    },
+    {
+      "role": "Lawyer",
+      "salary": "₹5–15 LPA at entry",
+      "path": "Any stream → CLAT → five-year BA LLB."
+    },
+    {
+      "role": "Designer",
+      "salary": "₹4–10 LPA at entry",
+      "path": "Any stream → NID or NIFT → B.Des. Portfolio matters more than stream."
+    },
+    {
+      "role": "Civil Servant",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "Any graduation → UPSC. Stream is irrelevant to eligibility."
+    }
+  ],
+  "dos": [
+    "Score well across all four subjects — the percentage is what buys you a choice at admission.",
+    "Attempt one Maths and one Science olympiad as cheap experiments.",
+    "Ask working people what a normal day looks like, not what they earn.",
+    "Shortlist two streams by December, not one by elimination.",
+    "Build the Class 11 stream and school shortlist before results are declared."
+  ],
+  "donts": [
+    "Do not let a relative decide your stream for you in a five-minute conversation.",
+    "Do not pick a stream by which subject feels easiest right now.",
+    "Do not neglect English — it is weighted heavily in law, design and management entrances.",
+    "Do not join coaching for a goal you have not chosen.",
+    "Do not treat 'undecided' as failure. It is the honest position in Class 10."
+  ],
+  "mistakes": [
+    "Choosing Science by default, then switching in Class 11 and losing a year.",
+    "Deciding on the day of Class 11 admission, with no research behind it.",
+    "Letting one weak subject drag the percentage below the cutoff of the college you wanted.",
+    "Ignoring Arts entirely without knowing that law, design and civil services run through it.",
+    "Missing a counselling round and taking whatever seat is left."
+  ],
+  "faqs": [
+    {
+      "question": "Is it bad to be undecided in Class 10?",
+      "answer": "No. The honest position in Class 10 is uncertainty — you have not seen Accountancy, Economics or Psychology yet. What matters is deciding by December with some research behind it."
+    },
+    {
+      "question": "Which stream keeps the most options open?",
+      "answer": "PCM and Commerce with Maths keep the most doors open on paper. But an unhappy student in PCM has fewer real options than a committed student in Arts. Fit beats theoretical breadth."
+    },
+    {
+      "question": "How do I actually choose?",
+      "answer": "Three things: which subjects you revise without dread, what people in that field say a normal working day is like, and what the entrance path demands. Aptitude tests are a weak fourth."
+    },
+    {
+      "question": "Can I switch streams in Class 11?",
+      "answer": "Usually only before the Class 11 final exams, and you lose a term of foundation. It is recoverable but expensive — which is why December of Class 10 is the right time to decide."
+    },
+    {
+      "question": "Does Arts limit my career?",
+      "answer": "No. Law, civil services, design, psychology, media and policy all run through it. What limits careers is choosing any stream without a plan."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "Lady Shri Ram College (LSR)",
+      "href": "/colleges/lsr-delhi",
+      "note": "Women's college with strong arts, commerce and economics programmes. Admission through CUET UG."
+    },
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    },
+    {
+      "name": "School of Planning and Architecture (SPA) Delhi",
+      "href": "/colleges/school-of-planning-and-architecture-new-delhi",
+      "note": "Architecture and planning route. Admission through JEE Main Paper 2."
+    }
+  ]
+}

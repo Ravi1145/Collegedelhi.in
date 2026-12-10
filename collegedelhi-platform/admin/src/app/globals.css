@@ -1,0 +1,11 @@
+@import "tailwindcss";
+:root { --bg:#f6f7fb; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --brand:#4338ca; }
+body { background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; }
+.input { width:100%; border:1px solid var(--line); border-radius:8px; padding:8px 10px; background:#fff; font-size:14px; }
+.input:focus { outline:2px solid #c7d2fe; border-color:var(--brand); }
+.btn { border-radius:8px; padding:8px 14px; font-size:14px; font-weight:600; background:var(--brand); color:#fff; cursor:pointer; }
+.btn:disabled { opacity:.5; cursor:default; }
+.btn-ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+.btn-danger { background:#b91c1c; }
+.label { display:block; font-size:12px; font-weight:600; color:var(--muted); margin-bottom:4px; }

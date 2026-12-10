@@ -1,0 +1,232 @@
+{
+  "slug": "class-12-pcmb",
+  "class": 12,
+  "track": "PCMB",
+  "title": "Class 12 PCMB Roadmap",
+  "tagline": "Five subjects, two exam tracks, one calendar — this year is about choosing, not carrying both",
+  "forWhom": "Class 12 PCMB students. The honest advice for this year is to commit to one primary track. Carrying both to the end usually produces two scores too low to use.",
+  "duration": "1 year, ending with boards plus whichever entrances you commit to",
+  "difficulty": "Very High",
+  "examFocus": [
+    "NEET UG",
+    "JEE Main",
+    "CUET"
+  ],
+  "subjects": {
+    "core": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Biology",
+      "English"
+    ],
+    "optional": [
+      "Physical Education (usually the only room left)"
+    ],
+    "boardNote": "Biology on top of Maths makes the Class 12 PCMB timetable the heaviest of any combination. Confirm your practical schedule early — clashes between Biology and Maths practicals are common and schools resolve them late."
+  },
+  "studyMix": [
+    {
+      "subject": "Biology",
+      "percent": 26
+    },
+    {
+      "subject": "Chemistry",
+      "percent": 24
+    },
+    {
+      "subject": "Physics",
+      "percent": 22
+    },
+    {
+      "subject": "Mathematics",
+      "percent": 20
+    },
+    {
+      "subject": "English",
+      "percent": 8
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Electrostatics, Solid State, Solutions, Matrices, Reproduction. Registration windows open for JEE Main and NEET.",
+      "prep": "Commit to a primary track now if you have not already. Register only for the exams you will genuinely prepare for — eligibility is not a reason to attempt.",
+      "milestone": "A written primary track and a deliberately short list of registered exams."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Magnetism, Electrochemistry, Integrals, Genetics and Evolution, Human Health and Disease. Prelims approach.",
+      "prep": "Chemistry is shared across both tracks and carries double value — protect its hours first. Two mocks a week in the primary track.",
+      "milestone": "Chemistry ahead of schedule in both syllabi; primary-track mock scores rising."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Optics, p-block and d-block, Vectors and 3D, Biotechnology and Ecology. Board practicals and prelims.",
+      "prep": "Complete every syllabus you are still carrying by December. With five subjects there is no slack at all in January.",
+      "milestone": "All carried syllabi complete; revision-only phase begins."
+    },
+    {
+      "period": "Jan (JEE Session 1)",
+      "school": "Prelims and board revision.",
+      "prep": "If JEE is in your plan, Session 1 usually falls here. If Biology is the primary track, hold one NEET mock a week so stamina does not decay.",
+      "milestone": "Primary-track momentum maintained through the board-revision squeeze."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March, with the heaviest paper load of any stream.",
+      "prep": "Boards first. Five subjects means the board window itself is longer — check the timetable in December and plan the gaps.",
+      "milestone": "All board papers written, including both Biology papers and Maths."
+    },
+    {
+      "period": "Apr (JEE Session 2)",
+      "school": "Board practicals wrap up.",
+      "prep": "JEE Main Session 2 falls here, and NEET is weeks away. This is the fortnight that punishes anyone still carrying two full tracks.",
+      "milestone": "Chosen April entrances attempted without sacrificing NEET preparation."
+    },
+    {
+      "period": "May (NEET)",
+      "school": "Exam month.",
+      "prep": "NEET is usually early May. If NEET is the primary track, the whole of April should have pointed here.",
+      "milestone": "NEET attempted with at least fifteen full mocks behind it."
+    },
+    {
+      "period": "Jun–Aug (counselling)",
+      "school": "Results and admission.",
+      "prep": "NEET counselling and JoSAA both run in this window with different portals and deadlines. Track them on one calendar.",
+      "milestone": "Documents assembled and every relevant counselling round registered on time."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NEET UG",
+      "when": "Usually early May",
+      "months": [
+        5
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry and Biology; minimum age 17 by 31 December of the admission year.",
+      "why": "The only entrance for MBBS, BDS, BAMS and veterinary courses.",
+      "href": "/exams"
+    },
+    {
+      "name": "JEE Main",
+      "when": "Two sessions, typically January and April",
+      "months": [
+        1,
+        4
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry and Maths.",
+      "why": "Gateway to NITs and IIITs and the qualifier for JEE Advanced.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Central university B.Sc programmes — a genuine option if neither primary entrance lands.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Doctor (MBBS)",
+      "salary": "₹6–12 LPA after internship",
+      "path": "NEET → MBBS → NEET PG."
+    },
+    {
+      "role": "Software Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "JEE Main → B.Tech CSE."
+    },
+    {
+      "role": "Biomedical Engineer",
+      "salary": "₹4–9 LPA at entry",
+      "path": "B.Tech Biomedical — the one branch where PCMB genuinely pays off."
+    },
+    {
+      "role": "Bioinformatics / Computational Biology",
+      "salary": "₹4–10 LPA at entry",
+      "path": "B.Sc or B.Tech → M.Sc. Uses both Maths and Biology."
+    },
+    {
+      "role": "Pharmacist",
+      "salary": "₹3–7 LPA at entry",
+      "path": "PCB → B.Pharm via the relevant entrance route."
+    },
+    {
+      "role": "Research Scientist",
+      "salary": "₹5–10 LPA at entry",
+      "path": "B.Sc or IISER via IAT → M.Sc → PhD."
+    }
+  ],
+  "dos": [
+    "Commit to one primary track by April. Carrying both to May rarely ends well.",
+    "Protect Chemistry hours — it is the only subject that pays into both tracks.",
+    "Check the board practical timetable in December; PCMB clashes are common and resolved late.",
+    "Register only for exams you will actually prepare for.",
+    "Track all three counselling processes on one calendar — they use different portals and deadlines."
+  ],
+  "donts": [
+    "Do not attempt every entrance because you are eligible for it.",
+    "Do not let the secondary track quietly eat the primary track's revision time.",
+    "Do not carry any syllabus into January. With five subjects there is no recovery room.",
+    "Do not skip practicals in either stream; both count towards the aggregate.",
+    "Do not treat dropping the secondary track as failure — in April it is usually the correct call."
+  ],
+  "mistakes": [
+    "Splitting April between JEE Main Session 2 and NEET preparation and preparing properly for neither.",
+    "Finishing Class 12 with a JEE and a NEET score, both too low to convert.",
+    "Discovering a Biology and Maths practical clash in February.",
+    "Neglecting Chemistry, the one subject that would have helped in both papers.",
+    "Refusing to consolidate out of sunk cost after two years of carrying five subjects."
+  ],
+  "faqs": [
+    {
+      "question": "Should I still be carrying both tracks in Class 12?",
+      "answer": "Usually not. By April you should have one primary target. Students who split April between two entrance calendars typically underperform in both."
+    },
+    {
+      "question": "Should I prepare for both JEE and NEET?",
+      "answer": "Only if both are genuinely realistic. Carrying two full tracks through the final months is the most common reason PCMB students underperform in both. Decide by the end of Class 11 which one leads and treat the other as a backup."
+    },
+    {
+      "question": "Is PCMB an advantage in admissions?",
+      "answer": "Only for a few programmes such as biomedical engineering and bioinformatics. For most seats you are assessed on the entrance score, and depth beats breadth there."
+    },
+    {
+      "question": "Can I drop a subject in Class 12?",
+      "answer": "Boards treat the combination as fixed once Class 12 begins. What you can drop is the entrance preparation for one track, which is the decision that actually matters."
+    },
+    {
+      "question": "How do I decide which track to commit to?",
+      "answer": "Compare your mock scores in each, not your interest level. Two years of data beats a preference formed in Class 10."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "AIIMS Delhi",
+      "href": "/colleges/aiims-delhi",
+      "note": "India's most sought-after NEET UG destination."
+    },
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "GGSIPU (IP University)",
+      "href": "/colleges/ipu-delhi",
+      "note": "Affiliated colleges across engineering and management. Check the current year's admission route."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

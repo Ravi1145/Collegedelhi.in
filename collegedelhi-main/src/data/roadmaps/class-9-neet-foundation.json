@@ -1,0 +1,200 @@
+{
+  "slug": "class-9-neet-foundation",
+  "class": 9,
+  "track": "NEET Foundation",
+  "title": "Class 9 NEET Foundation Roadmap",
+  "tagline": "Build biology vocabulary and reading stamina early — NEET is a two-year memory marathon",
+  "forWhom": "Class 9 students drawn to biology, the human body and medicine. The aim here is retention habits and Science depth, not early NEET drilling.",
+  "duration": "1 year, feeding into Class 10 and then the PCB stream",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "NSEJS",
+    "NTSE / State Olympiad",
+    "NSO",
+    "School board"
+  ],
+  "subjects": {
+    "core": [
+      "Science (Physics, Chemistry, Biology combined)",
+      "Mathematics",
+      "English",
+      "Social Science"
+    ],
+    "optional": [
+      "Computer Applications",
+      "A third language"
+    ],
+    "boardNote": "Science is still one combined subject in Class 9 for both state boards and CBSE — the Biology portion is small. NEET follows NCERT closely, so building the habit of reading NCERT Science line by line now pays off directly in Class 11. Maths still matters: Class 11 Physics for PCB is mathematical, and dropping Maths mentally in Class 9 is a common mistake."
+  },
+  "studyMix": [
+    {
+      "subject": "Science",
+      "percent": 40
+    },
+    {
+      "subject": "Mathematics",
+      "percent": 25
+    },
+    {
+      "subject": "English",
+      "percent": 20
+    },
+    {
+      "subject": "Social Science",
+      "percent": 15
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "The Fundamental Unit of Life, Tissues, Matter in Our Surroundings, Motion. Cell biology starts here and never really stops.",
+      "prep": "Read the Biology chapters twice and write your own one-page summaries. This single habit is what separates strong NEET candidates two years later.",
+      "milestone": "Cell structure and plant/animal tissues drawn and labelled from memory."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Diversity in Living Organisms, Atoms and Molecules, Force and Laws of Motion. First unit tests.",
+      "prep": "Classification is pure vocabulary — start a terminology notebook now. Do not neglect Physics numericals; PCB students routinely lose NEET marks there.",
+      "milestone": "Classification hierarchy reproduced correctly with examples at each level."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Why Do We Fall Ill, Natural Resources, Structure of the Atom, Gravitation, Work and Energy.",
+      "prep": "Health and disease connects directly to Class 12 Human Health and Disease. Attempt NSEJS or NSO for exposure to application-style questions.",
+      "milestone": "Disease types and their causative agents recalled without notes."
+    },
+    {
+      "period": "Jan–Mar",
+      "school": "Improvement in Food Resources, Sound, Statistics, Circles. Class 9 final exams.",
+      "prep": "Full-year revision. List the chapters that needed repeated help — that list is the summer project before Class 10.",
+      "milestone": "Class 9 Science revised end-to-end with self-made summaries for every biology chapter."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NSEJS",
+      "when": "Usually November",
+      "eligibility": "Class 10 and below, age limits apply.",
+      "why": "Junior Science Olympiad entry — good early practice at application questions rather than recall.",
+      "href": "/exams",
+      "months": [
+        11
+      ]
+    },
+    {
+      "name": "NSO (National Science Olympiad)",
+      "when": "Usually November–December",
+      "eligibility": "School-level participation, Class 1–12.",
+      "why": "Low-pressure exposure to competitive Science questions.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "eligibility": "Class 10 in most states. Check the current notification for your state.",
+      "why": "Scholarship plus a real benchmark against the state cohort.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Doctor (MBBS)",
+      "salary": "₹6–12 LPA after internship",
+      "path": "PCB in Class 11 → NEET → MBBS. The longest route on this track, and the most common goal."
+    },
+    {
+      "role": "Dentist (BDS)",
+      "salary": "₹3–6 LPA at entry",
+      "path": "PCB → NEET → BDS."
+    },
+    {
+      "role": "Pharmacist",
+      "salary": "₹3–7 LPA at entry",
+      "path": "PCB → B.Pharm via the relevant entrance route → industry."
+    },
+    {
+      "role": "Physiotherapist",
+      "salary": "₹3–6 LPA at entry",
+      "path": "PCB → BPT → clinical or sports practice."
+    },
+    {
+      "role": "Biotechnologist",
+      "salary": "₹3–8 LPA at entry",
+      "path": "PCB → B.Sc or B.Tech Biotechnology → research or industry."
+    },
+    {
+      "role": "Veterinary Doctor",
+      "salary": "₹4–8 LPA at entry",
+      "path": "PCB → NEET → BVSc."
+    }
+  ],
+  "dos": [
+    "Write your own summaries for every Biology chapter — reading alone does not stick.",
+    "Keep a terminology notebook. Biology is largely a vocabulary subject in the early years.",
+    "Take Physics numericals seriously. It is where PCB students lose the most NEET marks later.",
+    "Draw diagrams by hand repeatedly; NEET tests recognition, not just recall.",
+    "Read NCERT Science carefully — NEET questions come from it almost verbatim in Class 11 and 12."
+  ],
+  "donts": [
+    "Do not join a four-year NEET foundation programme in Class 9. Burnout by Class 12 is a real risk.",
+    "Do not neglect Maths because medicine is the goal — Class 11 Physics needs it.",
+    "Do not treat Biology as reading. Passive reading produces no retention.",
+    "Do not skip the Chemistry portion; Class 11 Chemistry is a large NEET section.",
+    "Do not decide medicine is the only acceptable outcome this early. Class 9 is far too soon to close doors."
+  ],
+  "mistakes": [
+    "Reading Biology repeatedly without writing anything, then discovering nothing was retained.",
+    "Ignoring Physics until Class 11, when the backlog becomes expensive.",
+    "Memorising classification without understanding the basis of it, which fails on application questions.",
+    "Starting formal NEET coaching in Class 9 and losing motivation exactly when it matters most.",
+    "Letting Maths slide, then struggling with Class 11 Physics numericals."
+  ],
+  "faqs": [
+    {
+      "question": "Should I start NEET coaching in Class 9?",
+      "answer": "Generally no. Class 9 and 10 are better spent on school-level depth and retention habits. Formal NEET preparation from Class 11 is enough for the large majority of students who eventually clear it."
+    },
+    {
+      "question": "Is Class 9 Biology part of NEET?",
+      "answer": "Not directly — NEET covers Class 11 and 12 NCERT. But cell biology, tissues, classification and disease all reappear in Class 11 and 12 with far less explanation, so a strong Class 9 makes those chapters faster."
+    },
+    {
+      "question": "Do I need Maths if I want to be a doctor?",
+      "answer": "You can drop Maths in Class 11 with PCB, but not in Class 9 and 10 where it is compulsory. Keep it strong regardless — Class 11 Physics for NEET is mathematical."
+    },
+    {
+      "question": "How many hours daily in Class 9 for a NEET goal?",
+      "answer": "Two to three focused hours outside school. Class 9 is about building habits, not accumulating hours."
+    },
+    {
+      "question": "What if I change my mind about medicine later?",
+      "answer": "Nothing here is wasted. Strong Science and Maths in Class 9 keep PCM, PCB and even Commerce with Maths fully open in Class 11."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "AIIMS Delhi",
+      "href": "/colleges/aiims-delhi",
+      "note": "India's most sought-after NEET UG destination."
+    },
+    {
+      "name": "Vardhman Mahavir Medical College (VMMC)",
+      "href": "/colleges/vardhman-mahavir-medical-college",
+      "note": "Government medical college. Admission through NEET UG."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

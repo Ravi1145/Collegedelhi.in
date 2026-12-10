@@ -1,0 +1,205 @@
+{
+  "slug": "class-9-jee-foundation",
+  "class": 9,
+  "track": "JEE Foundation",
+  "title": "Class 9 JEE Foundation Roadmap",
+  "tagline": "Build the Maths and Physics base now so Class 11 does not arrive as a shock",
+  "forWhom": "Class 9 students who enjoy Maths and problem-solving and are leaning towards engineering. This is a foundation track, not early JEE coaching — the goal is depth in school concepts, not syllabus racing.",
+  "duration": "1 year, feeding into Class 10 and then the PCM stream",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "NTSE / State Olympiad",
+    "NSEJS",
+    "IMO / RMO",
+    "School board"
+  ],
+  "subjects": {
+    "core": [
+      "Mathematics",
+      "Science (Physics, Chemistry, Biology combined)",
+      "English",
+      "Social Science"
+    ],
+    "optional": [
+      "Computer Applications",
+      "A third language"
+    ],
+    "boardNote": "Class 9 Science is a single combined subject in both state boards and CBSE — Physics, Chemistry and Biology are not yet split. CBSE Maths goes deeper into Number Systems and Polynomials than several state boards, so state-board students moving towards JEE should treat NCERT Class 9 Maths as supplementary reading, not optional."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 40
+    },
+    {
+      "subject": "Science",
+      "percent": 30
+    },
+    {
+      "subject": "English",
+      "percent": 15
+    },
+    {
+      "subject": "Social Science",
+      "percent": 15
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Number Systems, Polynomials, Motion, Matter in Our Surroundings. Class 9 is the first year where Maths stops being arithmetic and becomes algebra.",
+      "prep": "Do not join JEE coaching yet. Instead, make school Maths airtight — every NCERT exercise, not the selected sums. Build a habit of showing full working.",
+      "milestone": "Polynomials and Number Systems solved without skipping steps."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Coordinate Geometry, Linear Equations, Force and Laws of Motion, Atoms and Molecules. First unit tests.",
+      "prep": "Add one olympiad-style workbook for Maths. Olympiad questions teach reasoning; textbook questions teach procedure. You need both.",
+      "milestone": "Comfortable attempting an unfamiliar problem without immediately asking for help."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Triangles, Quadrilaterals, Gravitation, Work and Energy, Structure of the Atom.",
+      "prep": "Gravitation and Work-Energy reappear almost verbatim in Class 11 Physics. Understanding them now buys a whole term later. Attempt NSEJS or a state olympiad if your school allows.",
+      "milestone": "Numerical problems in Motion and Gravitation solved with correct units throughout."
+    },
+    {
+      "period": "Jan–Mar",
+      "school": "Circles, Surface Areas and Volumes, Statistics, Sound, Why Do We Fall Ill. Class 9 final exams.",
+      "prep": "Revise the year end-to-end. Write down which chapters needed help — that list is what you fix over the summer before Class 10.",
+      "milestone": "Class 9 revised once fully, with a written list of weak chapters."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NSEJS (National Standard Exam in Junior Science)",
+      "when": "Usually November",
+      "eligibility": "Class 10 and below, age limits apply.",
+      "why": "The entry point to the Junior Science Olympiad ladder — good early exposure to non-routine problems.",
+      "href": "/exams",
+      "months": [
+        11
+      ]
+    },
+    {
+      "name": "IMO / RMO (Maths Olympiads)",
+      "when": "IMO around December, RMO around October",
+      "eligibility": "School-level participation for IMO; RMO is regional and more selective.",
+      "why": "Olympiad Maths builds exactly the reasoning JEE later tests. More useful at this stage than mock JEE papers.",
+      "href": "/exams",
+      "months": [
+        10,
+        12
+      ]
+    },
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "eligibility": "Class 10 in most states; Class 9 in a few. Check the current your state notification.",
+      "why": "Scholarship plus a genuine benchmark against the state cohort.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Software Engineer",
+      "salary": "₹4–12 LPA at entry, years away",
+      "path": "PCM in Class 11 → B.Tech CSE → industry. The most common destination on this track."
+    },
+    {
+      "role": "Core Engineer",
+      "salary": "₹3–8 LPA at entry",
+      "path": "PCM → B.Tech Mechanical, Civil or Electrical → PSU or private industry."
+    },
+    {
+      "role": "Architect",
+      "salary": "₹3–7 LPA at entry",
+      "path": "PCM with Maths → NATA → B.Arch."
+    },
+    {
+      "role": "Defence Officer",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "PCM → NDA after Class 12. Sainik and RMS entries also open around Class 9."
+    },
+    {
+      "role": "Research Scientist",
+      "salary": "₹5–10 LPA at entry",
+      "path": "PCM → B.Sc or IISER → M.Sc → PhD."
+    },
+    {
+      "role": "Data Scientist",
+      "salary": "₹6–15 LPA at entry",
+      "path": "PCM → B.Tech or B.Sc Statistics → specialisation."
+    }
+  ],
+  "dos": [
+    "Make school Maths genuinely solid before adding anything external — foundation coaching cannot compensate for a shaky Class 9 base.",
+    "Solve every NCERT exercise rather than the selected sums your school assigns.",
+    "Attempt one olympiad this year. The point is exposure to unfamiliar problems, not the medal.",
+    "Read Gravitation and Work-Energy carefully; they return almost unchanged in Class 11.",
+    "Keep handwriting and step-by-step working clean. Marks are lost to presentation for years afterwards."
+  ],
+  "donts": [
+    "Do not start full JEE coaching in Class 9. Two extra years of burnout is a real and common outcome.",
+    "Do not skip Biology because engineering is the goal — Class 10 board marks include it.",
+    "Do not memorise formulas without deriving them at least once.",
+    "Do not neglect English and Social Science; Class 10 percentage depends on the full set.",
+    "Do not compare yourself to a classmate who started coaching earlier. At this stage it proves nothing."
+  ],
+  "mistakes": [
+    "Treating Class 9 as a light year, then finding Class 10 algebra impossible.",
+    "Enrolling in a four-year foundation programme and losing interest by Class 11, when it actually matters.",
+    "Practising only easy questions so that the accuracy figure stays comfortable.",
+    "Ignoring geometry, which quietly underpins Class 11 coordinate geometry.",
+    "Choosing PCM in Class 11 by momentum rather than by an actual decision made in Class 10."
+  ],
+  "faqs": [
+    {
+      "question": "Should I join JEE coaching in Class 9?",
+      "answer": "Usually not. Class 9 and 10 are better spent building school-level depth and problem-solving through olympiads. Most students who start formal JEE coaching in Class 9 are fatigued by Class 12, when preparation actually counts."
+    },
+    {
+      "question": "Is Class 9 important for JEE?",
+      "answer": "Indirectly but genuinely. Algebra, geometry, motion and gravitation from Class 9 reappear in Class 11 with barely any re-teaching. A weak Class 9 shows up as a slow Class 11."
+    },
+    {
+      "question": "How many hours should I study daily in Class 9?",
+      "answer": "Two to three focused hours outside school is plenty at this stage. Consistency matters far more than duration in Class 9."
+    },
+    {
+      "question": "Do olympiads actually help with JEE?",
+      "answer": "Yes, more than early mock JEE papers do. Olympiad problems train you to approach an unfamiliar question, which is precisely what JEE tests later."
+    },
+    {
+      "question": "What if I am still unsure about engineering?",
+      "answer": "That is completely normal in Class 9 and nothing on this track is wasted. Strong Maths and Science keep every stream open, including Commerce with Maths and PCB."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "Netaji Subhas University of Technology (NSUT)",
+      "href": "/colleges/nsut-delhi",
+      "note": "Strong computer science and IT recruitment. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "IIIT Delhi",
+      "href": "/colleges/indraprastha-institute-of-information-technology-delhi",
+      "note": "Computer science and electronics focus. Admission through JEE Main."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

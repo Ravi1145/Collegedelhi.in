@@ -1,0 +1,258 @@
+{
+  "slug": "class-12-pcm",
+  "class": 12,
+  "track": "PCM",
+  "title": "Class 12 PCM Roadmap",
+  "tagline": "Execution year — boards, JEE Main and JEE Advanced land within a few months of each other",
+  "forWhom": "Class 12 PCM students. Nothing here is about choosing a direction any more; it is about finishing the syllabus on time and surviving a compressed exam calendar.",
+  "duration": "1 year, ending with boards, JEE and then counselling through JoSAA or JAC Delhi",
+  "difficulty": "Very High",
+  "examFocus": [
+    "JEE Main",
+    "JEE Advanced",
+    "NDA",
+    "NATA"
+  ],
+  "subjects": {
+    "core": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "English"
+    ],
+    "optional": [
+      "Computer Science / Informatics Practices",
+      "Physical Education"
+    ],
+    "boardNote": "CBSE splits theory 70 and practical 30; state boards run separate papers with practicals. JEE Main draws on both Class 11 and Class 12 content, so Class 11 revision cannot be dropped."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 32
+    },
+    {
+      "subject": "Physics",
+      "percent": 28
+    },
+    {
+      "subject": "Chemistry",
+      "percent": 28
+    },
+    {
+      "subject": "English & others",
+      "percent": 12
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Electrostatics, Current Electricity, Solid State, Solutions, Relations and Functions, Matrices and Determinants.",
+      "prep": "Run Class 12 syllabus and Class 11 revision at roughly 70:30 from day one. Register for JEE Main and your other target entrances as windows open — missed registrations are the most avoidable failure of this year.",
+      "milestone": "Physics and Chemistry Units 1–2 complete, with a weekly Class 11 revision slot that never gets skipped."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Magnetism, EMI and Alternating Current, Electrochemistry, Chemical Kinetics, Continuity and Differentiability, Integrals.",
+      "prep": "Shift from learning to test-taking. Two full mocks a week with a written error log. Integrals and Coordinate Geometry carry disproportionate weight in JEE Main.",
+      "milestone": "An error log that shows the same mistakes are not repeating across mocks."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Optics, Dual Nature, Atoms and Nuclei, p-block and d-block, Biomolecules, Differential Equations, Vectors and 3D Geometry. Board practicals and prelims.",
+      "prep": "Finish the syllabus by December. JEE Main Session 1 is usually in January, so this deadline is not negotiable. Practicals are cheap marks — do not treat them casually.",
+      "milestone": "Full syllabus complete; January onwards is revision only, with no new chapters."
+    },
+    {
+      "period": "Jan (JEE Session 1)",
+      "school": "Prelims results and board revision.",
+      "prep": "JEE Main Session 1 usually falls here. Treat it as a real attempt, not a rehearsal — but remember the better of two sessions counts, so a weak Session 1 is recoverable.",
+      "milestone": "Session 1 attempted, with a written analysis of where marks were lost."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March.",
+      "prep": "Boards take priority in this window. JEE-based admissions need a minimum Class 12 aggregate and several private-college quotas depend on board marks, so this is not a formality even for JEE aspirants.",
+      "milestone": "All board papers written without a syllabus gap."
+    },
+    {
+      "period": "Apr (JEE Session 2)",
+      "school": "Board practicals wrap up.",
+      "prep": "JEE Main Session 2 falls in April, close to board practicals. Build the revision plan for this fortnight in December, not in March.",
+      "milestone": "Both attempted, with the better JEE session score secured."
+    },
+    {
+      "period": "May–Jun (JEE Advanced, results)",
+      "school": "Results season.",
+      "prep": "JEE Advanced is usually late May. Meanwhile assemble counselling documents — domicile, caste certificate if applicable, income certificate. Missing paperwork loses seats every single year.",
+      "milestone": "Every counselling document in hand before the counselling portals open."
+    },
+    {
+      "period": "Jun–Aug (counselling)",
+      "school": "Admission.",
+      "prep": "JoSAA counselling and JAC Delhi counselling (for DTU, NSUT, IIIT Delhi and IGDTUW) run here. Fill preference lists on data — branch-wise placement records — not on college brand alone.",
+      "milestone": "Seat accepted, with a preference list you can justify chronologically."
+    }
+  ],
+  "exams": [
+    {
+      "name": "JEE Main",
+      "when": "Two sessions, typically January and April",
+      "months": [
+        1,
+        4
+      ],
+      "eligibility": "Class 12 pass with Physics, Chemistry and Maths. The better of the two session scores counts.",
+      "why": "Gateway to NITs and IIITs and the qualifier for JEE Advanced.",
+      "href": "/exams"
+    },
+    {
+      "name": "JEE Advanced",
+      "when": "Usually late May",
+      "months": [
+        5
+      ],
+      "eligibility": "Top JEE Main qualifiers. Maximum two consecutive attempts.",
+      "why": "The only route into the IITs.",
+      "href": "/exams"
+    },
+    {
+      "name": "NATA / JEE Main Paper 2",
+      "when": "Multiple sessions, typically March–July",
+      "months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "eligibility": "Class 12 with Maths compulsory.",
+      "why": "Required for B.Arch admission, including BNCA in Delhi NCR.",
+      "href": "/exams"
+    },
+    {
+      "name": "NDA",
+      "when": "Two written exams a year, typically April and September",
+      "months": [
+        4,
+        9
+      ],
+      "eligibility": "Unmarried candidates; Physics and Maths required for the Air Force and Navy wings.",
+      "why": "Direct entry to the armed forces.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Software Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "B.Tech CSE or IT → product or service company."
+    },
+    {
+      "role": "Core Engineer",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Tech in the core branch → PSU via GATE, or private industry."
+    },
+    {
+      "role": "Data Scientist / AI Engineer",
+      "salary": "₹6–15 LPA at entry",
+      "path": "B.Tech plus statistics and ML depth."
+    },
+    {
+      "role": "Architect",
+      "salary": "₹3–7 LPA at entry",
+      "path": "B.Arch via NATA → COA registration → practice."
+    },
+    {
+      "role": "Defence Officer",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "NDA → SSB → academy training."
+    },
+    {
+      "role": "Research Scientist",
+      "salary": "₹5–10 LPA at entry",
+      "path": "B.Sc or IISER via IAT → M.Sc → PhD."
+    },
+    {
+      "role": "Product Manager",
+      "salary": "₹8–18 LPA after experience",
+      "path": "B.Tech → engineering years → MBA or internal move. Rarely entry-level."
+    }
+  ],
+  "dos": [
+    "Finish the syllabus by December. January onwards must be revision only.",
+    "Register for every exam on the day the window opens.",
+    "Assemble counselling documents in May, before the portals open.",
+    "Keep a written error log and review it instead of solving more easy questions.",
+    "Take board practicals seriously — they lift the aggregate that eligibility checks use."
+  ],
+  "donts": [
+    "Do not start new chapters in January. It costs revision time you cannot recover.",
+    "Do not treat boards as a formality; eligibility cut-offs and several quotas need those marks.",
+    "Do not skip Session 1 of JEE Main to 'prepare better' for Session 2 — the better score counts, so an attempt costs nothing.",
+    "Do not fill counselling preference lists on college brand alone. Check branch-wise placement records.",
+    "Do not attempt mocks without analysing them. An unreviewed mock is three wasted hours."
+  ],
+  "mistakes": [
+    "Carrying a Class 11 backlog into Class 12 and never closing it.",
+    "Missing an exam registration window — the single most avoidable loss of the year.",
+    "Discovering during counselling that a domicile or income certificate is missing.",
+    "Ignoring Coordinate Geometry and Integrals, which carry heavy weight in JEE Main.",
+    "Choosing a college by name and landing in a branch with weak placements."
+  ],
+  "faqs": [
+    {
+      "question": "Should I focus on boards or entrance exams?",
+      "answer": "Both, and the calendar makes it manageable if the syllabus finishes in December. Board marks decide eligibility cut-offs and several quotas; entrance scores decide the college. Neither is optional."
+    },
+    {
+      "question": "Is JEE Advanced much harder than JEE Main?",
+      "answer": "Yes, considerably. JEE Advanced tests deeper problem-solving and is open only to the top JEE Main qualifiers. Most students plan for JEE Main first and treat Advanced as the stretch target."
+    },
+    {
+      "question": "Should I attempt both JEE Main sessions?",
+      "answer": "Yes. Only the better score counts, so a January attempt costs nothing and gives you a real diagnostic before April."
+    },
+    {
+      "question": "When should I stop learning new chapters?",
+      "answer": "December. Every year students carry chapters into January, lose revision time, and underperform in both boards and entrances."
+    },
+    {
+      "question": "What documents do I need for counselling?",
+      "answer": "Typically board mark sheets, the entrance scorecard, ID proof, photographs, and domicile, caste or income certificates where applicable. Assemble them in May — every year seats are lost to missing paperwork, not low scores."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "Netaji Subhas University of Technology (NSUT)",
+      "href": "/colleges/nsut-delhi",
+      "note": "Strong computer science and IT recruitment. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "IIIT Delhi",
+      "href": "/colleges/indraprastha-institute-of-information-technology-delhi",
+      "note": "Computer science and electronics focus. Admission through JEE Main."
+    },
+    {
+      "name": "IGDTUW (women-only)",
+      "href": "/colleges/igdtuw-delhi",
+      "note": "Women-only technological university. Admission through JEE Main."
+    },
+    {
+      "name": "GGSIPU (IP University)",
+      "href": "/colleges/ipu-delhi",
+      "note": "Affiliated colleges across engineering and management. Check the current year's admission route."
+    },
+    {
+      "name": "School of Planning and Architecture (SPA) Delhi",
+      "href": "/colleges/school-of-planning-and-architecture-new-delhi",
+      "note": "Architecture and planning route. Admission through JEE Main Paper 2."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "class-10-jee-foundation",
+  "class": 10,
+  "track": "JEE Foundation",
+  "title": "Class 10 JEE Foundation Roadmap",
+  "tagline": "Board year and stream-decision year at once — score well, and pick PCM deliberately",
+  "forWhom": "Class 10 students leaning towards engineering. Two things happen this year: a board exam that can decide your school, and the stream choice that decides the next two years.",
+  "duration": "1 year, ending with boards and the Class 11 stream decision",
+  "difficulty": "High",
+  "examFocus": [
+    "NTSE / State Olympiad",
+    "NSEJS",
+    "IMO / RMO",
+    "Board exam"
+  ],
+  "subjects": {
+    "core": [
+      "Mathematics (Part 1 & 2)",
+      "Science (Part 1 & 2)",
+      "English",
+      "Social Science"
+    ],
+    "optional": [
+      "Information Technology",
+      "A third language"
+    ],
+    "boardNote": "Class 10 is a board year on every board. CBSE and state boards both keep Science as one combined subject and Maths as one paper — the split into Physics, Chemistry, Biology happens only in Class 11. The board percentage you score here can decide your stream and school for Class 11, so it is not a formality. For a PCM route, Maths Part 2 (geometry, trigonometry, statistics) matters more than students expect — Class 11 coordinate geometry builds straight on it."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 40
+    },
+    {
+      "subject": "Science",
+      "percent": 30
+    },
+    {
+      "subject": "English",
+      "percent": 15
+    },
+    {
+      "subject": "Social Science",
+      "percent": 15
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Linear Equations in Two Variables, Quadratic Equations, Gravitation, Periodic Classification. Board syllabus starts immediately — there is no settling-in term this year.",
+      "prep": "Do not add heavy JEE coaching on top of a board year. Finish the school syllabus ahead of class instead, which frees the last quarter for revision.",
+      "milestone": "Quadratic Equations solved fluently, including word problems."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Arithmetic Progression, Similarity, Chemical Reactions, Effects of Electric Current. First unit tests and prelim planning.",
+      "prep": "Similarity and Trigonometry are the chapters Class 11 assumes you know cold. Give them extra time now rather than relearning them later.",
+      "milestone": "Trigonometric identities applied without referring to the formula list."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Circles, Coordinate Geometry, Mensuration, Carbon Compounds, Heredity and Evolution. Prelims approach.",
+      "prep": "Start deciding the stream properly: talk to two people actually working in engineering, not just to relatives with opinions. Attempt NSEJS if eligible.",
+      "milestone": "A written comparison of PCM against your other realistic options."
+    },
+    {
+      "period": "Jan–Mar (boards)",
+      "school": "Board exams, usually late February to March. Revision, prelims, then the real thing.",
+      "prep": "Boards first, everything else second. After the last paper, use the gap before results to read NCERT Class 11 Physics Chapter 1–2 — it makes June far less brutal.",
+      "milestone": "Boards written, and Class 11 stream and school shortlist drafted before results are declared."
+    }
+  ],
+  "exams": [
+    {
+      "name": "Board exam (CBSE / state board Class 10)",
+      "when": "Usually late February–March",
+      "months": [
+        2,
+        3
+      ],
+      "eligibility": "Regular Class 10 candidate.",
+      "why": "The percentage here can decide your school and, in many schools, whether you get the PCM sectision at all.",
+      "href": "/exams"
+    },
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "months": [
+        11,
+        12
+      ],
+      "eligibility": "Class 10 in most states. Check the current notification for your state.",
+      "why": "Scholarship plus a genuine benchmark — and it runs on Class 9–10 syllabus, so preparation overlaps with boards.",
+      "href": "/exams"
+    },
+    {
+      "name": "NSEJS",
+      "when": "Usually November",
+      "months": [
+        11
+      ],
+      "eligibility": "Class 10 and below, age limits apply.",
+      "why": "Junior Science Olympiad entry. Worth attempting only if boards are already on track.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Software Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "PCM → B.Tech CSE → industry."
+    },
+    {
+      "role": "Core Engineer",
+      "salary": "₹3–8 LPA at entry",
+      "path": "PCM → B.Tech Mechanical, Civil or Electrical → PSU or private industry."
+    },
+    {
+      "role": "Architect",
+      "salary": "₹3–7 LPA at entry",
+      "path": "PCM → NATA → B.Arch."
+    },
+    {
+      "role": "Defence Officer",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "PCM → NDA after Class 12."
+    },
+    {
+      "role": "Diploma Engineer",
+      "salary": "₹2–5 LPA at entry",
+      "path": "Diploma directly after Class 10 → direct second-year B.Tech. A real alternative if boards go badly."
+    },
+    {
+      "role": "Data Scientist",
+      "salary": "₹6–15 LPA at entry",
+      "path": "PCM → B.Tech or B.Sc Statistics → specialisation."
+    }
+  ],
+  "dos": [
+    "Protect the board percentage. It decides the school, which decides your peer group for two years.",
+    "Finish the school syllabus ahead of class so the last quarter is pure revision.",
+    "Give Trigonometry, Similarity and Coordinate Geometry extra time — Class 11 assumes them.",
+    "Talk to two people actually working as engineers before choosing PCM.",
+    "Draft the Class 11 stream and school shortlist before results, not in the panic afterwards."
+  ],
+  "donts": [
+    "Do not stack heavy JEE coaching on top of a board year. Something will break, usually the boards.",
+    "Do not neglect Social Science and languages; they lift the aggregate that gets you the college.",
+    "Do not choose PCM because everyone in class is choosing it.",
+    "Do not ignore the diploma route — for some students it is a better fit than a mediocre PCM year.",
+    "Do not skip prelims. They are the only realistic rehearsal you get."
+  ],
+  "mistakes": [
+    "Starting JEE coaching in Class 10 and losing five to ten percent on the boards for it.",
+    "Assuming the school does not matter, then spending two years in a schooge with no peer group.",
+    "Leaving Geometry weak, then struggling through all of Class 11 coordinate geometry.",
+    "Missing a counselling round and taking whatever seat is left.",
+    "Choosing PCM by default and switching in Class 11, which costs a year."
+  ],
+  "faqs": [
+    {
+      "question": "Should I do JEE coaching in Class 10?",
+      "answer": "Light foundation work is fine; a full JEE programme on top of a board year is not. Board percentage can decide your school, and a weak board result is harder to undo than a late start to JEE preparation."
+    },
+    {
+      "question": "How much does the Class 10 percentage really matter?",
+      "answer": "For Class 11 stream and school admission it can matter a lot, since many schools use Class 10 marks for stream allocation. After Class 12 it matters much less."
+    },
+    {
+      "question": "Is the diploma route worse than PCM?",
+      "answer": "Not worse, different. A diploma after Class 10 leads to direct second-year B.Tech and suits students who prefer practical work. It is a genuine option, not a consolation prize."
+    },
+    {
+      "question": "When do I have to choose the stream?",
+      "answer": "Formally at Class 11 stream admission, usually June–July. Practically, decide by December of Class 10 so the choice is considered rather than rushed."
+    },
+    {
+      "question": "Can I switch from PCM to Commerce later?",
+      "answer": "Yes, but usually only before the Class 11 final exams, and you lose a term of Commerce foundation. Deciding properly now is much cheaper."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "Netaji Subhas University of Technology (NSUT)",
+      "href": "/colleges/nsut-delhi",
+      "note": "Strong computer science and IT recruitment. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "IIIT Delhi",
+      "href": "/colleges/indraprastha-institute-of-information-technology-delhi",
+      "note": "Computer science and electronics focus. Admission through JEE Main."
+    }
+  ]
+}

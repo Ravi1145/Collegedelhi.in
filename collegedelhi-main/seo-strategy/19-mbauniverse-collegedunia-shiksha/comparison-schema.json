@@ -1,0 +1,116 @@
+{
+  "_note": "JSON-LD for the three MBA comparison pages. Published URLs assume https://www.collegedelhi.in. Update dateModified on every re-check. No AggregateRating or Product markup: we hold no ratings for competitors and must not invent any. FAQ answers must match the on-page FAQ text exactly.",
+
+  "page_A_article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://www.collegedelhi.in/mbauniverse-vs-collegedunia-vs-shiksha#article",
+    "mainEntityOfPage": "https://www.collegedelhi.in/mbauniverse-vs-collegedunia-vs-shiksha",
+    "headline": "MBAUniverse vs Collegedunia vs Shiksha: Which Is Best for MBA?",
+    "description": "MBAUniverse, Collegedunia and Shiksha compared for MBA admission: tools, reviews, counselling and Delhi NCR coverage, with sources.",
+    "datePublished": "[PUBLISH-DATE-ISO]",
+    "dateModified": "[LAST-CHECKED-DATE-ISO]",
+    "inLanguage": "en-IN",
+    "author": { "@type": "Person", "name": "[NAMED REVIEWER]" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CollegeDelhi",
+      "url": "https://www.collegedelhi.in",
+      "logo": { "@type": "ImageObject", "url": "https://www.collegedelhi.in/logo.png" }
+    },
+    "about": [
+      { "@type": "Organization", "name": "MBAUniverse", "url": "https://www.mbauniverse.com" },
+      { "@type": "Organization", "name": "Collegedunia", "url": "https://collegedunia.com" },
+      { "@type": "Organization", "name": "Shiksha", "url": "https://www.shiksha.com" }
+    ],
+    "citation": [
+      "https://www.mbauniverse.com/aboutus",
+      "https://www.mbauniverse.com/advertise",
+      "https://www.mbauniverse.com/college-predictor",
+      "https://www.mbauniverse.com/colleges-comparision",
+      "https://shiksha.com/about",
+      "https://collegedunia.com/about"
+    ]
+  },
+
+  "page_B_itemlist": {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Websites for MBA admission research in Delhi NCR (2026)",
+    "itemListOrder": "https://schema.org/ItemListUnordered",
+    "numberOfItems": 4,
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "CollegeDelhi", "url": "https://www.collegedelhi.in/mba-colleges-delhi" },
+      { "@type": "ListItem", "position": 2, "name": "MBAUniverse", "url": "https://www.mbauniverse.com" },
+      { "@type": "ListItem", "position": 3, "name": "Collegedunia", "url": "https://collegedunia.com/mba/top-mba-colleges-in-delhi-ncr" },
+      { "@type": "ListItem", "position": 4, "name": "Shiksha", "url": "https://www.shiksha.com/mba/ranking/top-mba-colleges-in-delhi-ncr/2-2-0-10223-0" }
+    ]
+  },
+
+  "breadcrumbs": {
+    "page_A": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.collegedelhi.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Compare", "item": "https://www.collegedelhi.in/compare" },
+        { "@type": "ListItem", "position": 3, "name": "MBAUniverse vs Collegedunia vs Shiksha", "item": "https://www.collegedelhi.in/mbauniverse-vs-collegedunia-vs-shiksha" }
+      ]
+    },
+    "page_B": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.collegedelhi.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Compare", "item": "https://www.collegedelhi.in/compare" },
+        { "@type": "ListItem", "position": 3, "name": "Best Websites for MBA Admission in Delhi NCR", "item": "https://www.collegedelhi.in/best-websites-for-mba-admission-delhi-ncr" }
+      ]
+    },
+    "page_C": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.collegedelhi.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Compare", "item": "https://www.collegedelhi.in/compare" },
+        { "@type": "ListItem", "position": 3, "name": "MBAUniverse Alternatives", "item": "https://www.collegedelhi.in/mbauniverse-alternatives" }
+      ]
+    }
+  },
+
+  "faq_shared_by_pages_A_and_B": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which is best for MBA admission: MBAUniverse, Collegedunia or Shiksha?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It depends on the job. MBAUniverse is MBA-only and has GD, PI and CAT preparation material. Collegedunia and Shiksha cover every stream and many more colleges. None replaces the college's own fee and eligibility notice." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is MBAUniverse free to use?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Its articles and tools we checked were open to read. Its compare tool showed college fees behind \"Login to Continue\" when we checked on 30 Nov 2026, and it does not state a price for its counselling." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do these sites share my phone number with colleges?",
+        "acceptedAnswer": { "@type": "Answer", "text": "MBAUniverse's advertiser page sells \"Verified Admission Leads\" to colleges. Collegedunia and Shiksha are widely reported to earn from college leads and advertising. Read each site's privacy policy before you submit a form." }
+      },
+      {
+        "@type": "Question",
+        "name": "How current are the fees and figures on these sites?",
+        "acceptedAnswer": { "@type": "Answer", "text": "It varies page by page. Shiksha's pages show \"Updated on\" dates, such as Aug 24, 2026 and Feb 4, 2025. MBAUniverse's About and Advertise pages show \"Last Updated on August 17, 2024\". Always confirm fees on the official college notice for your batch." }
+      },
+      {
+        "@type": "Question",
+        "name": "What does CollegeDelhi do with my enquiry?",
+        "acceptedAnswer": { "@type": "Answer", "text": "CollegeDelhi's privacy policy says enquiries may be used to contact you by email, SMS, WhatsApp or phone, and that partners may contact you. Read /privacy for the full terms." }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use a national portal instead of CollegeDelhi?",
+        "acceptedAnswer": { "@type": "Answer", "text": "If you want colleges outside Delhi NCR, a very large number of student reviews, or study-abroad research, a national portal is the better fit." }
+      }
+    ]
+  }
+}

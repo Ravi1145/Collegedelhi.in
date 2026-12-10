@@ -1,0 +1,263 @@
+{
+  "slug": "class-11-arts",
+  "class": 11,
+  "track": "Arts / Humanities",
+  "title": "Class 11 Arts & Humanities Roadmap",
+  "tagline": "History, Political Science, Psychology, Sociology — the stream for law, civil services, media and design",
+  "forWhom": "Students aiming at law, civil services, journalism, psychology, design, social work or academia. Arts is the stream most often chosen by default and least often chosen deliberately — chosen deliberately, it has among the widest career spreads.",
+  "duration": "2 years (Class 11 + 12), with entrance preparation running in parallel",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "CLAT",
+    "CUET",
+    "NID / NIFT",
+    "UPSC (long-term)"
+  ],
+  "subjects": {
+    "core": [
+      "English",
+      "History",
+      "Political Science",
+      "Geography or Psychology"
+    ],
+    "optional": [
+      "Sociology",
+      "Economics",
+      "Mathematics",
+      "Fine Arts",
+      "Mass Media",
+      "Philosophy"
+    ],
+    "boardNote": "State boards offer a wide elective spread including literature and Psychology. CBSE offers Psychology, Sociology and Legal Studies as separate subjects. If law is the target, taking Political Science helps CLAT's legal reasoning section. If you may want economics honours later, keep Mathematics — several universities require it even from Arts students."
+  },
+  "studyMix": [
+    {
+      "subject": "English & reading",
+      "percent": 30
+    },
+    {
+      "subject": "Political Science",
+      "percent": 20
+    },
+    {
+      "subject": "History",
+      "percent": 20
+    },
+    {
+      "subject": "Psychology / elective",
+      "percent": 20
+    },
+    {
+      "subject": "Current affairs",
+      "percent": 10
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun (Class 11 starts)",
+      "school": "Early societies, Constitution and its philosophy, Introduction to Psychology, Physical Geography basics.",
+      "prep": "Start reading a national newspaper daily — this is the single highest-return habit for CLAT, CUET and eventually UPSC. Keep a current-affairs notebook from day one.",
+      "milestone": "Daily newspaper habit established with a maintained current-affairs notebook."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Medieval history, Rights in the Indian Constitution, Human Development, Landforms. First unit tests.",
+      "prep": "If law is the goal, begin CLAT preparation now — legal reasoning, logical reasoning and reading comprehension all improve slowly and cannot be crammed.",
+      "milestone": "Reading speed and comprehension measurably improved on timed passages."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Modern world history, Legislature and Executive, Sensory processes, Climate and Water resources.",
+      "prep": "Decide the direction — law, design, psychology, media or civil services. Design routes (NID, NIFT) need portfolio work started in Class 11, not Class 12.",
+      "milestone": "A chosen direction with its entrance requirements written down."
+    },
+    {
+      "period": "Jan–Mar (Class 11 finals)",
+      "school": "Industrial revolution, Judiciary, Human memory, Population geography. Class 11 final exams.",
+      "prep": "First full revision. For CLAT aspirants, begin weekly full-length mocks — two years of mocks is what separates outcomes here.",
+      "milestone": "Class 11 revised; first full CLAT or CUET mock attempted for a baseline."
+    },
+    {
+      "period": "Apr–Jun (Class 12 starts)",
+      "school": "Themes in Indian history, Contemporary world politics, Intelligence and aptitude, Resources and development.",
+      "prep": "Class 12 syllabus with Class 11 revision at roughly 70:30. CLAT registration usually opens around July–August.",
+      "milestone": "Class 12 Unit 1 complete across subjects with revision running weekly."
+    },
+    {
+      "period": "Jul–Sep (Class 12)",
+      "school": "Colonialism and nationalism, India's foreign policy, Psychological disorders, Agriculture and industry. Prelims approach.",
+      "prep": "Two full mocks a week with written analysis. For design aspirants, the portfolio should be substantially complete by September.",
+      "milestone": "Mock scores trending upward with a documented error pattern."
+    },
+    {
+      "period": "Oct–Dec (Class 12)",
+      "school": "Partition and Constitution-making, Regional aspirations, Therapeutic approaches, Transport and communication. Prelims.",
+      "prep": "CLAT is usually in early December — Class 12 prelims and CLAT collide directly. This clash needs a plan made in August, not November.",
+      "milestone": "CLAT attempted; board syllabus complete."
+    },
+    {
+      "period": "Jan–Mar (Class 12 finals)",
+      "school": "CBSE and state board exams, typically February–March.",
+      "prep": "CUET is usually May–June; NID and NIFT run January–March. Board marks matter for eligibility and for direct admission at many private universities in NCR.",
+      "milestone": "Boards written and all entrance applications submitted on time."
+    }
+  ],
+  "exams": [
+    {
+      "name": "CLAT",
+      "when": "Usually early December",
+      "eligibility": "Class 12 with the minimum aggregate; any stream is eligible.",
+      "why": "Entry to the National Law Universities for the five-year integrated law programme.",
+      "href": "/exams",
+      "months": [
+        12
+      ]
+    },
+    {
+      "name": "AILET",
+      "when": "Once a year, typically December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 pass for the five-year BA LLB (Hons) at NLU Delhi.",
+      "why": "NLU Delhi's own entrance, a route alongside CLAT.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Entry to central university programmes in history, political science, psychology and English.",
+      "href": "/exams",
+      "months": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "NID DAT / NIFT",
+      "when": "Usually January–March",
+      "eligibility": "Class 12 pass, any stream.",
+      "why": "Design entrances — both test creative aptitude and a portfolio, neither of which can be prepared in a month.",
+      "href": "/exams",
+      "months": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Lawyer / Advocate",
+      "salary": "₹5–15 LPA at entry in corporate practice",
+      "path": "CLAT or AILET → five-year BA LLB → litigation, corporate practice or judiciary."
+    },
+    {
+      "role": "Civil Servant (IAS/IPS/IFS)",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "Any graduation → UPSC CSE. Arts subjects overlap heavily with the syllabus, which is a genuine advantage."
+    },
+    {
+      "role": "Journalist / Media Professional",
+      "salary": "₹3–8 LPA at entry",
+      "path": "BA Mass Communication or BJMC → newsroom, digital media or production."
+    },
+    {
+      "role": "Clinical Psychologist",
+      "salary": "₹4–9 LPA at entry",
+      "path": "BA/B.Sc Psychology → MA Psychology → M.Phil or PsyD for clinical licence. Regulated route, plan early."
+    },
+    {
+      "role": "Designer (Product / Fashion / Communication)",
+      "salary": "₹4–10 LPA at entry",
+      "path": "NID or NIFT → B.Des → studio or in-house design team. Portfolio matters more than marks."
+    },
+    {
+      "role": "Policy Analyst / Development Sector",
+      "salary": "₹4–9 LPA at entry",
+      "path": "BA Political Science or Economics → MA public policy → think tank, NGO or government advisory."
+    },
+    {
+      "role": "Academic / Researcher",
+      "salary": "₹5–10 LPA at entry",
+      "path": "BA → MA → NET/JRF → PhD → teaching or research."
+    },
+    {
+      "role": "HR / Corporate Communications",
+      "salary": "₹4–8 LPA at entry",
+      "path": "BA → MBA HR or a communications role. Psychology and Sociology backgrounds are valued here."
+    }
+  ],
+  "dos": [
+    "Read a national newspaper every day from Class 11 — it compounds across CLAT, CUET and UPSC.",
+    "Choose a direction by the end of Class 11; law, design and psychology have entirely different preparation paths.",
+    "If design interests you, start the portfolio in Class 11. Portfolios cannot be assembled in a month.",
+    "Write practice answers by hand — Arts board papers and UPSC both reward structured written expression.",
+    "Keep Mathematics if economics honours might be a future option."
+  ],
+  "donts": [
+    "Do not choose Arts by elimination because PCM and Commerce felt hard. Chosen by default, it usually goes nowhere.",
+    "Do not treat it as the low-effort stream — CLAT and UPSC are among the most competitive exams in the country.",
+    "Do not memorise history dates without the surrounding argument; board and entrance papers ask why, not when.",
+    "Do not leave CLAT preparation to Class 12 — reading speed and legal reasoning improve slowly.",
+    "Do not ignore English. It carries the heaviest weight in nearly every entrance in this stream."
+  ],
+  "mistakes": [
+    "Drifting into Arts without a target course, then discovering in Class 12 that the entrance needed two years of preparation.",
+    "Preparing for CLAT with static general knowledge alone while ignoring the reading-comprehension sections that dominate the paper.",
+    "Missing that CLAT falls in early December, colliding directly with Class 12 prelims.",
+    "Starting a design portfolio in Class 12, leaving no time for iteration.",
+    "Assuming any graduation is enough for clinical psychology — the licensing route is specific and needs planning from Class 11."
+  ],
+  "faqs": [
+    {
+      "question": "Is Arts a weak stream for careers?",
+      "answer": "No. Law, civil services, design, psychology, media and policy all run through it, and several are among the most competitive fields in India. The weakness is not the stream — it is choosing it without a plan."
+    },
+    {
+      "question": "Can I become an IAS officer from Arts?",
+      "answer": "Yes, and the subject overlap is a real advantage. History, Political Science and Geography map directly onto large parts of the UPSC syllabus. Any graduation degree makes you eligible."
+    },
+    {
+      "question": "Do I need Maths in Arts?",
+      "answer": "Not for most routes. Keep it only if economics honours or a quantitative programme is a possibility, since several universities require Class 12 Maths even from Arts students."
+    },
+    {
+      "question": "Which is better for law — Arts or Commerce?",
+      "answer": "Both are eligible and neither is preferred by CLAT. Arts with Political Science helps slightly with legal reasoning; Commerce helps slightly in corporate law later. The difference is small compared to preparation quality."
+    },
+    {
+      "question": "When should CLAT preparation start?",
+      "answer": "Class 11. The paper is dominated by reading comprehension and reasoning, which improve gradually. Students who start in Class 12 are competing against two years of someone else's reading."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "Miranda House",
+      "href": "/colleges/miranda-house",
+      "note": "Women's college known for arts and science. Admission through CUET UG."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "href": "/colleges/jmi-delhi",
+      "note": "Central university with mass communication, arts and sciences programmes. Admission through its entrance process or CUET UG."
+    },
+    {
+      "name": "School of Planning and Architecture (SPA) Delhi",
+      "href": "/colleges/school-of-planning-and-architecture-new-delhi",
+      "note": "Architecture and planning route. Admission through JEE Main Paper 2."
+    }
+  ]
+}

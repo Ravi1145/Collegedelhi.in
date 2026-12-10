@@ -1,0 +1,702 @@
+[
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [
+    "Physics",
+    "Chemistry",
+    "Biology"
+   ],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "total": 0,
+   "perYear": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false,
+   "min": 1628,
+   "max": 1000000
+  },
+  "avgSalary": {
+   "min": 600000,
+   "max": 2000000
+  },
+  "_id": "6a25703c14b502f9712593ab",
+  "name": "MBBS",
+  "fullName": "Bachelor of Medicine and Bachelor of Surgery",
+  "shortName": "MBBS",
+  "slug": "mbbs",
+  "level": "UG",
+  "stream": "Medical",
+  "mode": "Full-time",
+  "duration": "5.5 Years",
+  "description": "MBBS is the primary medical degree in India. AIIMS Delhi, Maulana Azad Medical College, and LHMC are among Delhi's top MBBS colleges. Entry is exclusively through NEET.",
+  "highlights": [
+   {
+    "title": "Entry Exam",
+    "value": "NEET Only"
+   },
+   {
+    "title": "AIIMS Delhi Rank",
+    "value": "#1 Medical India"
+   },
+   {
+    "title": "Govt Fees",
+    "value": "₹2K-₹80K/Year"
+   },
+   {
+    "title": "Duration",
+    "value": "5.5 Years"
+   },
+   {
+    "title": "Employment",
+    "value": "100%"
+   },
+   {
+    "title": "Internship",
+    "value": "Govt Hospital"
+   }
+  ],
+  "entranceExams": [
+   "NEET",
+   "INI-CET"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "AIIMS",
+   "Apollo",
+   "Max Healthcare",
+   "Fortis",
+   "Government Hospitals"
+  ],
+  "careerOptions": [
+   "Doctor (General)",
+   "Specialist (MD/MS)",
+   "Surgeon",
+   "Medical Researcher",
+   "Healthcare Entrepreneur"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.974Z",
+  "updatedAt": "2026-06-07T14:19:40.695Z",
+  "meta_desc": "",
+  "meta_title": "",
+  "specialization": ""
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 50000,
+   "max": 300000,
+   "perYear": 100000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 350000,
+   "max": 700000
+  },
+  "_id": "6a25703c14b502f9712593ae",
+  "name": "BBA",
+  "fullName": "Bachelor of Business Administration",
+  "shortName": "BBA",
+  "slug": "bba",
+  "level": "UG",
+  "stream": "Management",
+  "mode": "Full-time",
+  "duration": "3 Years",
+  "description": "BBA is a 3-year undergraduate business management program. It prepares students for management roles and serves as a stepping stone to MBA. Delhi University and IP University colleges offer excellent BBA programs.",
+  "highlights": [
+   {
+    "title": "Entry Exam",
+    "value": "CUET/IPU CET"
+   },
+   {
+    "title": "MBA Pathway",
+    "value": "Direct Progression"
+   },
+   {
+    "title": "Industry Internships",
+    "value": "Mandatory"
+   },
+   {
+    "title": "Avg Starting Salary",
+    "value": "₹4-8 LPA"
+   },
+   {
+    "title": "Duration",
+    "value": "3 Years"
+   },
+   {
+    "title": "Entrepreneurship",
+    "value": "Strong Focus"
+   }
+  ],
+  "entranceExams": [
+   "CUET",
+   "IPU CET",
+   "DU JAT"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "KPMG",
+   "Deloitte",
+   "EY",
+   "PwC",
+   "Amazon",
+   "Flipkart",
+   "HDFC Bank",
+   "ICICI Bank"
+  ],
+  "careerOptions": [
+   "Business Analyst",
+   "Sales Manager",
+   "HR Executive",
+   "Marketing Executive",
+   "Entrepreneur"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.974Z",
+  "updatedAt": "2026-06-07T13:21:00.974Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [
+    "Mathematics/Computer Science"
+   ],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 30000,
+   "max": 200000,
+   "perYear": 80000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 350000,
+   "max": 800000
+  },
+  "_id": "6a25703c14b502f9712593ad",
+  "name": "BCA",
+  "fullName": "Bachelor of Computer Applications",
+  "shortName": "BCA",
+  "slug": "bca",
+  "level": "UG",
+  "stream": "Computer Application",
+  "mode": "Full-time",
+  "duration": "3 Years",
+  "description": "BCA is a 3-year undergraduate program focused on computer science and applications. Ideal for students who want to enter IT industry after 12th without engineering entrance exams.",
+  "highlights": [
+   {
+    "title": "Entry",
+    "value": "No Entrance (Most)"
+   },
+   {
+    "title": "Duration",
+    "value": "3 Years"
+   },
+   {
+    "title": "Focus",
+    "value": "Programming + Web + DB"
+   },
+   {
+    "title": "Avg Starting Salary",
+    "value": "₹4-6 LPA"
+   },
+   {
+    "title": "Next Step",
+    "value": "MCA/MBA"
+   },
+   {
+    "title": "Fees",
+    "value": "Very Affordable"
+   }
+  ],
+  "entranceExams": [
+   "IPU CET",
+   "DU JAT",
+   "CUET"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "TCS",
+   "Infosys",
+   "Wipro",
+   "HCL",
+   "Tech Mahindra",
+   "Accenture"
+  ],
+  "careerOptions": [
+   "Software Developer",
+   "Web Developer",
+   "System Analyst",
+   "Database Administrator",
+   "IT Support"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.974Z",
+  "updatedAt": "2026-06-07T13:21:00.974Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 45,
+   "requiredSubjects": [],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 30000,
+   "max": 500000,
+   "perYear": 100000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 500000,
+   "max": 2000000
+  },
+  "_id": "6a25703c14b502f9712593ac",
+  "name": "LLB",
+  "fullName": "Bachelor of Laws",
+  "shortName": "LLB",
+  "slug": "llb",
+  "level": "UG",
+  "stream": "Law",
+  "mode": "Full-time",
+  "duration": "5 Years",
+  "description": "LLB (5-year integrated) is the primary law degree in India. Delhi has top law colleges including NLU Delhi, Faculty of Law DU, and Jamia Law Faculty. Entry is through CLAT for NLUs.",
+  "highlights": [
+   {
+    "title": "Entry Exam",
+    "value": "CLAT/CUET"
+   },
+   {
+    "title": "NLU Delhi Rank",
+    "value": "#2 Law India"
+   },
+   {
+    "title": "Supreme Court",
+    "value": "Proximity"
+   },
+   {
+    "title": "Duration",
+    "value": "5-Year Integrated"
+   },
+   {
+    "title": "Internships",
+    "value": "Delhi HC + SC"
+   },
+   {
+    "title": "Career Scope",
+    "value": "Corporate + Litigation"
+   }
+  ],
+  "entranceExams": [
+   "CLAT",
+   "AILET",
+   "IPU CET"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "Supreme Court",
+   "Delhi High Court",
+   "AZB & Partners",
+   "Trilegal",
+   "Shardul Amarchand"
+  ],
+  "careerOptions": [
+   "Advocate",
+   "Corporate Lawyer",
+   "Judicial Services",
+   "Legal Consultant",
+   "Public Prosecutor"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.974Z",
+  "updatedAt": "2026-06-07T13:21:00.974Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [
+    "Accountancy",
+    "Economics"
+   ],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 12000,
+   "max": 50000,
+   "perYear": 15000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 300000,
+   "max": 800000
+  },
+  "_id": "6a25703c14b502f9712593af",
+  "name": "B.Com",
+  "fullName": "Bachelor of Commerce",
+  "shortName": "B.Com",
+  "slug": "bcom",
+  "level": "UG",
+  "stream": "Commerce",
+  "mode": "Full-time",
+  "duration": "3 Years",
+  "description": "B.Com is a 3-year undergraduate commerce program offered by Delhi University top colleges like SRCC, Shri Ram College, and Hansraj. Entry through CUET.",
+  "highlights": [
+   {
+    "title": "SRCC",
+    "value": "Top B.Com India"
+   },
+   {
+    "title": "Entry Exam",
+    "value": "CUET"
+   },
+   {
+    "title": "Focus",
+    "value": "Finance + Accounting + Economics"
+   },
+   {
+    "title": "Next Step",
+    "value": "CA/MBA"
+   },
+   {
+    "title": "Fees",
+    "value": "Very Affordable (DU)"
+   },
+   {
+    "title": "Duration",
+    "value": "3 Years"
+   }
+  ],
+  "entranceExams": [
+   "CUET"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "KPMG",
+   "Deloitte",
+   "EY",
+   "PwC",
+   "HDFC",
+   "Axis Bank",
+   "ICICI Bank"
+  ],
+  "careerOptions": [
+   "Chartered Accountant",
+   "Financial Analyst",
+   "Cost Accountant",
+   "Banker",
+   "Investment Analyst"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.974Z",
+  "updatedAt": "2026-06-07T13:21:00.974Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 75,
+   "requiredSubjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics"
+   ],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 150000,
+   "max": 400000,
+   "perYear": 175000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 500000,
+   "max": 1500000
+  },
+  "_id": "6a25703c14b502f9712593a9",
+  "name": "B.Tech",
+  "fullName": "Bachelor of Technology",
+  "shortName": "B.Tech",
+  "slug": "btech",
+  "level": "UG",
+  "stream": "Engineering",
+  "mode": "Full-time",
+  "duration": "4 Years",
+  "description": "B.Tech is a 4-year undergraduate engineering program available in specializations like Computer Science, Electronics, Mechanical, Civil, and more. Entry is through JEE Main/Advanced or state-level CETs.",
+  "highlights": [
+   {
+    "title": "Entry Exam",
+    "value": "JEE Main/Advanced"
+   },
+   {
+    "title": "Specializations",
+    "value": "20+"
+   },
+   {
+    "title": "Fees/Year (Govt)",
+    "value": "₹1.5L-₹2.5L"
+   },
+   {
+    "title": "Avg Starting Salary",
+    "value": "₹6-10 LPA"
+   },
+   {
+    "title": "Duration",
+    "value": "4 Years"
+   },
+   {
+    "title": "Career Scope",
+    "value": "Global"
+   }
+  ],
+  "entranceExams": [
+   "JEE Main",
+   "JEE Advanced",
+   "IPU CET",
+   "BITSAT"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "Google",
+   "Microsoft",
+   "Amazon",
+   "TCS",
+   "Infosys",
+   "Wipro",
+   "IBM",
+   "Samsung"
+  ],
+  "careerOptions": [
+   "Software Engineer",
+   "Data Scientist",
+   "Product Manager",
+   "Hardware Engineer",
+   "Research Scientist"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.973Z",
+  "updatedAt": "2026-06-07T13:21:00.973Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [],
+   "graduationRequired": false,
+   "workExperienceYears": 0
+  },
+  "fees": {
+   "min": 50000,
+   "max": 2000000,
+   "perYear": 400000,
+   "total": 0,
+   "hostelPerYear": 0,
+   "otherCharges": 0,
+   "scholarshipAvailable": false
+  },
+  "avgSalary": {
+   "min": 800000,
+   "max": 3000000
+  },
+  "_id": "6a25703c14b502f9712593aa",
+  "name": "MBA",
+  "fullName": "Master of Business Administration",
+  "shortName": "MBA",
+  "slug": "mba",
+  "level": "PG",
+  "stream": "Management",
+  "mode": "Full-time",
+  "duration": "2 Years",
+  "description": "MBA is a 2-year postgraduate management program that develops business leadership skills. Top Delhi colleges like FMS, IIT Delhi DMS, and MDI offer MBA programs with exceptional placements.",
+  "highlights": [
+   {
+    "title": "Entry Exam",
+    "value": "CAT/GMAT"
+   },
+   {
+    "title": "FMS Delhi Fees",
+    "value": "₹50K Total"
+   },
+   {
+    "title": "Avg Placement",
+    "value": "₹15-34 LPA"
+   },
+   {
+    "title": "Specializations",
+    "value": "6+"
+   },
+   {
+    "title": "Duration",
+    "value": "2 Years"
+   },
+   {
+    "title": "Global Internships",
+    "value": "Available"
+   }
+  ],
+  "entranceExams": [
+   "CAT",
+   "GMAT",
+   "XAT",
+   "SNAP",
+   "MAT"
+  ],
+  "applicationMode": "Online",
+  "topRecruiters": [
+   "McKinsey",
+   "BCG",
+   "Deloitte",
+   "Goldman Sachs",
+   "Amazon",
+   "Flipkart",
+   "HDFC",
+   "Kotak"
+  ],
+  "careerOptions": [
+   "Business Analyst",
+   "Product Manager",
+   "Consultant",
+   "Investment Banker",
+   "Marketing Manager"
+  ],
+  "skills": [],
+  "specializations": [],
+  "subjects": [],
+  "totalCollegesOffering": 0,
+  "pros": [],
+  "cons": [],
+  "relatedCourses": [],
+  "image_filename": "",
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "approved",
+  "averageRating": 0,
+  "reviewCount": 0,
+  "createdBy": "admin",
+  "importantDates": [],
+  "topColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:00.973Z",
+  "updatedAt": "2026-06-07T13:21:00.973Z"
+ }
+]

@@ -1,0 +1,250 @@
+{
+  "slug": "class-11-commerce-no-maths",
+  "class": 11,
+  "track": "Commerce (without Maths)",
+  "title": "Class 11 Commerce without Maths Roadmap",
+  "tagline": "Accounts, Economics and Business Studies — lighter quantitative load, and a smaller set of open doors",
+  "forWhom": "Students heading for CA, CS, B.Com, BBA, hotel management or media, who are certain they will not need Class 12 Maths. Choose this deliberately, not because Maths felt difficult.",
+  "duration": "2 years, with professional-course foundations running alongside",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "CA Foundation",
+    "CUET",
+    "CLAT"
+  ],
+  "subjects": {
+    "core": [
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "English"
+    ],
+    "optional": [
+      "Secretarial Practice (some state boards)",
+      "Informatics Practices",
+      "Entrepreneurship",
+      "Psychology"
+    ],
+    "boardNote": "Without Maths you typically take an extra elective such as Informatics Practices or Entrepreneurship instead. Be aware what this closes: economics honours at most central universities, IPMAT, actuarial science and several quantitative finance programmes all require Class 12 Maths."
+  },
+  "studyMix": [
+    {
+      "subject": "Accountancy",
+      "percent": 32
+    },
+    {
+      "subject": "Economics",
+      "percent": 24
+    },
+    {
+      "subject": "Business Studies",
+      "percent": 22
+    },
+    {
+      "subject": "English",
+      "percent": 14
+    },
+    {
+      "subject": "Elective",
+      "percent": 8
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun (Class 11)",
+      "school": "Introduction to Accounting, Recording Transactions, Nature and Purpose of Business, Introduction to Microeconomics.",
+      "prep": "Accountancy is cumulative — a weak journal-entry base breaks everything after it. Do every textbook question, not the selected ones.",
+      "milestone": "Journal, ledger and trial balance completed without referring to examples."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Depreciation, Bills of Exchange, Forms of Business Organisation, Consumer Equilibrium. First unit tests.",
+      "prep": "If CA is the target, begin CA Foundation's Accounting and Business Law papers alongside school — the overlap is large and this is the whole advantage of starting early.",
+      "milestone": "Depreciation applied correctly across all formats."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Financial Statements, Rectification of Errors, Business Services, Producer Behaviour.",
+      "prep": "Start CUET or SET preparation if a specific college is the goal. Both test aptitude and language, not board chapters.",
+      "milestone": "Final accounts with adjustments completed accurately under time pressure."
+    },
+    {
+      "period": "Jan–Mar (Class 11 finals)",
+      "school": "Computerised Accounting, Forms of Market, Emerging Modes of Business. Class 11 finals.",
+      "prep": "Full Class 11 revision. Confirm that nothing on your target list needs Class 12 Maths — this is the last comfortable moment to add it back.",
+      "milestone": "Class 11 revised, and every target course checked for a Maths requirement."
+    },
+    {
+      "period": "Apr–Jun (Class 12)",
+      "school": "Partnership Accounts, Nature and Significance of Management, National Income.",
+      "prep": "Partnership Accounts is the highest-weight Class 12 topic and the most common source of lost board marks. Class 12 and Class 11 revision run 70:30.",
+      "milestone": "Partnership admission and retirement problems solved without errors."
+    },
+    {
+      "period": "Jul–Sep (Class 12)",
+      "school": "Company Accounts, Principles of Management, Money and Banking. Prelims approach.",
+      "prep": "CA Foundation attempts fall around May–June and December; the December attempt sits inside prelims, so plan for it deliberately.",
+      "milestone": "Share and debenture issues understood rather than pattern-matched."
+    },
+    {
+      "period": "Oct–Dec (Class 12)",
+      "school": "Financial Statement Analysis, Cash Flow, Marketing and Financial Management, Government Budget. Prelims.",
+      "prep": "Complete the syllabus by December. CUET and SET registrations usually open in this window.",
+      "milestone": "Syllabus complete and entrance registrations submitted."
+    },
+    {
+      "period": "Jan–Mar (Class 12 finals)",
+      "school": "CBSE and state board exams, typically February–March.",
+      "prep": "Board marks matter for eligibility and for direct B.Com and BBA admission at many private universities; DU allocates seats on CUET UG scores.",
+      "milestone": "Boards written and entrance applications filed on time."
+    }
+  ],
+  "exams": [
+    {
+      "name": "CA Foundation",
+      "when": "Typically two attempts a year, around May–June and December",
+      "months": [
+        5,
+        6,
+        12
+      ],
+      "eligibility": "Class 12 pass. Registration possible after Class 10 with a waiting period.",
+      "why": "The entry point to Chartered Accountancy. Class 12 Maths is not required, which is why this track stays viable for CA.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Entry to central university B.Com programmes. Note that economics honours generally requires Maths.",
+      "href": "/exams"
+    },
+    {
+      "name": "CLAT",
+      "when": "Usually early December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 with the minimum aggregate; any stream is eligible.",
+      "why": "Five-year integrated law. Fully open without Maths.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "CA Foundation → Intermediate → Articleship → Final. No Class 12 Maths needed."
+    },
+    {
+      "role": "Company Secretary",
+      "salary": "₹5–10 LPA at entry",
+      "path": "CS Executive Entrance → Executive → Professional."
+    },
+    {
+      "role": "Corporate Lawyer",
+      "salary": "₹6–15 LPA at entry",
+      "path": "CLAT → five-year BA LLB → corporate practice."
+    },
+    {
+      "role": "Hotel Management / Hospitality",
+      "salary": "₹3–7 LPA at entry",
+      "path": "BHM → operations or F&B management."
+    },
+    {
+      "role": "Digital Marketer",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Com or BBA → certification → agency or in-house role."
+    },
+    {
+      "role": "HR / Corporate Communications",
+      "salary": "₹4–8 LPA at entry",
+      "path": "B.Com or BBA → MBA HR."
+    },
+    {
+      "role": "Entrepreneur / Family Business",
+      "salary": "Highly variable",
+      "path": "BBA or B.Com plus practical exposure."
+    },
+    {
+      "role": "Banking / Financial Services",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Com → bank exams or private-sector entry roles."
+    }
+  ],
+  "dos": [
+    "Confirm every target course's Maths requirement before dropping it — this is the decision that defines the track.",
+    "Do every Accountancy problem in the textbook; the subject rewards volume of practice.",
+    "Start CA Foundation alongside Class 11 if CA is the goal — that overlap is the whole advantage.",
+    "Protect the board percentage; eligibility and many private-university admissions depend on it.",
+    "Read business news daily. Interviews and group discussions assume it."
+  ],
+  "donts": [
+    "Do not drop Maths simply because it felt hard in Class 10. Drop it because nothing you want requires it.",
+    "Do not assume this is the easy Commerce option — CA is equally demanding either way.",
+    "Do not memorise Business Studies answers; board papers increasingly ask application questions.",
+    "Do not plan on economics honours or IPMAT — both generally require Class 12 Maths.",
+    "Do not leave Partnership and Company Accounts to the final revision."
+  ],
+  "mistakes": [
+    "Dropping Maths in Class 11, then finding in Class 12 that the target programme requires it.",
+    "Treating this as the low-effort route and being surprised by CA Foundation.",
+    "Preparing for CUET from board chapters — it tests aptitude, not syllabus.",
+    "Choosing a college that clashes with CA articleship timing.",
+    "Neglecting English, which carries heavy weight in every management and law entrance."
+  ],
+  "faqs": [
+    {
+      "question": "Can I do CA without Maths?",
+      "answer": "Yes. CA Foundation does not require Class 12 Maths. The Business Mathematics paper is slightly easier with a Maths background, but the route is fully open without it."
+    },
+    {
+      "question": "What exactly does dropping Maths close?",
+      "answer": "Economics honours at most central universities, IPMAT, actuarial science and several quantitative finance programmes. It does not close CA, CS, law, BBA, B.Com or hotel management."
+    },
+    {
+      "question": "Can I add Maths back in Class 12?",
+      "answer": "Almost never. Boards treat the Class 11 subject combination as fixed, and Class 12 Maths assumes the Class 11 syllabus. Decide before the Class 11 final exams."
+    },
+    {
+      "question": "Is B.Com without Maths weaker in the job market?",
+      "answer": "Not materially. Employers look at the degree, internships and any professional qualification. The Maths decision matters for course eligibility, not for hiring."
+    },
+    {
+      "question": "When should CA Foundation preparation start?",
+      "answer": "Class 11, alongside school. Class 11 Accountancy overlaps substantially with the CA Foundation Accounting paper, so preparing together is far more efficient."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Shri Ram College of Commerce (SRCC)",
+      "href": "/colleges/shri-ram-college-of-commerce",
+      "note": "One of India's best-known B.Com (Hons) colleges. Admission through CUET UG."
+    },
+    {
+      "name": "Lady Shri Ram College (LSR)",
+      "href": "/colleges/lsr-delhi",
+      "note": "Women's college with strong arts, commerce and economics programmes. Admission through CUET UG."
+    },
+    {
+      "name": "Faculty of Management Studies (FMS)",
+      "href": "/colleges/fms-delhi",
+      "note": "Postgraduate management route after graduation, via CAT."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

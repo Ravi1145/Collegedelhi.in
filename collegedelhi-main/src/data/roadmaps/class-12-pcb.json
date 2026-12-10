@@ -1,0 +1,235 @@
+{
+  "slug": "class-12-pcb",
+  "class": 12,
+  "track": "PCB",
+  "title": "Class 12 PCB Roadmap",
+  "tagline": "Execution year — NEET is one paper, one day, and there is no second attempt this cycle",
+  "forWhom": "Class 12 PCB students. The direction is set; this year is about finishing the syllabus by December and building 200 minutes of exam stamina.",
+  "duration": "1 year, ending with boards and NEET, then counselling",
+  "difficulty": "Very High",
+  "examFocus": [
+    "NEET UG",
+    "CUET",
+    "AIIMS Nursing"
+  ],
+  "subjects": {
+    "core": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "English"
+    ],
+    "optional": [
+      "Mathematics",
+      "Psychology",
+      "Physical Education"
+    ],
+    "boardNote": "Some state boards split Biology into Botany and Zoology as separate papers; CBSE keeps one. NEET follows NCERT regardless of board, so state-board students must read NCERT Biology cover to cover rather than assuming the state textbook covers it. It does not."
+  },
+  "studyMix": [
+    {
+      "subject": "Biology",
+      "percent": 36
+    },
+    {
+      "subject": "Chemistry",
+      "percent": 28
+    },
+    {
+      "subject": "Physics",
+      "percent": 26
+    },
+    {
+      "subject": "English & others",
+      "percent": 10
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Reproduction in Organisms, Sexual Reproduction in Flowering Plants, Solid State, Solutions, Electrostatics.",
+      "prep": "Class 12 syllabus and Class 11 revision at roughly 70:30. NEET registration usually opens in this window — missing it ends the year before it starts.",
+      "milestone": "Biology Unit 1 complete with a weekly Class 11 revision slot in place."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Genetics and Evolution, Human Health and Disease, Electrochemistry, Chemical Kinetics, Current Electricity. Prelims approach.",
+      "prep": "Genetics carries heavy NEET weight and rewards practice over reading. Two full 200-minute mocks a week, each with a written error log.",
+      "milestone": "Genetics numericals solved without hesitation; error log showing mistakes not repeating."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Biotechnology, Ecology, p-block and d-block, Biomolecules, Optics. Board practicals and prelims.",
+      "prep": "Finish by December. Ecology is the highest marks-per-hour chapter in NEET — never leave it for the final week. Physics is where PCB students lose the most rank.",
+      "milestone": "Full syllabus complete; January onwards is revision and mocks only."
+    },
+    {
+      "period": "Jan",
+      "school": "Prelims and board revision.",
+      "prep": "Board syllabus revision plus one NEET mock a week to hold stamina. Do not abandon mocks entirely for boards — 200 minutes of focus decays fast.",
+      "milestone": "Board revision on track with weekly mock stamina maintained."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March.",
+      "prep": "Boards take priority, but NEET is roughly six weeks after the last paper. That transition needs a written plan made in December.",
+      "milestone": "Board papers written with the post-board NEET plan already on paper."
+    },
+    {
+      "period": "Apr (final NEET run)",
+      "school": "Board practicals wrap up.",
+      "prep": "Full-length mocks every alternate day, each followed by analysis. Revise NCERT Biology diagrams and Ecology one final time.",
+      "milestone": "At least fifteen full NEET mocks completed across the year, with rising scores."
+    },
+    {
+      "period": "May (NEET)",
+      "school": "Exam month.",
+      "prep": "NEET is usually early May. Keep a backup route alive even if confident — B.Pharm, nursing and allied-health admissions run on their own dates and cost little extra.",
+      "milestone": "NEET attempted, and a fallback entrance attempted alongside."
+    },
+    {
+      "period": "Jun–Aug (counselling)",
+      "school": "Results and admission.",
+      "prep": "NEET counselling runs in rounds through MCC and state authorities. Assemble domicile, category and income documents in May. Decide your fallback before results, not after.",
+      "milestone": "Counselling documents ready and a written fallback plan agreed with family."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NEET UG",
+      "when": "Usually early May",
+      "months": [
+        5
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, Biology and a minimum aggregate. Minimum age 17 by 31 December of the admission year.",
+      "why": "The only entrance for MBBS, BDS, BAMS, BHMS and veterinary admission in India. There is no alternative route.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Route into central university B.Sc and life-science programmes.",
+      "href": "/exams"
+    },
+    {
+      "name": "Institute nursing entrances",
+      "when": "Varies, typically May–July",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "eligibility": "Class 12 with PCB and a minimum aggregate.",
+      "why": "B.Sc Nursing at AIIMS and other central institutes runs its own cycle.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Doctor (MBBS)",
+      "salary": "₹6–12 LPA after internship",
+      "path": "NEET → MBBS (5.5 years) → NEET PG for specialisation."
+    },
+    {
+      "role": "Dentist (BDS)",
+      "salary": "₹3–6 LPA at entry",
+      "path": "NEET → BDS (5 years) → practice or MDS."
+    },
+    {
+      "role": "Pharmacist / Pharma Industry",
+      "salary": "₹3–7 LPA at entry",
+      "path": "B.Pharm via the relevant entrance route → industry, regulatory affairs or M.Pharm."
+    },
+    {
+      "role": "Physiotherapist",
+      "salary": "₹3–6 LPA at entry",
+      "path": "BPT (4.5 years) → clinical or sports practice."
+    },
+    {
+      "role": "Clinical Research Associate",
+      "salary": "₹4–8 LPA at entry",
+      "path": "B.Pharm or life sciences → clinical research certification."
+    },
+    {
+      "role": "Biotechnologist",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Sc or B.Tech Biotechnology → M.Sc or industry R&D."
+    },
+    {
+      "role": "Veterinary Doctor",
+      "salary": "₹4–8 LPA at entry",
+      "path": "NEET → BVSc (5.5 years)."
+    }
+  ],
+  "dos": [
+    "Finish the syllabus by December; January onwards must be revision and mocks.",
+    "Give Physics real time — it is where PCB students lose the most rank.",
+    "Keep weekly mocks running even during board revision; 200 minutes of focus is a trained skill.",
+    "Keep a backup route alongside NEET. The syllabus overlap makes it nearly free.",
+    "Agree a written fallback plan with family before results, not after."
+  ],
+  "donts": [
+    "Do not read Biology passively because it feels comfortable. Reading is not retention.",
+    "Do not leave Ecology and Biotechnology for the last week — they are the cheapest marks in the paper.",
+    "Do not abandon mocks for two months during boards; stamina decays quickly.",
+    "Do not rely on coaching modules while NCERT sits half-read.",
+    "Do not plan only for MBBS. A below-target score with no second option costs a whole year."
+  ],
+  "mistakes": [
+    "Missing the NEET registration window or the age-eligibility cut-off.",
+    "Postponing Physics until the final months, when the backlog is unrecoverable.",
+    "Attempting mocks without analysing them.",
+    "Assuming the state-board textbook covers the NEET syllabus. It does not.",
+    "Having no fallback, then losing a year to a drop decision made in panic."
+  ],
+  "faqs": [
+    {
+      "question": "Can I get MBBS without NEET?",
+      "answer": "No. NEET is the only entrance for MBBS, BDS, BAMS, BHMS and veterinary admission across India, in both government and private colleges."
+    },
+    {
+      "question": "Should I keep taking mocks during board exams?",
+      "answer": "At least one a week. NEET is roughly six weeks after the last board paper, and 200 minutes of sustained focus decays fast if left unpractised for two months."
+    },
+    {
+      "question": "Is a drop year worth it?",
+      "answer": "Sometimes, but decide it on evidence — mock scores, what specifically went wrong, and whether that is fixable in a year. Deciding in the week results arrive is deciding in panic."
+    },
+    {
+      "question": "Should I keep a backup if I am confident about NEET?",
+      "answer": "Yes. B.Pharm, nursing, agriculture and allied-health courses admit through their own routes and dates, the syllabus overlap makes preparation nearly free, and it is the difference between a fallback and no fallback."
+    },
+    {
+      "question": "How many NEET mocks should I take?",
+      "answer": "Fifteen to twenty full-length across the year, each properly analysed. Twenty analysed mocks beat fifty unanalysed ones."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "AIIMS Delhi",
+      "href": "/colleges/aiims-delhi",
+      "note": "India's most sought-after NEET UG destination."
+    },
+    {
+      "name": "Vardhman Mahavir Medical College (VMMC)",
+      "href": "/colleges/vardhman-mahavir-medical-college",
+      "note": "Government medical college. Admission through NEET UG."
+    },
+    {
+      "name": "ABVIMS & Dr. RML Hospital",
+      "href": "/colleges/atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-ram-manohar-lohia-hospital",
+      "note": "Government medical institute. Admission through NEET UG."
+    },
+    {
+      "name": "Sri Venkateswara College (DU)",
+      "href": "/colleges/sri-venkateswara-college",
+      "note": "DU science and humanities college. Admission through CUET UG."
+    }
+  ]
+}

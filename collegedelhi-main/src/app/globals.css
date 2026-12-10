@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #0A1628;
+  /* Brand navy — primary dark color used across header, footer, cards, AI sections */
+  --color-primary: #0A1628;
+  --color-secondary: #1E3A5F;
+  /* Aliases so bg-navy / text-navy / border-navy work as utility classes */
+  --color-navy: #0A1628;
+  --color-navy-light: #1E3A5F;
+  /* Orange CTA — all primary action buttons (same as College Pune) */
+  --color-accent: #FF6B2C;
+  --color-orange: #FF6B2C;
+  /* Semantic */
+  --color-surface: #F8FAFC;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-muted: #64748b;
+  --font-heading: var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+/* ── College Pune palette ──────────────────────────────────────────────
+   Every red-* utility renders as the matching orange shade: red-600 (button fill) = orange-500,
+   red-700 (hover / strong text) = orange-600, and so on one step down. Use the danger token or
+   rose-* where a true error red is needed. */
+@theme {
+  --color-red-50:  #fff7ed;
+  --color-red-100: #ffedd5;
+  --color-red-200: #fed7aa;
+  --color-red-300: #fdba74;
+  --color-red-400: #fb923c;
+  --color-red-500: #f97316;
+  --color-red-600: #f97316;
+  --color-red-700: #ea580c;
+  --color-red-800: #c2410c;
+  --color-red-900: #9a3412;
+  --color-red-950: #7c2d12;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body, system-ui, sans-serif);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading, system-ui, sans-serif);
+}
+
+/* ── Marquee ── */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-33.3333%); }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+/* ── News sidebar auto-scroll ── */
+@keyframes newsScroll {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+.animate-news-scroll {
+  animation: newsScroll 30s linear infinite;
+}
+
+/* ── Guides horizontal scroll ── */
+@keyframes guidesScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-guides-scroll {
+  animation: guidesScroll 40s linear infinite;
+}
+
+.guides-pause-on-hover:hover .animate-guides-scroll {
+  animation-play-state: paused;
+}
+
+/* ── Existing animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+.animate-fade-in-up-delayed {
+  animation: fadeInUp 0.5s ease-out 0.25s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up,
+  .animate-fade-in-up-delayed {
+    animation: none;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.line-clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

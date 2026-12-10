@@ -1,0 +1,241 @@
+{
+  "slug": "class-11-pcb",
+  "class": 11,
+  "track": "PCB",
+  "title": "Class 11 PCB Roadmap",
+  "tagline": "Physics, Chemistry, Biology — the route to medicine, pharmacy and life sciences",
+  "forWhom": "Students aiming at MBBS, BDS, BAMS, pharmacy, physiotherapy, nursing, biotechnology or life-science research. PCB rewards retention and precision more than mathematical speed.",
+  "duration": "2 years (Class 11 + 12), with NEET at the end of Class 12",
+  "difficulty": "High",
+  "examFocus": [
+    "NEET UG",
+    "CUET",
+    "AIIMS Nursing"
+  ],
+  "subjects": {
+    "core": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "English"
+    ],
+    "optional": [
+      "Mathematics (making it PCMB)",
+      "Psychology",
+      "Physical Education",
+      "Computer Science"
+    ],
+    "boardNote": "Some state boards split Biology into Botany and Zoology as separate papers; CBSE keeps a single Biology paper. NEET follows the NCERT syllabus regardless of your board, so CBSE and state-board students both need NCERT Biology cover to cover. State-board students should not assume their textbook covers everything NEET asks."
+  },
+  "studyMix": [
+    {
+      "subject": "Biology",
+      "percent": 35
+    },
+    {
+      "subject": "Chemistry",
+      "percent": 30
+    },
+    {
+      "subject": "Physics",
+      "percent": 25
+    },
+    {
+      "subject": "English & others",
+      "percent": 10
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun (Class 11 starts)",
+      "school": "The Living World, Biological Classification, Plant Kingdom, Units & Measurements, Basic Concepts of Chemistry. Biology looks easy here and is not — the vocabulary load starts now.",
+      "prep": "Read NCERT Biology like a textbook, not a reference. Every line is examinable. Start making one-page chapter summaries in your own words.",
+      "milestone": "NCERT Biology Units 1–2 read twice with self-made summaries."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Cell Structure, Biomolecules, Plant Physiology, Laws of Motion, Chemical Bonding. First unit tests.",
+      "prep": "Begin chapter-wise NEET previous-year questions right after each chapter. Physics is where most PCB students lose marks — do not postpone it because Biology feels more comfortable.",
+      "milestone": "Attempting NEET previous-year Biology questions with above 70% accuracy."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Human Physiology (Digestion, Breathing, Circulation, Excretion), Thermodynamics, Equilibrium, Organic Chemistry basics.",
+      "prep": "Human Physiology is the single heaviest NEET scoring area — give it disproportionate time. Start weekly 180-minute full-pattern tests.",
+      "milestone": "Human Physiology diagrams reproducible from memory, correctly labelled."
+    },
+    {
+      "period": "Jan–Mar (Class 11 finals)",
+      "school": "Neural and Chemical Coordination, Locomotion, Hydrocarbons, Waves. Class 11 final exams.",
+      "prep": "First full Class 11 revision. Three full NEET-pattern mocks to build the 180-question, 200-minute stamina.",
+      "milestone": "Class 11 revised end-to-end with a written list of your ten weakest chapters."
+    },
+    {
+      "period": "Apr–Jun (Class 12 starts)",
+      "school": "Reproduction in Organisms, Sexual Reproduction in Flowering Plants, Solid State, Solutions, Electrostatics.",
+      "prep": "Class 12 syllabus plus Class 11 revision in parallel, roughly 70:30. NEET registration usually opens in this window — do not miss it.",
+      "milestone": "Class 12 Biology Unit 1 complete with a Class 11 revision slot running weekly."
+    },
+    {
+      "period": "Jul–Sep (Class 12)",
+      "school": "Genetics and Evolution, Human Health and Disease, Electrochemistry, Chemical Kinetics, Current Electricity. Prelims approach.",
+      "prep": "Genetics carries heavy NEET weight and rewards practice over reading. Two full mocks a week with a written error log.",
+      "milestone": "Genetics numericals solved without hesitation; error log shows mistakes not repeating."
+    },
+    {
+      "period": "Oct–Dec (Class 12)",
+      "school": "Biotechnology, Ecology, p-block and d-block, Biomolecules, Optics. Board practicals and prelims.",
+      "prep": "Complete the syllabus by December. Ecology is the highest marks-per-hour chapter in NEET — never leave it for the last week.",
+      "milestone": "Full syllabus complete, revision-only phase begins in January."
+    },
+    {
+      "period": "Jan–Mar (Class 12 finals)",
+      "school": "CBSE and state board exams, typically February–March.",
+      "prep": "NEET is usually in early May, so boards and NEET revision overlap. Build the plan in December, not in February when panic sets in.",
+      "milestone": "Boards written and at least fifteen full NEET mocks completed."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NEET UG",
+      "when": "Usually early May",
+      "eligibility": "Class 12 with Physics, Chemistry, Biology and a minimum aggregate. Minimum age 17 by 31 December of the admission year.",
+      "why": "The single entrance for MBBS, BDS, BAMS, BHMS and veterinary courses across India. There is no alternative route.",
+      "href": "/exams",
+      "months": [
+        5
+      ]
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "eligibility": "Class 12 pass, subject combination must match the chosen programme.",
+      "why": "Route into central university B.Sc programmes and several life-science courses.",
+      "href": "/exams",
+      "months": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Institute nursing entrances",
+      "when": "Varies, typically May–July",
+      "eligibility": "Class 12 with PCB and a minimum aggregate.",
+      "why": "B.Sc Nursing at AIIMS and other central institutes runs its own admission cycle.",
+      "href": "/exams",
+      "months": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Doctor (MBBS)",
+      "salary": "₹6–12 LPA after internship",
+      "path": "NEET → MBBS (5.5 years including internship) → NEET PG for specialisation. The longest runway of any PCB route."
+    },
+    {
+      "role": "Dentist (BDS)",
+      "salary": "₹3–6 LPA at entry",
+      "path": "NEET → BDS (5 years) → practice or MDS."
+    },
+    {
+      "role": "Pharmacist / Pharma Industry",
+      "salary": "₹3–7 LPA at entry",
+      "path": "B.Pharm via the relevant entrance route → industry, regulatory affairs or M.Pharm."
+    },
+    {
+      "role": "Physiotherapist",
+      "salary": "₹3–6 LPA at entry",
+      "path": "BPT (4.5 years) → clinical practice or sports physiotherapy."
+    },
+    {
+      "role": "Biotechnologist",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Sc/B.Tech Biotechnology → M.Sc or industry R&D."
+    },
+    {
+      "role": "Clinical Research Associate",
+      "salary": "₹4–8 LPA at entry",
+      "path": "B.Pharm or life sciences → clinical research certification."
+    },
+    {
+      "role": "Nutritionist / Dietitian",
+      "salary": "₹3–6 LPA at entry",
+      "path": "B.Sc Nutrition → registered dietitian certification."
+    },
+    {
+      "role": "Veterinary Doctor",
+      "salary": "₹4–8 LPA at entry",
+      "path": "NEET → BVSc (5.5 years) → practice or government service."
+    }
+  ],
+  "dos": [
+    "Treat NCERT Biology as the primary source — NEET questions are lifted almost verbatim from it.",
+    "Give Physics real time. It is the lowest-scoring section for most PCB students and the easiest place to gain rank.",
+    "Draw and label diagrams by hand repeatedly; NEET tests recognition, not recall alone.",
+    "Build NEET stamina early — 200 minutes of sustained focus is a trained skill.",
+    "Have a written fallback plan (B.Pharm, BPT, B.Sc) before results, not after."
+  ],
+  "donts": [
+    "Do not read Biology passively because it feels comfortable. Reading is not retention.",
+    "Do not postpone Physics to Class 12 — the backlog becomes unrecoverable.",
+    "Do not skip Ecology and Biotechnology; they are high marks-per-hour chapters.",
+    "Do not rely on coaching modules alone while leaving NCERT half-read.",
+    "Do not assume a state-board textbook covers the full NEET syllabus. It does not."
+  ],
+  "mistakes": [
+    "Treating Biology as memorisation rather than understanding systems, which fails on application questions.",
+    "Ignoring Physics numericals until the final six months.",
+    "Attempting NEET mocks without analysing them — a mock you do not review is a wasted 200 minutes.",
+    "Missing the NEET registration window or the age-eligibility cut-off date.",
+    "Planning only for MBBS with no considered second option, which turns a below-target score into a lost year."
+  ],
+  "faqs": [
+    {
+      "question": "Can I get MBBS without NEET?",
+      "answer": "No. NEET is the only entrance for MBBS, BDS, BAMS, BHMS and veterinary admission across India, in both government and private colleges."
+    },
+    {
+      "question": "Is PCB useless if I do not clear NEET?",
+      "answer": "No. B.Pharm, BPT, B.Sc Nursing, Biotechnology, Microbiology, Agriculture and clinical research are all substantial careers."
+    },
+    {
+      "question": "Should I take PCMB to keep engineering open?",
+      "answer": "Only if you genuinely cannot decide and can carry the extra subject load without diluting all four. For most students the extra breadth costs more depth than it is worth."
+    },
+    {
+      "question": "How many hours a day does NEET preparation need?",
+      "answer": "Six to eight focused hours outside school in Class 12, closer to four to five in Class 11. Consistency across two years matters far more than heroic bursts before the exam."
+    },
+    {
+      "question": "Should I prepare a backup alongside NEET?",
+      "answer": "Yes. B.Pharm, agriculture, nursing and allied-health courses admit through their own university or state routes, and the syllabus overlap with NEET means the extra preparation cost is small. Check each course's route and dates for the year you apply."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "AIIMS Delhi",
+      "href": "/colleges/aiims-delhi",
+      "note": "India's most sought-after NEET UG destination."
+    },
+    {
+      "name": "ABVIMS & Dr. RML Hospital",
+      "href": "/colleges/atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-ram-manohar-lohia-hospital",
+      "note": "Government medical institute. Admission through NEET UG."
+    },
+    {
+      "name": "Vardhman Mahavir Medical College (VMMC)",
+      "href": "/colleges/vardhman-mahavir-medical-college",
+      "note": "Government medical college. Admission through NEET UG."
+    },
+    {
+      "name": "Sri Venkateswara College (DU)",
+      "href": "/colleges/sri-venkateswara-college",
+      "note": "DU science and humanities college. Admission through CUET UG."
+    }
+  ]
+}

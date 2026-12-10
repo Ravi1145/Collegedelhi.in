@@ -1,0 +1,206 @@
+{
+  "slug": "class-9-commerce-foundation",
+  "class": 9,
+  "track": "Commerce / CA Foundation",
+  "title": "Class 9 Commerce & CA Foundation Roadmap",
+  "tagline": "Business literacy and Maths discipline now — the CA route rewards students who start early",
+  "forWhom": "Class 9 students interested in business, money, markets or a family business, and anyone considering CA. There is no Commerce subject in Class 9, so this track is about Maths, Economics awareness and reading habits.",
+  "duration": "1 year, feeding into Class 10 and then the Commerce stream",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "NTSE / State Olympiad",
+    "IMO",
+    "Commerce olympiads",
+    "School board"
+  ],
+  "subjects": {
+    "core": [
+      "Mathematics",
+      "Social Science (includes Economics)",
+      "Science",
+      "English"
+    ],
+    "optional": [
+      "Computer Applications",
+      "A third language"
+    ],
+    "boardNote": "There is no Accountancy or Business Studies in Class 9 on any board. The Economics unit inside Social Science is the only formal exposure — CBSE covers it as a separate section, while some state boards fold it into Social Science. Maths is the subject that actually decides your Class 11 options here, since Commerce with Maths needs a solid base."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 35
+    },
+    {
+      "subject": "Social Science",
+      "percent": 25
+    },
+    {
+      "subject": "English",
+      "percent": 25
+    },
+    {
+      "subject": "Science",
+      "percent": 15
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Number Systems, Polynomials, The Story of Village Palampur (Economics), Democracy basics.",
+      "prep": "Focus on Maths. The decision that matters in Class 11 — Commerce with or without Maths — is really decided by how comfortable you become now.",
+      "milestone": "Algebra handled confidently, without arithmetic slips."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Linear Equations, Coordinate Geometry, People as Resource, Constitutional Design. First unit tests.",
+      "prep": "Start reading the business pages of a newspaper twice a week. It sounds trivial and compounds enormously by Class 12 interviews.",
+      "milestone": "Able to explain in your own words what inflation, GDP and a company are."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Triangles, Quadrilaterals, Poverty as a Challenge, Electoral Politics.",
+      "prep": "Try a basic bookkeeping exercise — track your own or the household's monthly spends in a ledger format. It makes Class 11 Accountancy familiar rather than alien.",
+      "milestone": "A month of transactions recorded and totalled without errors."
+    },
+    {
+      "period": "Jan–Mar",
+      "school": "Statistics, Surface Areas and Volumes, Food Security in India. Class 9 final exams.",
+      "prep": "Full-year revision. Statistics is the chapter that carries directly into Class 11 Commerce Maths — do not rush it.",
+      "milestone": "Class 9 revised, with Maths comfortable enough that keeping it in Class 11 feels like an easy call."
+    }
+  ],
+  "exams": [
+    {
+      "name": "IMO (International Maths Olympiad)",
+      "when": "Usually December",
+      "eligibility": "School-level participation.",
+      "why": "Keeps quantitative ability sharp, which is what preserves the Commerce-with-Maths option later.",
+      "href": "/exams",
+      "months": [
+        12
+      ]
+    },
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "eligibility": "Class 10 in most states. Check the current notification for your state.",
+      "why": "Scholarship plus a benchmark against the state cohort.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "Commerce and financial-literacy olympiads",
+      "when": "Varies, typically school-announced",
+      "eligibility": "School-level participation.",
+      "why": "Early exposure to business terminology at zero risk.",
+      "href": "/exams",
+      "months": [
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "Commerce in Class 11 → CA Foundation after Class 12 → Intermediate → Articleship → Final."
+    },
+    {
+      "role": "Investment Banking Analyst",
+      "salary": "₹8–20 LPA at entry",
+      "path": "Commerce → BBA or B.Com → CFA or MBA."
+    },
+    {
+      "role": "Company Secretary",
+      "salary": "₹5–10 LPA at entry",
+      "path": "Commerce → CS Executive → Professional."
+    },
+    {
+      "role": "Actuary",
+      "salary": "₹6–14 LPA at entry",
+      "path": "Commerce with Maths → B.Sc Statistics or B.Com → IAI exams. Maths is non-negotiable here."
+    },
+    {
+      "role": "Entrepreneur / Family Business",
+      "salary": "Highly variable",
+      "path": "Commerce → BBA → practical exposure."
+    },
+    {
+      "role": "Economist / Policy Analyst",
+      "salary": "₹5–12 LPA at entry",
+      "path": "Commerce with Maths → Economics honours → MA Economics."
+    }
+  ],
+  "dos": [
+    "Keep Maths strong. It is the single decision that determines your Class 11 Commerce options.",
+    "Read business news twice a week — it compounds into a real advantage by Class 12.",
+    "Take the Economics unit in Social Science seriously rather than treating it as rote history.",
+    "Try recording household expenses in ledger format; Class 11 Accountancy then feels familiar.",
+    "Improve English. Commerce entrances and interviews weigh it heavily."
+  ],
+  "donts": [
+    "Do not assume Commerce means less work. CA has one of the harshest pass rates of any Indian professional course.",
+    "Do not let Maths slide in Class 9 — dropping it in Class 11 closes economics honours, IPMAT and actuarial routes permanently.",
+    "Do not enrol in a CA foundation coaching programme in Class 9. There is no Commerce syllabus yet to build on.",
+    "Do not neglect Science; Class 10 board percentage includes it and many Commerce colleges use that percentage.",
+    "Do not decide the stream now. Class 10 is the right time, with actual marks in hand."
+  ],
+  "mistakes": [
+    "Drifting towards Commerce because Science feels hard, rather than choosing it for what it opens.",
+    "Letting Maths weaken in Class 9, then being forced into Commerce without Maths in Class 11.",
+    "Ignoring the Economics unit, then finding Class 11 microeconomics unfamiliar.",
+    "Believing CA can be started seriously in Class 9 — the syllabus overlap begins in Class 11.",
+    "Neglecting English, which is heavily weighted in BBA and management entrances."
+  ],
+  "faqs": [
+    {
+      "question": "Is there Commerce as a subject in Class 9?",
+      "answer": "No. No board offers Accountancy or Business Studies before Class 11. The closest exposure is the Economics unit inside Social Science, plus Maths."
+    },
+    {
+      "question": "Can I start CA preparation in Class 9?",
+      "answer": "Not meaningfully. CA Foundation builds on Class 11 and 12 Accountancy, which does not exist yet. What helps now is strong Maths and basic business literacy."
+    },
+    {
+      "question": "Should I keep Maths for Commerce?",
+      "answer": "Yes, if there is any chance you want economics honours, IPMAT, actuarial science or quantitative finance. It cannot be added back once dropped, and Class 9 is where the comfort with it is built."
+    },
+    {
+      "question": "Is Commerce easier than Science?",
+      "answer": "It is different, not easier. Commerce is broad and reading-heavy with a demanding professional track in CA. Students who pick it expecting less work usually struggle."
+    },
+    {
+      "question": "When should I decide my stream?",
+      "answer": "Class 10, with real marks and some self-knowledge in hand. Class 9 is for keeping every option open rather than closing them early."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Shri Ram College of Commerce (SRCC)",
+      "href": "/colleges/shri-ram-college-of-commerce",
+      "note": "One of India's best-known B.Com (Hons) colleges. Admission through CUET UG."
+    },
+    {
+      "name": "Lady Shri Ram College (LSR)",
+      "href": "/colleges/lsr-delhi",
+      "note": "Women's college with strong arts, commerce and economics programmes. Admission through CUET UG."
+    },
+    {
+      "name": "Faculty of Management Studies (FMS)",
+      "href": "/colleges/fms-delhi",
+      "note": "Postgraduate management route after graduation, via CAT."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

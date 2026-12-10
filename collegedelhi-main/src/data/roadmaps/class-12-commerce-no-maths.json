@@ -1,0 +1,238 @@
+{
+  "slug": "class-12-commerce-no-maths",
+  "class": 12,
+  "track": "Commerce (without Maths)",
+  "title": "Class 12 Commerce without Maths Roadmap",
+  "tagline": "Accounts-heavy final year — board percentage is your admission currency, so treat it that way",
+  "forWhom": "Class 12 Commerce students without Maths, heading for CA, CS, B.Com, BBA, law or hospitality. Most of your admission routes run on board merit rather than an entrance, which changes where the effort goes.",
+  "duration": "1 year, ending with boards and merit-based admission or CA Foundation",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "CA Foundation",
+    "CUET",
+    "CLAT"
+  ],
+  "subjects": {
+    "core": [
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "English"
+    ],
+    "optional": [
+      "Secretarial Practice (some state boards)",
+      "Informatics Practices",
+      "Psychology"
+    ],
+    "boardNote": "Without Maths your paper load is lighter, which makes the board percentage more winnable and therefore more important — most of your admission routes are merit lists, not entrances. Note what stays closed: economics honours at most central universities, IPMAT and actuarial science all require Class 12 Maths."
+  },
+  "studyMix": [
+    {
+      "subject": "Accountancy",
+      "percent": 32
+    },
+    {
+      "subject": "Economics",
+      "percent": 24
+    },
+    {
+      "subject": "Business Studies",
+      "percent": 22
+    },
+    {
+      "subject": "English",
+      "percent": 14
+    },
+    {
+      "subject": "Elective",
+      "percent": 8
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Partnership Accounts — fundamentals, admission, retirement, death. Nature and Significance of Management, National Income.",
+      "prep": "Partnership is the highest-weight topic of the year. With no Maths paper competing for hours, there is no excuse for leaving it weak.",
+      "milestone": "Every Partnership variation solved correctly under time pressure."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Company Accounts, Principles of Management, Money and Banking, Consumer Protection. Prelims approach.",
+      "prep": "If CA Foundation is the plan, decide in July whether you are sitting the December attempt — it falls inside prelims.",
+      "milestone": "Share and debenture issues understood; a written decision on the CA attempt."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Financial Statement Analysis, Cash Flow, Marketing and Financial Management, Government Budget. Prelims.",
+      "prep": "Finish by December. Use the lighter load to push the board percentage genuinely high — it is the currency that buys your college.",
+      "milestone": "Syllabus complete; prelim percentage at or above your target college's last cutoff."
+    },
+    {
+      "period": "Jan",
+      "school": "Prelims results and board revision.",
+      "prep": "This is the month to be honest about the prelim percentage against last year's cutoffs, and to widen the application list if the gap is real.",
+      "milestone": "A realistic college list built from prelim performance, not hope."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March.",
+      "prep": "This is the exam that decides your admission. Presentation, working steps and neat formats carry real marks in Accountancy.",
+      "milestone": "All board papers written with full working shown."
+    },
+    {
+      "period": "Apr–May (entrances)",
+      "school": "Board practicals wrap up.",
+      "prep": "CUET, SET and the CA Foundation May–June attempt fall here. Sit only what you prepared for.",
+      "milestone": "Chosen entrances attempted; applications filed before deadlines."
+    },
+    {
+      "period": "Jun–Aug (admission)",
+      "school": "Results and admission.",
+      "prep": "DU admits on CUET scores through CSAS, while private universities run merit lists. Apply to a spread across cutoff bands — a single hopeful application is how students end up with no seat.",
+      "milestone": "Admission secured from a spread of applications, not one bet."
+    }
+  ],
+  "exams": [
+    {
+      "name": "CA Foundation",
+      "when": "Typically around May–June and December",
+      "months": [
+        5,
+        6,
+        12
+      ],
+      "eligibility": "Class 12 pass; registration possible earlier with a waiting period.",
+      "why": "Entry to Chartered Accountancy. Class 12 Maths is not required, so this route is fully open.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Entry to central university B.Com. Economics honours generally needs Maths, so check before applying.",
+      "href": "/exams"
+    },
+    {
+      "name": "CLAT",
+      "when": "Usually early December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 with the minimum aggregate; any stream is eligible.",
+      "why": "Five-year integrated law, fully open without Maths. It falls inside the prelim window.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "CA Foundation → Intermediate → Articleship → Final. No Class 12 Maths needed."
+    },
+    {
+      "role": "Company Secretary",
+      "salary": "₹5–10 LPA at entry",
+      "path": "CS Executive Entrance → Executive → Professional."
+    },
+    {
+      "role": "Corporate Lawyer",
+      "salary": "₹6–15 LPA at entry",
+      "path": "CLAT or AILET → five-year BA LLB."
+    },
+    {
+      "role": "Hotel Management / Hospitality",
+      "salary": "₹3–7 LPA at entry",
+      "path": "BHM → operations or F&B management."
+    },
+    {
+      "role": "Digital Marketer",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Com or BBA → certification → agency or in-house role."
+    },
+    {
+      "role": "Banking / Financial Services",
+      "salary": "₹3–8 LPA at entry",
+      "path": "B.Com → bank exams or private-sector entry roles."
+    },
+    {
+      "role": "HR / Corporate Communications",
+      "salary": "₹4–8 LPA at entry",
+      "path": "B.Com or BBA → MBA HR."
+    }
+  ],
+  "dos": [
+    "Treat the board percentage as your admission currency — most of your routes are merit lists.",
+    "Use the lighter paper load to master Partnership and Company Accounts properly.",
+    "Show full working in Accountancy; format and steps carry real marks.",
+    "Compare your prelim percentage against last year's cutoffs in January and widen the list if needed.",
+    "Apply across cutoff bands, not to one hopeful college."
+  ],
+  "donts": [
+    "Do not coast because the load is lighter. The lighter load is exactly why the percentage should be high.",
+    "Do not sit CA Foundation in December unprepared; it will cost prelims for nothing.",
+    "Do not plan on economics honours or IPMAT — both generally require Class 12 Maths.",
+    "Do not memorise Business Studies answers; the papers ask application questions.",
+    "Do not leave the college application list until results are declared."
+  ],
+  "mistakes": [
+    "Assuming the lighter stream needs less effort, then missing a cutoff by a fraction.",
+    "Leaving Partnership and Company Accounts to the last revision.",
+    "Applying to a single college with a rolling cutoff.",
+    "Sitting CUET expecting board-syllabus questions.",
+    "Neglecting English, which is heavily weighted in law and management entrances."
+  ],
+  "faqs": [
+    {
+      "question": "Can I still do CA without Maths?",
+      "answer": "Yes. CA Foundation does not require Class 12 Maths, and the Business Mathematics paper is manageable from the Commerce base."
+    },
+    {
+      "question": "Does dropping Maths hurt my admission chances?",
+      "answer": "For B.Com, BBA, law and hospitality, no. It closes economics honours at most central universities, IPMAT and actuarial science — nothing else in this list."
+    },
+    {
+      "question": "How high should my board percentage be?",
+      "answer": "Check last year's cutoffs for your three target colleges and work backwards. For DU, look at CUET UG score cut-offs rather than board percentage."
+    },
+    {
+      "question": "Is CUET necessary?",
+      "answer": "Only for central universities such as DU. Many private universities admit on board merit, so the percentage still matters there."
+    },
+    {
+      "question": "What if my percentage falls short?",
+      "answer": "Apply across cutoff bands rather than to one college, and remember that the CA and CS routes do not care which B.Com college you attend."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Shri Ram College of Commerce (SRCC)",
+      "href": "/colleges/shri-ram-college-of-commerce",
+      "note": "One of India's best-known B.Com (Hons) colleges. Admission through CUET UG."
+    },
+    {
+      "name": "Lady Shri Ram College (LSR)",
+      "href": "/colleges/lsr-delhi",
+      "note": "Women's college with strong arts, commerce and economics programmes. Admission through CUET UG."
+    },
+    {
+      "name": "Faculty of Management Studies (FMS)",
+      "href": "/colleges/fms-delhi",
+      "note": "Postgraduate management route after graduation, via CAT."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    }
+  ]
+}

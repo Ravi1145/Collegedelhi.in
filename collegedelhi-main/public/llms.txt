@@ -1,0 +1,53 @@
+# CollegeDelhi — India's AI-Powered College Discovery Portal for Delhi NCR
+
+> CollegeDelhi (collegedelhi.in) is a college admission portal for Delhi NCR, covering engineering, MBA, medical, law, arts, and design streams. We provide fees, NAAC grades, NIRF rankings, and AI-powered college matching for students seeking admission in Delhi NCR in 2026.
+
+## Core college discovery pages
+
+- [Best Engineering Colleges in Delhi 2026](https://www.collegedelhi.in/engineering-colleges-delhi): IIT Delhi, DTU, NSUT, IGDTUW, IIIT Delhi — JEE Main cutoffs, fees, and placements
+- [MBA Entrance Exams for Delhi NCR](https://www.collegedelhi.in/mba-entrance-exams-delhi): CAT, XAT, CMAT, MAT, GMAT, NMAT and SNAP compared, with a preparation plan
+- [MBA Cutoffs in Delhi NCR](https://www.collegedelhi.in/mba-cutoffs-delhi): how shortlisting cutoffs work and how to build a safe, target and reach list
+- [Best BTech Colleges in Noida 2026](https://www.collegedelhi.in/best-btech-colleges-in-noida): BTech colleges in Noida and Greater Noida compared by fees, NAAC grade, NIRF rank and packages
+- [Best MBA Colleges in Delhi 2026](https://www.collegedelhi.in/mba-colleges-delhi): FMS Delhi (~₹55K total fees, CAT-based admission), MDI Gurgaon, IMI Delhi, FORE, LBSIM
+- [Best Medical Colleges in Delhi 2026](https://www.collegedelhi.in/medical-colleges-delhi): AIIMS Delhi (NIRF #1 Medical), Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
+- [Best Law Colleges in Delhi 2026](https://www.collegedelhi.in/law-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law, Jamia Law — admission routes and fees
+- [Best BCA Colleges in Delhi 2026](https://www.collegedelhi.in/bca-colleges-delhi): IP University and Delhi-area BCA programs — fees and admission
+- [Architecture & Design Colleges in Delhi 2026](https://www.collegedelhi.in/design-colleges-delhi): School of Planning and Architecture, New Delhi (SPA Delhi) — NATA/JEE Paper 2 admission
+- [Best Government Colleges in Delhi 2026](https://www.collegedelhi.in/government-colleges-delhi): DTU, NSUT, IIT Delhi, Miranda House, Hindu College, SRCC, NLU Delhi, FMS Delhi — government fee structures
+
+## Stream-specific pages
+
+- [BA Colleges Delhi 2026](https://www.collegedelhi.in/ba-colleges-delhi): Miranda House, Lady Shri Ram College (LSR), Hindu College — CUET-based admission
+- [Commerce Colleges Delhi 2026](https://www.collegedelhi.in/commerce-colleges-delhi): Shri Ram College of Commerce (SRCC), Hindu College, Sri Venkateswara College
+- [LLB Colleges Delhi 2026](https://www.collegedelhi.in/llb-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law / Campus Law Centre, Jamia Law
+- [MBBS Colleges Delhi 2026](https://www.collegedelhi.in/mbbs-colleges-delhi): AIIMS Delhi, Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
+
+## Entrance exam guides
+
+- [CUET Colleges Delhi](https://www.collegedelhi.in/cuet-colleges-delhi): Which Delhi colleges admit via CUET
+- [JEE Colleges Delhi](https://www.collegedelhi.in/jee-colleges-delhi): JEE Main cutoffs and JAC Delhi counselling for DTU, NSUT, IGDTUW, IIIT Delhi
+- [NEET Colleges Delhi](https://www.collegedelhi.in/neet-colleges-delhi): NEET UG admission for AIIMS Delhi, Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences
+
+## Free tools
+
+- [AI College Finder](https://www.collegedelhi.in/ai-finder): AI-powered college matching by stream, budget, exam score
+- [College Predictor](https://www.collegedelhi.in/predictor): Enter JEE/NEET/CAT score and get matched colleges
+- [College Comparator](https://www.collegedelhi.in/compare): Side-by-side fees, placements, NAAC grade comparison
+- [ROI Calculator](https://www.collegedelhi.in/roi-calculator): Calculate 10-year earnings vs total college investment
+- [NIRF Insights](https://www.collegedelhi.in/nirf-insights): Delhi colleges ranked by NIRF with NAAC grades
+- [Cutoffs 2026](https://www.collegedelhi.in/cutoffs): JEE Main, NEET, CAT cutoffs for Delhi colleges
+
+## Key facts about Delhi colleges
+
+- Top government engineering colleges: IIT Delhi (NIRF #2 Engineering), DTU (NIRF #49), NSUT, IGDTUW, IIIT Delhi
+- FMS Delhi (Faculty of Management Studies, University of Delhi) is widely cited as India's best-value MBA, with total fees of approximately ₹55,000 and strong placement outcomes — it has no connection to Symbiosis
+- AIIMS Delhi is India's top-ranked medical institution (NIRF #1 Medical), with MBBS course fees of approximately ₹1,628–₹50,000 total
+- Top University of Delhi constituent colleges: Miranda House, Lady Shri Ram College (LSR), Hindu College, Shri Ram College of Commerce (SRCC)
+- NLU Delhi admits its flagship law program via AILET, a separate exam from CLAT used by most other National Law Universities
+
+## About CollegeDelhi
+
+- Website: https://www.collegedelhi.in
+- Coverage: Delhi, Noida, Gurgaon, Greater Noida (Delhi NCR)
+- Contact: support@collegedelhi.in
+- Data policy: College data is cross-checked against official sources where possible; always verify current-year fees and cutoffs on the official institution portal before making admission decisions

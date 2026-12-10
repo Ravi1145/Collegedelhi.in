@@ -1,0 +1,262 @@
+{
+  "slug": "class-12-arts",
+  "class": 12,
+  "track": "Arts / Humanities",
+  "title": "Class 12 Arts & Humanities Roadmap",
+  "tagline": "CLAT in December, boards in March, CUET in May — the calendar is the hard part",
+  "forWhom": "Class 12 Arts students heading for law, design, psychology, media or eventually civil services. Your biggest entrance falls before your boards, which is a scheduling problem no other stream has.",
+  "duration": "1 year, with CLAT in December and boards and CUET afterwards",
+  "difficulty": "High",
+  "examFocus": [
+    "CLAT",
+    "CUET",
+    "AILET",
+    "NID / NIFT"
+  ],
+  "subjects": {
+    "core": [
+      "English",
+      "History",
+      "Political Science",
+      "Psychology or Geography"
+    ],
+    "optional": [
+      "Sociology",
+      "Economics",
+      "Mathematics",
+      "Fine Arts",
+      "Philosophy"
+    ],
+    "boardNote": "State boards offer a wide elective spread including literature and Psychology; CBSE offers Legal Studies as a separate subject, which helps CLAT preparation slightly. Whatever the board, English is the subject that carries the most weight into CLAT and CUET alike."
+  },
+  "studyMix": [
+    {
+      "subject": "English & reading",
+      "percent": 28
+    },
+    {
+      "subject": "Political Science",
+      "percent": 20
+    },
+    {
+      "subject": "History",
+      "percent": 18
+    },
+    {
+      "subject": "Psychology / elective",
+      "percent": 18
+    },
+    {
+      "subject": "Current affairs & mocks",
+      "percent": 16
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Themes in Indian history, Contemporary world politics, Intelligence and aptitude, Resources and development.",
+      "prep": "CLAT is roughly six months away and it rewards reading built over years, not months. Two full mocks a week starting now, plus a daily newspaper.",
+      "milestone": "A CLAT baseline score recorded, with a written plan to improve the weakest section."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Colonialism and nationalism, India's foreign policy, Psychological disorders. Prelims approach.",
+      "prep": "CLAT registration usually opens around July–August. For design aspirants, the NID and NIFT portfolio should be substantially complete by September.",
+      "milestone": "CLAT registration submitted; mock scores trending upward with a documented error pattern."
+    },
+    {
+      "period": "Oct–Nov",
+      "school": "Partition and Constitution-making, Regional aspirations, Therapeutic approaches. Prelims.",
+      "prep": "This is the squeeze: prelims and CLAT preparation collide directly. Decide in August which one gives ground in which week, rather than improvising in October.",
+      "milestone": "Prelims written and CLAT preparation held at full intensity through them."
+    },
+    {
+      "period": "Dec (CLAT)",
+      "school": "Board syllabus completion.",
+      "prep": "CLAT usually falls in early December — before your boards, unlike every other stream. Sit it rested. Also register for AILET, NLU Delhi's own entrance, so you have a second route.",
+      "milestone": "CLAT attempted, and board syllabus complete by the end of the month."
+    },
+    {
+      "period": "Jan",
+      "school": "Board revision.",
+      "prep": "Switch fully to boards now. Practise writing long answers by hand under time — Arts papers reward structure and legibility more than students expect.",
+      "milestone": "Full-length board answers written by hand within the time limit."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March.",
+      "prep": "Board marks matter for eligibility and for direct admission at many private universities, and for the aggregate that several law and design programmes check.",
+      "milestone": "All board papers written."
+    },
+    {
+      "period": "Mar–May (entrances)",
+      "school": "CUET, NID and NIFT rounds.",
+      "prep": "CUET is usually May–June. NID and NIFT run January to March with portfolio and studio-test stages.",
+      "milestone": "Every entrance on your list attempted; no deadline missed."
+    },
+    {
+      "period": "Jun–Aug (admission)",
+      "school": "Results and admission.",
+      "prep": "Delhi University admits through CUET UG scores and the CSAS portal, while many private universities in NCR run merit lists or their own tests. Law and design admissions run their own counselling.",
+      "milestone": "Admission secured, with applications spread across cutoff bands."
+    }
+  ],
+  "exams": [
+    {
+      "name": "CLAT",
+      "when": "Usually early December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 with the minimum aggregate; any stream is eligible.",
+      "why": "Entry to the National Law Universities. It falls before your boards, which is the defining scheduling problem of this year.",
+      "href": "/exams"
+    },
+    {
+      "name": "AILET",
+      "when": "Once a year, typically December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 pass for the five-year BA LLB (Hons) at NLU Delhi.",
+      "why": "NLU Delhi's own entrance, a route alongside CLAT.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Entry to central university programmes in history, political science, psychology and English.",
+      "href": "/exams"
+    },
+    {
+      "name": "NID DAT / NIFT",
+      "when": "Usually January–March, in stages",
+      "months": [
+        1,
+        2,
+        3
+      ],
+      "eligibility": "Class 12 pass, any stream.",
+      "why": "Design entrances. Both test creative aptitude and a portfolio, neither of which can be assembled late.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Lawyer / Advocate",
+      "salary": "₹5–15 LPA at entry in corporate practice",
+      "path": "CLAT or AILET → five-year BA LLB → litigation, corporate practice or judiciary."
+    },
+    {
+      "role": "Civil Servant (IAS/IPS/IFS)",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "Any graduation → UPSC CSE. Arts subjects overlap heavily with the syllabus."
+    },
+    {
+      "role": "Journalist / Media Professional",
+      "salary": "₹3–8 LPA at entry",
+      "path": "BA Mass Communication or BJMC → newsroom, digital media or production."
+    },
+    {
+      "role": "Clinical Psychologist",
+      "salary": "₹4–9 LPA at entry",
+      "path": "BA or B.Sc Psychology → MA → M.Phil or PsyD for clinical licence. Regulated route, plan early."
+    },
+    {
+      "role": "Designer",
+      "salary": "₹4–10 LPA at entry",
+      "path": "NID or NIFT → B.Des. Portfolio matters more than marks."
+    },
+    {
+      "role": "Policy Analyst / Development Sector",
+      "salary": "₹4–9 LPA at entry",
+      "path": "BA Political Science or Economics → MA public policy → think tank or advisory."
+    },
+    {
+      "role": "Academic / Researcher",
+      "salary": "₹5–10 LPA at entry",
+      "path": "BA → MA → NET/JRF → PhD."
+    },
+    {
+      "role": "HR / Corporate Communications",
+      "salary": "₹4–8 LPA at entry",
+      "path": "BA → MBA HR or a communications role."
+    }
+  ],
+  "dos": [
+    "Plan the October–December collision in August. CLAT before boards is unique to this stream.",
+    "Keep reading daily — CLAT and CUET are dominated by comprehension, which cannot be crammed.",
+    "Treat AILET as a genuine second chance, not a consolation.",
+    "Practise writing long board answers by hand under time; structure earns marks.",
+    "For design, finish the portfolio by September — the studio stages leave no room to build one."
+  ],
+  "donts": [
+    "Do not sacrifice CLAT preparation for prelims. Prelims do not decide admission; CLAT does.",
+    "Do not rely on static general knowledge alone for CLAT; the paper is comprehension-led.",
+    "Do not leave the NID or NIFT portfolio to January.",
+    "Do not neglect English — it carries the heaviest weight across every entrance in this stream.",
+    "Do not skip AILET because CLAT went well; results may not be out when its registration closes."
+  ],
+  "mistakes": [
+    "Discovering in October that CLAT falls before boards, with no plan for the collision.",
+    "Preparing for CLAT as a general-knowledge test rather than a reading test.",
+    "Starting the design portfolio in Class 12 and having nothing to iterate on.",
+    "Missing AILET registration while waiting for CLAT results.",
+    "Assuming any psychology degree leads to clinical practice — the licensing route is specific and needs planning."
+  ],
+  "faqs": [
+    {
+      "question": "Why does CLAT fall before boards?",
+      "answer": "CLAT moved to a December date, which puts it ahead of the Class 12 board exams. It is the defining scheduling problem of Arts Class 12 and needs a plan made by August, not October."
+    },
+    {
+      "question": "If CLAT does not go well, what next?",
+      "answer": "AILET is a genuine second route into NLU Delhi. Register for it regardless of how CLAT felt."
+    },
+    {
+      "question": "Do board marks matter in Arts?",
+      "answer": "Yes. Eligibility rules and many private universities use board marks, and several law and design programmes check a minimum aggregate. DU's seat allocation is based on CUET UG scores."
+    },
+    {
+      "question": "Can I still start design preparation in Class 12?",
+      "answer": "The written test, yes. The portfolio, realistically no — NID and NIFT studio stages assess a body of work that takes months to build and revise."
+    },
+    {
+      "question": "Is Arts a disadvantage for UPSC?",
+      "answer": "The opposite. History, Political Science and Geography map directly onto large parts of the UPSC syllabus, and any graduation degree makes you eligible."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    },
+    {
+      "name": "Miranda House",
+      "href": "/colleges/miranda-house",
+      "note": "Women's college known for arts and science. Admission through CUET UG."
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "href": "/colleges/jmi-delhi",
+      "note": "Central university with mass communication, arts and sciences programmes. Admission through its entrance process or CUET UG."
+    },
+    {
+      "name": "School of Planning and Architecture (SPA) Delhi",
+      "href": "/colleges/school-of-planning-and-architecture-new-delhi",
+      "note": "Architecture and planning route. Admission through JEE Main Paper 2."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "class-11-pcmb",
+  "class": 11,
+  "track": "PCMB",
+  "title": "Class 11 PCMB Roadmap",
+  "tagline": "Physics, Chemistry, Maths and Biology together — maximum optionality at the cost of depth",
+  "forWhom": "Students who genuinely cannot yet choose between engineering and medicine, and can carry five subjects without diluting all of them. If you already lean one way, PCM or PCB will serve you better.",
+  "duration": "2 years, with both JEE and NEET syllabi running in parallel",
+  "difficulty": "Very High",
+  "examFocus": [
+    "NEET UG",
+    "JEE Main",
+    "CUET"
+  ],
+  "subjects": {
+    "core": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Biology",
+      "English"
+    ],
+    "optional": [
+      "Physical Education (usually the only room left)"
+    ],
+    "boardNote": "PCMB is possible, but the timetable is unforgiving — Biology sits on top of Maths. CBSE permits Biology as an additional sixth subject. Check with the school before admission: not every school offers PCMB, and some cap the seats."
+  },
+  "studyMix": [
+    {
+      "subject": "Physics",
+      "percent": 22
+    },
+    {
+      "subject": "Chemistry",
+      "percent": 22
+    },
+    {
+      "subject": "Mathematics",
+      "percent": 22
+    },
+    {
+      "subject": "Biology",
+      "percent": 26
+    },
+    {
+      "subject": "English",
+      "percent": 8
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun (Class 11)",
+      "school": "Units and Measurements, Basic Concepts of Chemistry, Sets and Functions, The Living World and Biological Classification. Five subjects from week one.",
+      "prep": "Decide your primary target now — JEE-leaning or NEET-leaning — and treat the other as insurance. PCMB done with no primary target usually produces two mediocre preparations.",
+      "milestone": "A written primary target, with the weekly hour split that reflects it."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Laws of Motion, Chemical Bonding, Complex Numbers, Cell Structure and Plant Physiology. First unit tests.",
+      "prep": "Chemistry is the shared subject across both exams — it carries double value. Protect its hours before anything else.",
+      "milestone": "Chemistry ahead of schedule in both syllabi, and no subject fully neglected for more than a week."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Rotational Motion, Organic Chemistry basics, Sequences and Series, Human Physiology.",
+      "prep": "This is the quarter where PCMB students usually break. If something has to give, drop the insurance subject to maintenance and defend the primary target.",
+      "milestone": "An honest mid-year review: is PCMB working, or should you consolidate to PCM or PCB?"
+    },
+    {
+      "period": "Jan–Mar (Class 11 finals)",
+      "school": "Waves, Hydrocarbons, Conic Sections, Neural and Chemical Coordination. Class 11 finals.",
+      "prep": "Full Class 11 revision across whichever syllabi you are still carrying. Many PCMB students consolidate here — that is a sound decision, not a failure.",
+      "milestone": "Class 11 revised, and a final decision on carrying both tracks into Class 12."
+    },
+    {
+      "period": "Apr–Jun (Class 12)",
+      "school": "Electrostatics, Solid State, Matrices, Reproduction. Registration windows for JEE Main and NEET.",
+      "prep": "Register for the exams you are actually attempting. Attempting all of them because the option exists is how students end up with three average scores.",
+      "milestone": "Registrations submitted for a deliberately chosen shortlist."
+    },
+    {
+      "period": "Jul–Sep (Class 12)",
+      "school": "Magnetism, Electrochemistry, Integrals, Genetics and Evolution. Prelims approach.",
+      "prep": "Two full mocks a week in the primary track, one a fortnight in the secondary. Keep a written error log for both.",
+      "milestone": "Mock scores trending upward in the primary track."
+    },
+    {
+      "period": "Oct–Dec (Class 12)",
+      "school": "Optics, p-block and d-block, Vectors and 3D, Biotechnology and Ecology. Board practicals.",
+      "prep": "Complete both syllabi by December — with five subjects there is no room to slip. JEE Main Session 1 is usually in January.",
+      "milestone": "Both syllabi complete; January onwards is revision only."
+    },
+    {
+      "period": "Jan–Mar (Class 12 finals)",
+      "school": "CBSE and state board exams, typically February–March.",
+      "prep": "JEE Main January, boards February–March, JEE Main Session 2 in April and NEET in May. This calendar is brutal with five subjects — plan sleep and travel in December.",
+      "milestone": "Boards written and the chosen entrances attempted without a collapsed schedule."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NEET UG",
+      "when": "Usually early May",
+      "months": [
+        5
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry, Biology and a minimum aggregate. Minimum age 17 by 31 December of the admission year.",
+      "why": "The only entrance for MBBS, BDS, BAMS and veterinary courses.",
+      "href": "/exams"
+    },
+    {
+      "name": "JEE Main",
+      "when": "Two sessions, typically January and April",
+      "months": [
+        1,
+        4
+      ],
+      "eligibility": "Class 12 with Physics, Chemistry and Maths.",
+      "why": "Gateway to NITs and IIITs, and the qualifier for JEE Advanced.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Route into central university B.Sc programmes if neither NEET nor JEE goes to plan.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Doctor (MBBS)",
+      "salary": "₹6–12 LPA after internship",
+      "path": "NEET → MBBS → NEET PG for specialisation."
+    },
+    {
+      "role": "Software Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "JEE Main → B.Tech CSE → industry."
+    },
+    {
+      "role": "Biomedical Engineer",
+      "salary": "₹4–9 LPA at entry",
+      "path": "B.Tech Biomedical — the one branch where PCMB genuinely pays off."
+    },
+    {
+      "role": "Pharmacist",
+      "salary": "₹3–7 LPA at entry",
+      "path": "PCB → B.Pharm via the relevant entrance route."
+    },
+    {
+      "role": "Bioinformatics / Computational Biology",
+      "salary": "₹4–10 LPA at entry",
+      "path": "B.Sc or B.Tech → M.Sc. Rewards both Maths and Biology."
+    },
+    {
+      "role": "Research Scientist",
+      "salary": "₹5–10 LPA at entry",
+      "path": "B.Sc or IISER via IAT → M.Sc → PhD."
+    }
+  ],
+  "dos": [
+    "Pick a primary target in the first term. PCMB without one produces two average preparations.",
+    "Protect Chemistry hours first — it is the shared subject and carries double value.",
+    "Review honestly at the end of Class 11 and consolidate to PCM or PCB if the load is not working.",
+    "Confirm before admission that the school actually runs PCMB properly, not just on paper.",
+    "Plan the Class 12 exam calendar in December; five subjects leave no slack in February."
+  ],
+  "donts": [
+    "Do not take PCMB to postpone the decision. It postpones nothing and costs depth in everything.",
+    "Do not attempt every entrance just because you are eligible.",
+    "Do not let the insurance subject quietly consume the primary track's hours.",
+    "Do not skip practicals in either stream; both board components count.",
+    "Do not treat consolidating to PCM or PCB in Class 12 as failure. It is usually the right call."
+  ],
+  "mistakes": [
+    "Choosing PCMB for optionality, then scoring too low in both JEE and NEET to use either.",
+    "Underestimating the board timetable — Biology on top of Maths.",
+    "Neglecting Chemistry, the one subject that would have helped in both exams.",
+    "Discovering after admission that the school does not actually support the fifth subject.",
+    "Refusing to consolidate out of sunk cost, and finishing Class 12 with two weak preparations."
+  ],
+  "faqs": [
+    {
+      "question": "Is PCMB worth it?",
+      "answer": "Only if you genuinely cannot choose and can carry five subjects without diluting all of them. For most students the extra breadth costs more depth than it returns — a committed PCM or PCB student usually outperforms an undecided PCMB one."
+    },
+    {
+      "question": "Can I clear both JEE and NEET with PCMB?",
+      "answer": "A small number of students do. Far more end up with two scores too low to use. Pick a primary target and treat the other as insurance."
+    },
+    {
+      "question": "Does every school offer PCMB?",
+      "answer": "No. Many Delhi NCR schools either do not offer it or cap the seats tightly. Confirm before submitting your Class 11 stream and school shortlist."
+    },
+    {
+      "question": "When should I drop the fifth subject?",
+      "answer": "At the end of Class 11, if the honest review says the load is not working. Consolidating then still leaves a full year for the chosen track."
+    },
+    {
+      "question": "Is there any course that actually needs PCMB?",
+      "answer": "Biomedical engineering and some bioinformatics programmes genuinely use both. Outside those, PCMB is about keeping options open, not about a specific requirement."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "AIIMS Delhi",
+      "href": "/colleges/aiims-delhi",
+      "note": "India's most sought-after NEET UG destination."
+    },
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "GGSIPU (IP University)",
+      "href": "/colleges/ipu-delhi",
+      "note": "Affiliated colleges across engineering and management. Check the current year's admission route."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "_notes": [
+    "Page A (/best-college-search-websites-delhi): ItemList + BreadcrumbList + FAQPage.",
+    "Page B (/shiksha-vs-collegedunia): Article + BreadcrumbList + FAQPage (reuse the BreadcrumbList/FAQPage shapes below).",
+    "No Product/AggregateRating: we have no genuine third-party rating data for any of these sites, and self-serving review markup on a comparison page violates Google's review snippet policy.",
+    "Replace https://www.collegedelhi.in with SITE_URL in code. FAQ answers must match the visible FAQ text exactly."
+  ],
+  "pageA": [
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Best College Search Websites for Delhi Admissions (2026)",
+      "description": "College search and admission portals compared for students choosing colleges in Delhi NCR.",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "numberOfItems": 5,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Shiksha", "url": "https://www.shiksha.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Collegedunia", "url": "https://collegedunia.com/" },
+        { "@type": "ListItem", "position": 3, "name": "Careers360", "url": "https://www.careers360.com/" },
+        { "@type": "ListItem", "position": 4, "name": "CollegeDekho", "url": "https://www.collegedekho.com/" },
+        { "@type": "ListItem", "position": 5, "name": "CollegeDelhi", "url": "https://www.collegedelhi.in/" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.collegedelhi.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Compare", "item": "https://www.collegedelhi.in/compare" },
+        { "@type": "ListItem", "position": 3, "name": "Best College Search Websites for Delhi", "item": "https://www.collegedelhi.in/best-college-search-websites-delhi" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which website is best for college admission in Delhi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For broad national research and large review volumes, Shiksha and Collegedunia are the biggest portals. For a Delhi NCR decision, use a Delhi-focused guide such as CollegeDelhi for exact Delhi fees, cut-offs and free counselling, and always confirm figures on the college's official admission notice." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are student reviews on college websites verified?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It varies. Some portals describe their reviews as verified, others publish user-submitted reviews without stating how attendance is checked. Read reviews as opinions and check how many there are for the specific college and course." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is college counselling on these websites free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Several portals offer free counselling funded by college partnerships, and some sell paid premium plans. CollegeDelhi's counselling for Delhi NCR admissions is free. Ask any counsellor which colleges pay them before you accept a recommendation." }
+        }
+      ]
+    }
+  ],
+  "pageB": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Shiksha vs Collegedunia: Which Should a Delhi Student Use?",
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-11-03",
+    "author": { "@type": "Organization", "name": "CollegeDelhi Editorial Team", "url": "https://www.collegedelhi.in/editorial-policy" },
+    "publisher": { "@type": "Organization", "name": "CollegeDelhi", "url": "https://www.collegedelhi.in/" },
+    "mainEntityOfPage": "https://www.collegedelhi.in/shiksha-vs-collegedunia",
+    "about": [
+      { "@type": "Organization", "name": "Shiksha", "url": "https://www.shiksha.com/" },
+      { "@type": "Organization", "name": "Collegedunia", "url": "https://collegedunia.com/" }
+    ]
+  }
+}

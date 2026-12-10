@@ -1,0 +1,216 @@
+{
+  "slug": "class-9-general-olympiad",
+  "class": 9,
+  "track": "General + Olympiad",
+  "title": "Class 9 General & Olympiad Roadmap",
+  "tagline": "No stream decided yet — keep every door open and build the habits that transfer everywhere",
+  "forWhom": "Class 9 students who have not chosen a direction, and honestly should not have to yet. This track keeps PCM, PCB, Commerce and Arts all fully open while building the skills every one of them needs.",
+  "duration": "1 year, feeding into Class 10 where the stream decision is actually made",
+  "difficulty": "Moderate",
+  "examFocus": [
+    "NTSE / State Olympiad",
+    "IMO",
+    "NSO",
+    "Sainik / RMS entrances"
+  ],
+  "subjects": {
+    "core": [
+      "Mathematics",
+      "Science",
+      "Social Science",
+      "English"
+    ],
+    "optional": [
+      "Computer Applications",
+      "Fine Arts",
+      "A third language"
+    ],
+    "boardNote": "Class 9 has no streams on any board, so the subject list is fixed. What varies is depth — CBSE Maths and Science run deeper than several state boards in some chapters. If you may move to a competitive track later, NCERT is worth reading alongside your state textbook regardless of board."
+  },
+  "studyMix": [
+    {
+      "subject": "Mathematics",
+      "percent": 30
+    },
+    {
+      "subject": "Science",
+      "percent": 25
+    },
+    {
+      "subject": "English & reading",
+      "percent": 25
+    },
+    {
+      "subject": "Social Science",
+      "percent": 20
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Number Systems, Polynomials, Matter in Our Surroundings, Motion, Democracy basics.",
+      "prep": "Do not specialise. Build two habits instead: reading something non-textbook daily, and solving Maths without immediately looking at the solution.",
+      "milestone": "A daily reading habit established and sustained for eight weeks."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Linear Equations, Coordinate Geometry, Tissues, Atoms and Molecules. First unit tests.",
+      "prep": "Attempt a school-level olympiad in whichever subject interests you most. The purpose is to discover what you enjoy, not to win.",
+      "milestone": "One olympiad attempted, with an honest sense of which subject felt engaging."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Triangles, Quadrilaterals, Gravitation, Work and Energy, Poverty as a Challenge.",
+      "prep": "Notice which subjects you return to voluntarily. That observation is worth more than any aptitude test at this age. Write it down.",
+      "milestone": "A written note on which two subjects genuinely interest you and why."
+    },
+    {
+      "period": "Jan–Mar",
+      "school": "Statistics, Surface Areas and Volumes, Sound, Food Security. Class 9 final exams.",
+      "prep": "Full revision. Enter Class 10 with no backlog — Class 10 is a board year and also the year the stream decision happens.",
+      "milestone": "Class 9 revised end-to-end, entering Class 10 with no weak chapters carried forward."
+    }
+  ],
+  "exams": [
+    {
+      "name": "NTSE-style state scholarship exams",
+      "when": "Usually November–December, varies by state",
+      "eligibility": "Class 10 in most states. Check the current notification for your state.",
+      "why": "A genuine benchmark against the state cohort, plus a scholarship.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "IMO (Maths Olympiad)",
+      "when": "Usually December",
+      "eligibility": "School-level participation.",
+      "why": "Reasoning practice that helps in every stream, including Commerce.",
+      "href": "/exams",
+      "months": [
+        12
+      ]
+    },
+    {
+      "name": "NSO (Science Olympiad)",
+      "when": "Usually November–December",
+      "eligibility": "School-level participation.",
+      "why": "Low-pressure way to test whether Science genuinely interests you.",
+      "href": "/exams",
+      "months": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "Sainik School / RMS entrance",
+      "when": "Usually January",
+      "eligibility": "Age and class criteria apply; check the current notification.",
+      "why": "Relevant if a defence career is a possibility — these entries close early.",
+      "href": "/exams",
+      "months": [
+        1
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "role": "Engineer",
+      "salary": "₹4–12 LPA at entry",
+      "path": "PCM in Class 11 → B.Tech. Still fully open from here."
+    },
+    {
+      "role": "Doctor",
+      "salary": "₹6–12 LPA after internship",
+      "path": "PCB in Class 11 → NEET → MBBS. Also fully open."
+    },
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "Commerce in Class 11 → CA Foundation."
+    },
+    {
+      "role": "Lawyer",
+      "salary": "₹5–15 LPA at entry",
+      "path": "Any stream → CLAT → five-year BA LLB."
+    },
+    {
+      "role": "Designer",
+      "salary": "₹4–10 LPA at entry",
+      "path": "Any stream → NID or NIFT → B.Des. Portfolio matters more than stream."
+    },
+    {
+      "role": "Civil Servant",
+      "salary": "₹8–12 LPA equivalent with allowances",
+      "path": "Any graduation → UPSC. Stream is irrelevant to eligibility."
+    }
+  ],
+  "dos": [
+    "Read something outside textbooks every day. It improves every entrance exam you might eventually sit.",
+    "Attempt one olympiad to find out what genuinely interests you.",
+    "Keep Maths strong — it is the one subject whose weakness closes the most doors.",
+    "Notice which subjects you return to voluntarily, and write it down.",
+    "Finish Class 9 without backlog. Class 10 is a board year and a decision year at once."
+  ],
+  "donts": [
+    "Do not let someone else pick your stream in Class 9. It is too early and the information is not in yet.",
+    "Do not enrol in a four-year coaching programme for a goal you have not chosen.",
+    "Do not neglect any subject on the assumption you will drop it later.",
+    "Do not measure yourself against classmates who have already specialised.",
+    "Do not treat 'undecided' as a problem. In Class 9 it is the honest position."
+  ],
+  "mistakes": [
+    "Choosing a stream in Class 9 under family pressure, then switching in Class 11 and losing a year.",
+    "Coasting through Class 9 and entering the Class 10 board year with a backlog.",
+    "Signing up for foundation coaching in a subject that turns out not to interest you at all.",
+    "Neglecting English, which is weighted heavily in law, management and design entrances.",
+    "Missing early entrances such as Sainik School or RMS, which do not reopen later."
+  ],
+  "faqs": [
+    {
+      "question": "Is it bad that I have not chosen a stream in Class 9?",
+      "answer": "No — it is normal and arguably healthier. The stream decision belongs in Class 10, once you have board-level marks and a clearer sense of what holds your attention."
+    },
+    {
+      "question": "What should I focus on if I have no direction yet?",
+      "answer": "Maths, English and reading. Maths keeps the most doors open, English is weighted in nearly every entrance, and reading improves comprehension-heavy exams like CLAT and CUET."
+    },
+    {
+      "question": "Are olympiads worth it if I am undecided?",
+      "answer": "Yes, precisely because you are undecided. Attempting a Maths and a Science olympiad tells you something real about what you enjoy, at almost no cost."
+    },
+    {
+      "question": "Should I join coaching in Class 9?",
+      "answer": "Not for a goal you have not chosen. School depth plus olympiad-style problem solving serves an undecided student far better."
+    },
+    {
+      "question": "When do I actually have to decide?",
+      "answer": "By the end of Class 10, when board results and admission timelines force the choice. That is early enough — plenty of students decide exactly then and do well."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "Delhi Technological University (DTU)",
+      "href": "/colleges/dtu-delhi",
+      "note": "Large intake and strong placements. Admission through JEE Main and JoSAA."
+    },
+    {
+      "name": "Shri Ram College of Commerce (SRCC)",
+      "href": "/colleges/shri-ram-college-of-commerce",
+      "note": "One of India's best-known B.Com (Hons) colleges. Admission through CUET UG."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    }
+  ]
+}

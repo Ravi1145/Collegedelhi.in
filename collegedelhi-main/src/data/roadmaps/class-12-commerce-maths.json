@@ -1,0 +1,250 @@
+{
+  "slug": "class-12-commerce-maths",
+  "class": 12,
+  "track": "Commerce (with Maths)",
+  "title": "Class 12 Commerce with Maths Roadmap",
+  "tagline": "Boards, CA Foundation and management entrances — three calendars that overlap more than students expect",
+  "forWhom": "Class 12 Commerce students who kept Maths. The stream decision is behind you; this year is about Partnership and Company Accounts, and choosing which entrance you are genuinely sitting.",
+  "duration": "1 year, ending with boards plus CA Foundation or management entrances",
+  "difficulty": "High",
+  "examFocus": [
+    "CA Foundation",
+    "CUET",
+    "IPMAT",
+    "CLAT"
+  ],
+  "subjects": {
+    "core": [
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "Mathematics",
+      "English"
+    ],
+    "optional": [
+      "Informatics Practices",
+      "Entrepreneurship",
+      "Statistics"
+    ],
+    "boardNote": "CBSE Commerce combines Accountancy, Business Studies and Economics, with Maths as an optional subject. Keeping Maths is what makes IPMAT and economics honours possible — if you are sitting IPMAT, note it tests aptitude rather than the board syllabus."
+  },
+  "studyMix": [
+    {
+      "subject": "Accountancy",
+      "percent": 30
+    },
+    {
+      "subject": "Mathematics",
+      "percent": 24
+    },
+    {
+      "subject": "Economics",
+      "percent": 20
+    },
+    {
+      "subject": "Business Studies",
+      "percent": 16
+    },
+    {
+      "subject": "English",
+      "percent": 10
+    }
+  ],
+  "timeline": [
+    {
+      "period": "Apr–Jun",
+      "school": "Partnership Accounts — fundamentals, admission, retirement and death. Nature and Significance of Management, National Income, Matrices and Determinants.",
+      "prep": "Partnership is the highest-weight topic of the year and the single largest source of lost board marks. Do every variation now, while there is time to get it wrong.",
+      "milestone": "Partnership admission and retirement solved without errors under time pressure."
+    },
+    {
+      "period": "Jul–Sep",
+      "school": "Company Accounts — share and debenture issues. Principles of Management, Money and Banking, Integration, Linear Programming. Prelims approach.",
+      "prep": "If CA Foundation is the plan, the December attempt sits inside prelims. Decide in July whether you are sitting it, and build the timetable around that.",
+      "milestone": "Company accounts understood rather than pattern-matched; a written decision on the CA attempt."
+    },
+    {
+      "period": "Oct–Dec",
+      "school": "Analysis of Financial Statements, Cash Flow, Marketing and Financial Management, Government Budget, Probability. Prelims.",
+      "prep": "Finish the syllabus by December. CUET, IPMAT and SET registrations usually open in this window — note the dates rather than trusting memory.",
+      "milestone": "Syllabus complete and every entrance registration submitted."
+    },
+    {
+      "period": "Jan",
+      "school": "Prelims results, board revision.",
+      "prep": "CA Foundation's December attempt results usually land around now. If you sat it, the result tells you whether the CA plan is on track before you commit further.",
+      "milestone": "Board revision on schedule with any professional-course result factored in."
+    },
+    {
+      "period": "Feb–Mar (boards)",
+      "school": "CBSE and state board exams, typically February to March.",
+      "prep": "Board percentage matters for eligibility and for direct B.Com and BBA admission at many private universities; DU seats are allocated on CUET UG scores.",
+      "milestone": "All board papers written."
+    },
+    {
+      "period": "Apr–May (entrances)",
+      "school": "Board practicals wrap up.",
+      "prep": "CUET, SET and IPMAT mostly fall in May; CA Foundation's May–June attempt sits here too. Decide in December which of these you are actually sitting.",
+      "milestone": "Chosen entrances attempted, with applications filed well before deadlines."
+    },
+    {
+      "period": "Jun–Aug (admission)",
+      "school": "Results and admission.",
+      "prep": "DU admissions run through the CSAS portal on CUET scores, while private universities run merit lists or their own tests. Apply to a spread — a single application to one college is how students end up with no seat.",
+      "milestone": "Admission secured, with a spread of applications rather than one hopeful bet."
+    }
+  ],
+  "exams": [
+    {
+      "name": "CA Foundation",
+      "when": "Typically around May–June and December",
+      "months": [
+        5,
+        6,
+        12
+      ],
+      "eligibility": "Class 12 pass; registration possible earlier with a waiting period.",
+      "why": "Entry to Chartered Accountancy. The December attempt collides with prelims, so the decision to sit it belongs in July.",
+      "href": "/exams"
+    },
+    {
+      "name": "CUET UG",
+      "when": "Usually May–June",
+      "months": [
+        5,
+        6
+      ],
+      "eligibility": "Class 12 pass; subject papers must match the target programme.",
+      "why": "Entry to B.Com and economics honours at central universities. Economics honours generally requires Maths, which you have.",
+      "href": "/exams"
+    },
+    {
+      "name": "IPMAT",
+      "when": "Usually May",
+      "months": [
+        5
+      ],
+      "eligibility": "Class 12 with Maths; age limit applies.",
+      "why": "Five-year integrated management at IIM Indore and IIM Rohtak. Maths is compulsory — this is the payoff for keeping it.",
+      "href": "/exams"
+    },
+    {
+      "name": "CLAT",
+      "when": "Usually early December",
+      "months": [
+        12
+      ],
+      "eligibility": "Class 12 with the minimum aggregate; any stream is eligible.",
+      "why": "Five-year integrated law. Note it falls inside the prelim window.",
+      "href": "/exams"
+    }
+  ],
+  "careers": [
+    {
+      "role": "Chartered Accountant",
+      "salary": "₹7–15 LPA at entry",
+      "path": "CA Foundation → Intermediate → Articleship → Final, typically four to five years after Class 12."
+    },
+    {
+      "role": "Investment Banking Analyst",
+      "salary": "₹8–20 LPA at entry",
+      "path": "BBA or B.Com from a strong institute → CFA or MBA."
+    },
+    {
+      "role": "Actuary",
+      "salary": "₹6–14 LPA at entry",
+      "path": "B.Sc Statistics or B.Com with Maths → IAI actuarial exams."
+    },
+    {
+      "role": "Company Secretary",
+      "salary": "₹5–10 LPA at entry",
+      "path": "CS Executive Entrance → Executive → Professional."
+    },
+    {
+      "role": "Financial Analyst",
+      "salary": "₹4–10 LPA at entry",
+      "path": "B.Com or BBA → CFA Level 1 → analyst role."
+    },
+    {
+      "role": "Economist / Policy Analyst",
+      "salary": "₹5–12 LPA at entry",
+      "path": "Economics honours → MA Economics → research institute or policy body."
+    },
+    {
+      "role": "Corporate Lawyer",
+      "salary": "₹6–15 LPA at entry",
+      "path": "CLAT → five-year BA LLB → corporate practice."
+    }
+  ],
+  "dos": [
+    "Master Partnership and Company Accounts early — together they decide the Accountancy paper.",
+    "Decide in July whether you are sitting CA Foundation in December; it collides with prelims.",
+    "Protect the board percentage; eligibility and many private-university admissions run on it.",
+    "Apply to a spread of colleges, not one hopeful choice with a rolling cutoff.",
+    "Prepare for CUET and IPMAT as aptitude exams, not as board revision."
+  ],
+  "donts": [
+    "Do not leave Partnership and Company Accounts for the final revision.",
+    "Do not sit CA Foundation in December casually — an unprepared attempt costs prelim preparation for nothing.",
+    "Do not memorise Business Studies answers; board papers increasingly ask application questions.",
+    "Do not assume Maths in Commerce is easy because it is lighter than PCM Maths.",
+    "Do not miss CUET or IPMAT registration windows; they open earlier than students expect."
+  ],
+  "mistakes": [
+    "Discovering in April that the target programme needed an entrance you never registered for.",
+    "Sitting CA Foundation in December unprepared and damaging prelims in the process.",
+    "Preparing for CUET from board chapters rather than aptitude practice.",
+    "Applying to one college and missing the cutoff by a fraction.",
+    "Underestimating Cash Flow and Financial Statement Analysis, which are quietly high-scoring."
+  ],
+  "faqs": [
+    {
+      "question": "Should I sit CA Foundation in December of Class 12?",
+      "answer": "Only if you have been preparing since Class 11 and prelims will not suffer. Otherwise the May–June attempt after boards is the cleaner choice."
+    },
+    {
+      "question": "Does the board percentage matter for Commerce?",
+      "answer": "Yes for eligibility and for many private universities, which admit on board merit. DU and other central universities allocate B.Com seats on CUET UG scores instead."
+    },
+    {
+      "question": "Is IPMAT worth attempting?",
+      "answer": "If you kept Maths and want management, yes — it is one of the few five-year integrated management routes and the reason keeping Maths paid off."
+    },
+    {
+      "question": "CA or MBA?",
+      "answer": "Different, not ranked. CA is a professional qualification with a defined path and deep finance training; MBA value depends heavily on the institute. Choose by the work, not the starting salary."
+    },
+    {
+      "question": "Do I need CUET for a B.Com college in Delhi?",
+      "answer": "For Delhi University and other central universities, yes. Private universities mostly run their own merit or entrance processes."
+    }
+  ],
+  "lastUpdated": "2026-08-21",
+  "delhiColleges": [
+    {
+      "name": "Lady Shri Ram College (LSR)",
+      "href": "/colleges/lsr-delhi",
+      "note": "Women's college with strong arts, commerce and economics programmes. Admission through CUET UG."
+    },
+    {
+      "name": "Shri Ram College of Commerce (SRCC)",
+      "href": "/colleges/shri-ram-college-of-commerce",
+      "note": "One of India's best-known B.Com (Hons) colleges. Admission through CUET UG."
+    },
+    {
+      "name": "Faculty of Management Studies (FMS)",
+      "href": "/colleges/fms-delhi",
+      "note": "Postgraduate management route after graduation, via CAT."
+    },
+    {
+      "name": "Hindu College (DU)",
+      "href": "/colleges/hindu-college-university-of-delhi",
+      "note": "Leading DU college across arts, science and commerce. Admission through CUET UG."
+    },
+    {
+      "name": "National Law University Delhi",
+      "href": "/colleges/national-law-university-delhi",
+      "note": "Law route through AILET."
+    }
+  ]
+}
