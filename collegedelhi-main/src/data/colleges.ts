@@ -1,7 +1,7 @@
 ﻿/**
  * STATIC DATA REMOVED.
  * All college data is now fetched live from:
- *   https://college-delhi-backend.vercel.app/api/colleges?status=published
+ *   the Delhi API: GET /api/colleges?status=published
  *
  * Server-side: use getAllColleges() from @/lib/db
  * Client-side: fetch('/api/colleges')

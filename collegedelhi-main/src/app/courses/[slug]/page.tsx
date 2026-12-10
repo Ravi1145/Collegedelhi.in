@@ -3,10 +3,11 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { GraduationCap, Clock, IndianRupee, TrendingUp, BookOpen, Users, CheckCircle, Building2, Briefcase, Star, ChevronRight, Award, Target } from "lucide-react"
 import { generateMetadata as genMeta, generateFAQSchema } from "@/lib/seo"
+import { BACKEND_URL } from "@/lib/backend"
 
 export const revalidate = 300
 
-const API = process.env.NEXT_PUBLIC_API_URL || "https://college-delhi-backend.vercel.app/api"
+const API = BACKEND_URL
 
 import { courses as staticCourses, getCourseBySlug as getStaticCourse } from "@/data/courses"
 

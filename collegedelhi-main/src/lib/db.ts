@@ -5,13 +5,14 @@
  * Write operations (leads / enquiries / bookings) → backend API + email
  */
 
-const BACKEND_API = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001/api'
+const BACKEND_API = BACKEND_URL
 
 const getSendLeadEmail = () => import('@/lib/mailer').then(m => m.sendLeadEmail)
 
 export type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import { onlyNcr } from "@/lib/ncr"
+import { BACKEND_URL } from "@/lib/backend"
 
 function normalizeStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return []
