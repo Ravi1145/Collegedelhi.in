@@ -1,12 +1,12 @@
 ﻿import Link from "next/link"
 import { ArrowRight, Clock } from "lucide-react"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 const API = BACKEND_URL
 
 async function fetchApprovedBlogs() {
   try {
-    const res = await fetch(`${API}/blogs?status=approved&limit=3`, {
+    const res = await backendFetch(`${API}/blogs?status=approved&limit=3`, {
       next: { revalidate: 60 },
     })
     if (!res.ok) return []

@@ -1,0 +1,666 @@
+[
+ {
+  "eligibility": {
+   "minPercentage": 75,
+   "requiredSubjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics"
+   ],
+   "attempts": "2"
+  },
+  "_id": "6a25703d14b502f9712593b7",
+  "name": "JEE Advanced",
+  "fullName": "Joint Entrance Examination Advanced",
+  "shortName": "JEE Advanced",
+  "slug": "jee-advanced",
+  "type": "National",
+  "category": "Engineering",
+  "streams": [
+   "Engineering"
+  ],
+  "conductedBy": "IITs on rotation",
+  "conductingBody": "IIT on Rotation",
+  "officialWebsite": "https://jeeadv.ac.in",
+  "description": "JEE Advanced is the gateway to all 23 IITs. Only top 2.5 lakh JEE Main qualifiers can appear. IIT Delhi CS branch typically closes at rank 100-200.",
+  "highlights": [
+   {
+    "title": "Gateway",
+    "value": "23 IITs"
+   },
+   {
+    "title": "Eligibility",
+    "value": "Top 2.5L JEE Main Qualifiers"
+   },
+   {
+    "title": "Duration",
+    "value": "2 Papers × 3 Hours"
+   },
+   {
+    "title": "Difficulty",
+    "value": "Highest in India"
+   },
+   {
+    "title": "IIT Delhi CS Rank",
+    "value": "~100-200"
+   },
+   {
+    "title": "Frequency",
+    "value": "Annual (May-June)"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "6 Hours (2 Papers × 3 Hours)",
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "Registration Opens",
+    "date": "April 2026"
+   },
+   {
+    "event": "JEE Advanced Exam",
+    "date": "May 2026"
+   },
+   {
+    "event": "Result Declaration",
+    "date": "June 2026"
+   },
+   {
+    "event": "JoSAA Counselling",
+    "date": "June-July 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General/OBC",
+    "amount": 3200
+   },
+   {
+    "category": "SC/ST/PwD/Female",
+    "amount": 1600
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.043Z",
+  "updatedAt": "2026-06-07T13:21:01.043Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 45,
+   "requiredSubjects": []
+  },
+  "_id": "6a25703d14b502f9712593b8",
+  "name": "CLAT",
+  "fullName": "Common Law Admission Test",
+  "shortName": "CLAT",
+  "slug": "clat",
+  "type": "National",
+  "category": "Law",
+  "streams": [
+   "Law"
+  ],
+  "conductedBy": "Consortium of National Law Universities",
+  "conductingBody": "CLAT Consortium",
+  "officialWebsite": "https://consortiumofnlus.ac.in",
+  "description": "CLAT is the common entrance test for all National Law Universities. NLU Delhi (National Law University Delhi) is one of India's top law schools admitting students through CLAT.",
+  "highlights": [
+   {
+    "title": "NLU Delhi Cutoff",
+    "value": "Rank < 100"
+   },
+   {
+    "title": "Mode",
+    "value": "Online Test"
+   },
+   {
+    "title": "Duration",
+    "value": "2 Hours"
+   },
+   {
+    "title": "Subjects",
+    "value": "English + Legal + Quant"
+   },
+   {
+    "title": "Held",
+    "value": "December Annual"
+   },
+   {
+    "title": "NLUs Accept",
+    "value": "22 NLUs"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "2 Hours",
+  "totalMarks": 120,
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "Registration Opens",
+    "date": "August 2025"
+   },
+   {
+    "event": "CLAT Exam",
+    "date": "December 2025"
+   },
+   {
+    "event": "Result",
+    "date": "December 2025"
+   },
+   {
+    "event": "Counselling",
+    "date": "January-February 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General",
+    "amount": 4000
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": 3500
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.043Z",
+  "updatedAt": "2026-06-07T13:21:01.043Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 45,
+   "requiredSubjects": []
+  },
+  "_id": "6a25703d14b502f9712593b9",
+  "name": "IPU CET",
+  "fullName": "Indraprastha University Common Entrance Test",
+  "shortName": "IPU CET",
+  "slug": "ipu-cet",
+  "type": "State",
+  "category": "Engineering",
+  "streams": [
+   "Engineering",
+   "Management",
+   "Law",
+   "Medical"
+  ],
+  "conductedBy": "Guru Gobind Singh Indraprastha University",
+  "conductingBody": "GGSIPU Delhi",
+  "officialWebsite": "https://ipu.ac.in",
+  "description": "IPU CET is the common entrance test for admission to all IP University affiliated colleges in Delhi. It covers B.Tech, BBA, MBA, LLB, MCA, B.Pharm and other programs.",
+  "highlights": [
+   {
+    "title": "Affiliated Colleges",
+    "value": "300+"
+   },
+   {
+    "title": "Programs",
+    "value": "B.Tech, MBA, BBA, LLB, MCA"
+   },
+   {
+    "title": "Level",
+    "value": "Delhi State"
+   },
+   {
+    "title": "Fees",
+    "value": "Very Affordable"
+   },
+   {
+    "title": "Mode",
+    "value": "Online CBT"
+   },
+   {
+    "title": "Frequency",
+    "value": "Annual"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "2.5 Hours",
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "CET Registration Opens",
+    "date": "February 2026"
+   },
+   {
+    "event": "CET Exam",
+    "date": "April-May 2026"
+   },
+   {
+    "event": "Result",
+    "date": "May-June 2026"
+   },
+   {
+    "event": "Counselling",
+    "date": "June-July 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "All Categories",
+    "amount": 1000
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.043Z",
+  "updatedAt": "2026-06-07T13:21:01.043Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 75,
+   "requiredSubjects": [
+    "Physics",
+    "Chemistry",
+    "Mathematics"
+   ],
+   "attempts": "6"
+  },
+  "_id": "6a25703d14b502f9712593b3",
+  "name": "JEE Main",
+  "fullName": "Joint Entrance Examination Main",
+  "shortName": "JEE Main",
+  "slug": "jee-main",
+  "type": "National",
+  "category": "Engineering",
+  "streams": [
+   "Engineering"
+  ],
+  "conductedBy": "National Testing Agency (NTA)",
+  "conductingBody": "National Testing Agency",
+  "officialWebsite": "https://jeemain.nta.nic.in",
+  "description": "JEE Main is the national level engineering entrance examination conducted by NTA. It is the gateway to NITs, IIITs, and other centrally funded institutions. Also the qualifying exam for JEE Advanced (IIT admission).",
+  "highlights": [
+   {
+    "title": "Total Candidates",
+    "value": "12 Lakh+"
+   },
+   {
+    "title": "Sessions",
+    "value": "2 per Year"
+   },
+   {
+    "title": "Gateway",
+    "value": "NITs, IIITs, IITs"
+   },
+   {
+    "title": "Mode",
+    "value": "Online CBT"
+   },
+   {
+    "title": "JEE Advanced Qualifier",
+    "value": "Top 2.5 Lakh"
+   },
+   {
+    "title": "Frequency",
+    "value": "Twice a Year"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "3 Hours",
+  "totalMarks": 300,
+  "totalQuestions": 90,
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "Session 1 Registration",
+    "date": "November 2025"
+   },
+   {
+    "event": "Session 1 Exam",
+    "date": "January 2026"
+   },
+   {
+    "event": "Session 2 Registration",
+    "date": "February 2026"
+   },
+   {
+    "event": "Session 2 Exam",
+    "date": "April 2026"
+   },
+   {
+    "event": "JoSAA Counselling",
+    "date": "June-July 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General/OBC",
+    "amount": 1000
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": 500
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.042Z",
+  "updatedAt": "2026-06-07T13:21:01.042Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": []
+  },
+  "_id": "6a25703d14b502f9712593b6",
+  "name": "CUET",
+  "fullName": "Common University Entrance Test",
+  "shortName": "CUET",
+  "slug": "cuet",
+  "type": "National",
+  "category": "Arts",
+  "streams": [
+   "Arts",
+   "Science",
+   "Commerce"
+  ],
+  "conductedBy": "National Testing Agency (NTA)",
+  "conductingBody": "National Testing Agency",
+  "officialWebsite": "https://cuet.samarth.ac.in",
+  "description": "CUET is the central university entrance test for UG admissions to Delhi University, JNU, Jamia Millia Islamia, and 250+ central universities. It replaced the DU cut-off system from 2022.",
+  "highlights": [
+   {
+    "title": "Gateway",
+    "value": "DU, JNU, Jamia"
+   },
+   {
+    "title": "Universities",
+    "value": "250+"
+   },
+   {
+    "title": "Replaced",
+    "value": "DU Cut-offs"
+   },
+   {
+    "title": "Mode",
+    "value": "Computer Based Test"
+   },
+   {
+    "title": "Languages",
+    "value": "13 Available"
+   },
+   {
+    "title": "Held",
+    "value": "May Annual"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "3.5 Hours",
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "CUET Registration Opens",
+    "date": "February 2026"
+   },
+   {
+    "event": "CUET Exam",
+    "date": "May 2026"
+   },
+   {
+    "event": "CUET Result",
+    "date": "June 2026"
+   },
+   {
+    "event": "DU Counselling Begins",
+    "date": "July 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General",
+    "amount": 750
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": 550
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.042Z",
+  "updatedAt": "2026-06-07T13:21:01.042Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": []
+  },
+  "_id": "6a25703d14b502f9712593b5",
+  "name": "CAT",
+  "fullName": "Common Admission Test",
+  "shortName": "CAT",
+  "slug": "cat",
+  "type": "National",
+  "category": "Management",
+  "streams": [
+   "Management"
+  ],
+  "conductedBy": "Indian Institutes of Management (IIMs)",
+  "conductingBody": "IIMs on Rotation",
+  "officialWebsite": "https://iimcat.ac.in",
+  "description": "CAT is the national level MBA entrance exam conducted by IIMs. FMS Delhi accepts CAT with 99+ percentile cutoff. IIT Delhi DMS, MDI Gurgaon, and many NCR B-schools also accept CAT.",
+  "highlights": [
+   {
+    "title": "FMS Delhi Cutoff",
+    "value": "99+ Percentile"
+   },
+   {
+    "title": "Gateway",
+    "value": "All IIMs"
+   },
+   {
+    "title": "Total Candidates",
+    "value": "3 Lakh+"
+   },
+   {
+    "title": "Mode",
+    "value": "Online CBT"
+   },
+   {
+    "title": "Duration",
+    "value": "2 Hours"
+   },
+   {
+    "title": "Held",
+    "value": "November Annual"
+   }
+  ],
+  "examMode": "Online",
+  "duration": "2 Hours",
+  "totalMarks": 198,
+  "totalQuestions": 66,
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "Registration Opens",
+    "date": "August 2025"
+   },
+   {
+    "event": "Registration Closes",
+    "date": "September 2025"
+   },
+   {
+    "event": "CAT Exam Date",
+    "date": "November 2025"
+   },
+   {
+    "event": "Result Declaration",
+    "date": "January 2026"
+   },
+   {
+    "event": "FMS Delhi GD-PI",
+    "date": "February-March 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General/OBC",
+    "amount": 2400
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": 1200
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.042Z",
+  "updatedAt": "2026-06-07T13:21:01.042Z"
+ },
+ {
+  "eligibility": {
+   "minPercentage": 50,
+   "requiredSubjects": [
+    "Physics",
+    "Chemistry",
+    "Biology"
+   ]
+  },
+  "_id": "6a25703d14b502f9712593b4",
+  "name": "NEET",
+  "fullName": "National Eligibility cum Entrance Test",
+  "shortName": "NEET",
+  "slug": "neet",
+  "type": "National",
+  "category": "Medical",
+  "streams": [
+   "Medical"
+  ],
+  "conductedBy": "National Testing Agency (NTA)",
+  "conductingBody": "National Testing Agency",
+  "officialWebsite": "https://neet.nta.nic.in",
+  "description": "NEET is the single national entrance exam for all MBBS, BDS, BAMS, and other medical courses in India. Mandatory for admission to all medical colleges including AIIMS Delhi.",
+  "highlights": [
+   {
+    "title": "Total Candidates",
+    "value": "20 Lakh+"
+   },
+   {
+    "title": "Max Marks",
+    "value": "720"
+   },
+   {
+    "title": "Accepts",
+    "value": "AIIMS, JIPMER, All Medical"
+   },
+   {
+    "title": "Mode",
+    "value": "Offline (Pen & Paper)"
+   },
+   {
+    "title": "AIIMS Delhi Cutoff",
+    "value": "AIR < 50"
+   },
+   {
+    "title": "Frequency",
+    "value": "Annual"
+   }
+  ],
+  "examMode": "Offline",
+  "duration": "3 Hours 20 Minutes",
+  "totalMarks": 720,
+  "totalQuestions": 200,
+  "languages": [],
+  "importantDates": [
+   {
+    "event": "Registration Opens",
+    "date": "February 2026"
+   },
+   {
+    "event": "Application Deadline",
+    "date": "March 2026"
+   },
+   {
+    "event": "NEET Exam Date",
+    "date": "May 2026"
+   },
+   {
+    "event": "Result Declaration",
+    "date": "June 2026"
+   },
+   {
+    "event": "Counselling Begins",
+    "date": "July 2026"
+   }
+  ],
+  "applicationFees": [
+   {
+    "category": "General",
+    "amount": 1700
+   },
+   {
+    "category": "SC/ST/PwD",
+    "amount": 1000
+   }
+  ],
+  "applicationMode": "Online",
+  "calculatorAllowed": false,
+  "preparationTips": [],
+  "bestBooks": [],
+  "topCoachings": [],
+  "seo_keywords": [],
+  "status": "published",
+  "approvalStatus": "pending",
+  "createdBy": "admin",
+  "acceptingColleges": [],
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.042Z",
+  "updatedAt": "2026-06-07T13:21:01.042Z"
+ }
+]

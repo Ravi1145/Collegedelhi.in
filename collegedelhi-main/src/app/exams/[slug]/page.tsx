@@ -3,16 +3,13 @@ import { notFound } from "next/navigation"
 import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { getAllColleges, getAllBlogs, getAllExams } from "@/lib/db"
 import ExamProfile from "@/components/exams/ExamProfile"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 interface Props { params: Promise<{ slug: string }> }
 
 export const revalidate = 300
 
-const BACKEND = (process.env.NEXT_PUBLIC_API_URL?.startsWith("http")
-  ? process.env.NEXT_PUBLIC_API_URL
-  : BACKEND_URL
-).replace(/\/+$/, "")
+const BACKEND = BACKEND_URL
 
 export async function generateStaticParams() {
   try {
@@ -27,7 +24,7 @@ export async function generateStaticParams() {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 async function fetchExam(slug: string): Promise<any | null> {
   try {
-    const r = await fetch(`${BACKEND}/exams/${encodeURIComponent(slug)}`, { next: { revalidate: 300 } })
+    const r = await backendFetch(`${BACKEND}/exams/${encodeURIComponent(slug)}`, { next: { revalidate: 300 } })
     if (!r.ok) return null
     const d = await r.json()
     return d?.success ? d.data : null

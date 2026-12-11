@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { ExternalLink } from "lucide-react"
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 const API = BACKEND_URL
 
@@ -30,7 +30,7 @@ interface DBCollege {
 
 async function fetchStreamColleges(stream: string, keywords: string[]): Promise<DBCollege[]> {
   try {
-    const res = await fetch(
+    const res = await backendFetch(
       `${API}/colleges?status=published&limit=30`,
       { next: { revalidate: 300 } }
     )

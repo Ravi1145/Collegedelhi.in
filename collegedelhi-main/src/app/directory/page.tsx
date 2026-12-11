@@ -3,7 +3,7 @@ import Link from "next/link"
 import { getAllColleges } from "@/lib/db"
 import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
 import { GUIDE_INDEX } from "@/data/guideIndex"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 3600
 
@@ -22,14 +22,11 @@ export const metadata: Metadata = genMeta({
 
 interface Item { slug: string; name: string }
 
-const BACKEND = (process.env.NEXT_PUBLIC_API_URL?.startsWith("http")
-  ? process.env.NEXT_PUBLIC_API_URL
-  : BACKEND_URL
-).replace(/\/+$/, "")
+const BACKEND = BACKEND_URL
 
 async function fetchList(resource: string): Promise<Item[]> {
   try {
-    const res = await fetch(`${BACKEND}/${resource}?status=published&limit=500`, { next: { revalidate: 3600 } })
+    const res = await backendFetch(`${BACKEND}/${resource}?status=published&limit=500`, { next: { revalidate: 3600 } })
     if (!res.ok) return []
     const data = await res.json()
     return (data.data ?? [])

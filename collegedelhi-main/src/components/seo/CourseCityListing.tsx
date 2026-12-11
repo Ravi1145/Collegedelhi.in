@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
@@ -27,7 +27,7 @@ async function load(queries: string[]): Promise<College[]> {
   const seen = new Map<string, College>()
   for (const q of queries) {
     try {
-      const r = await fetch(`${BACKEND_URL}/colleges?status=published&limit=100&${q}`, { next: { revalidate: 300 } })
+      const r = await backendFetch(`${BACKEND_URL}/colleges?status=published&limit=100&${q}`, { next: { revalidate: 300 } })
       if (!r.ok) continue
       const j = await r.json()
       for (const c of j.data ?? []) seen.set(c.slug, c)

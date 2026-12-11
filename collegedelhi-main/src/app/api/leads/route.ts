@@ -2,7 +2,7 @@
 import { ZodError } from 'zod'
 import { leadSchema } from '@/lib/validations'
 import { insertLead, getAllLeads } from '@/lib/db'
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 const BACKEND_API = BACKEND_URL
 
@@ -14,9 +14,9 @@ export async function POST(req: NextRequest) {
 
     // ── Primary: forward to Express backend ──────────────────────────────
     try {
-      const backendRes = await fetch(`${BACKEND_API}/leads`, {
+      const backendRes = await backendFetch(`${BACKEND_API}/leads`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', 'x-forwarded-for': req.headers.get('x-forwarded-for') ?? '' },
         body: JSON.stringify({
           name:             validated.name,
           phone:            validated.phone,

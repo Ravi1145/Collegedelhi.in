@@ -1,4 +1,4 @@
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 ﻿import { NextRequest, NextResponse } from "next/server"
 
 const BACKEND = BACKEND_URL
@@ -25,7 +25,7 @@ export async function GET(req: NextRequest) {
   if (!slug) return NextResponse.json({ reviews: [], total: 0, avg: 0 })
 
   try {
-    const res = await fetch(
+    const res = await backendFetch(
       `${BACKEND}/reviews?college_slug=${encodeURIComponent(slug)}`,
       { cache: "no-store" }
     )
@@ -57,9 +57,9 @@ export async function POST(req: NextRequest) {
     if (!rating || rating < 1 || rating > 5) return NextResponse.json({ error: "Rating must be 1–5" }, { status: 400 })
     if (!review_body?.trim() || review_body.trim().length < 10) return NextResponse.json({ error: "Review must be at least 10 characters" }, { status: 400 })
 
-    const res = await fetch(`${BACKEND}/reviews`, {
+    const res = await backendFetch(`${BACKEND}/reviews`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "x-forwarded-for": req.headers.get("x-forwarded-for") ?? "" },
       body: JSON.stringify({
         college_slug,
         college_name,

@@ -12,7 +12,7 @@ const getSendLeadEmail = () => import('@/lib/mailer').then(m => m.sendLeadEmail)
 export type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 function normalizeStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return []
@@ -37,7 +37,7 @@ export async function insertLead(
   data: Omit<Lead, 'id' | 'created_at' | 'updated_at'>
 ): Promise<number> {
   try {
-    await fetch(`${BACKEND_API}/leads`, {
+    await backendFetch(`${BACKEND_API}/leads`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
@@ -79,7 +79,7 @@ export async function insertEnquiry(
   data: Omit<Enquiry, 'id' | 'created_at'>
 ): Promise<number> {
   try {
-    await fetch(`${BACKEND_API}/leads`, {
+    await backendFetch(`${BACKEND_API}/leads`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ ...data, type: 'Enquiry' }),
@@ -105,7 +105,7 @@ export async function insertBooking(
   data: Omit<CounsellingBooking, 'id' | 'created_at'>
 ): Promise<number> {
   try {
-    await fetch(`${BACKEND_API}/counselling`, {
+    await backendFetch(`${BACKEND_API}/counselling`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
@@ -263,7 +263,7 @@ export async function getAllColleges(filters?: {
     if (filters?.limit)    qs.set('limit',    String(filters.limit))
     if (filters?.page)     qs.set('page',     String(filters.page))
 
-    const res = await fetch(`${BACKEND_API}/colleges?${qs}`, { next: { revalidate: 60 } })
+    const res = await backendFetch(`${BACKEND_API}/colleges?${qs}`, { next: { revalidate: 60 } })
     if (!res.ok) {
       console.error('[db] getAllColleges API error:', res.status)
       return { colleges: [], total: 0, page: 1, totalPages: 1 }
@@ -283,7 +283,7 @@ export async function getCollegeById(_id: number): Promise<DBCollege | null> { r
 
 export async function getCollegeBySlug(slug: string): Promise<DBCollege | null> {
   try {
-    const res = await fetch(`${BACKEND_API}/colleges/${slug}`, { next: { revalidate: 60 } })
+    const res = await backendFetch(`${BACKEND_API}/colleges/${slug}`, { next: { revalidate: 60 } })
     if (!res.ok) return null
     const data = await res.json()
     return data.data ? mapCollege(data.data) : null
@@ -301,7 +301,7 @@ export async function getCollegesStats(): Promise<{
   total: number; published: number; draft: number; aiGenerated: number
 }> {
   try {
-    const res = await fetch(`${BACKEND_API}/colleges/stats`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/colleges/stats`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       const total = data.total || data.data?.total || 0
@@ -360,7 +360,7 @@ export async function getAllBlogs(filters?: {
 
     const queryString = qs.toString()
     const url = `${BACKEND_API}/blogs${queryString ? `?${queryString}` : ''}`
-    const res = await fetch(url, { next: { revalidate: 300 } })
+    const res = await backendFetch(url, { next: { revalidate: 300 } })
 
     if (res.ok) {
       const data = await res.json()
@@ -386,7 +386,7 @@ export async function getBlogById(_id: number): Promise<DBBlog | null> { return 
 
 export async function getBlogBySlug(slug: string): Promise<DBBlog | null> {
   try {
-    const res = await fetch(`${BACKEND_API}/blogs/${slug}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/blogs/${slug}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       const b = data.data as Record<string, unknown> | null
@@ -426,7 +426,7 @@ export async function getAllCourses(filters?: {
     if (filters?.page)   qs.set('page',   String(filters.page))
     if (filters?.limit)  qs.set('limit',  String(filters.limit))
 
-    const res = await fetch(`${BACKEND_API}/courses?${qs}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/courses?${qs}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       return { courses: data.data || [], total: data.total || 0, page: data.page || 1, totalPages: data.totalPages || 1 }
@@ -439,7 +439,7 @@ export async function getAllCourses(filters?: {
 
 export async function getCourseBySlug(slug: string): Promise<DBCourse | null> {
   try {
-    const res = await fetch(`${BACKEND_API}/courses/${slug}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/courses/${slug}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       return data.data || null
@@ -473,7 +473,7 @@ export async function getAllExams(filters?: {
     if (filters?.page)   qs.set('page',   String(filters.page))
     if (filters?.limit)  qs.set('limit',  String(filters.limit))
 
-    const res = await fetch(`${BACKEND_API}/exams?${qs}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/exams?${qs}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       return { exams: data.data || [], total: data.total || 0, page: data.page || 1, totalPages: data.totalPages || 1 }
@@ -486,7 +486,7 @@ export async function getAllExams(filters?: {
 
 export async function getExamBySlug(slug: string): Promise<DBExam | null> {
   try {
-    const res = await fetch(`${BACKEND_API}/exams/${slug}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${BACKEND_API}/exams/${slug}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       const exam = data.data || null

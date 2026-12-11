@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { GraduationCap, Clock, IndianRupee, TrendingUp, BookOpen, Users, CheckCircle, Building2, Briefcase, Star, ChevronRight, Award, Target } from "lucide-react"
 import { generateMetadata as genMeta, generateFAQSchema } from "@/lib/seo"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 300
 
@@ -16,7 +16,7 @@ async function getCourse(slug: string) {
 
   // 1. Try backend API — static entry fills in any rich fields the API omits
   try {
-    const res = await fetch(`${API}/courses/slug/${slug}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${API}/courses/slug/${slug}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       if (data.success && data.data) {

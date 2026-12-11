@@ -1,0 +1,541 @@
+[
+  {
+    "keyword": "best btech college in delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/btech-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "btech colleges in delhi fees",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/btech-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "btech admission in delhi 2026",
+    "cluster": "BTech Delhi",
+    "intent": "transactional",
+    "page": "/btech-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "delhi government btech colleges",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/government-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "private btech colleges in delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/private-engineering-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "low fee btech colleges in delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/low-fees-engineering-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "btech cse colleges in delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/computer-engineering-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "mechanical engineering colleges in delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/mechanical-engineering-colleges-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "btech placement delhi colleges",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/engineering-colleges-delhi-placement",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "btech scholarship delhi",
+    "cluster": "BTech Delhi",
+    "intent": "commercial",
+    "page": "/engineering-colleges-delhi-scholarship",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "best btech college in noida",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/best-btech-colleges-in-noida",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "btech colleges in greater noida",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/best-btech-colleges-in-noida",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "best btech college in gurgaon",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/best-btech-colleges-in-gurugram",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Add Gurugram engineering colleges to the database first"
+  },
+  {
+    "keyword": "best btech college in ghaziabad",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/best-btech-colleges-in-ghaziabad",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Add Ghaziabad engineering colleges to the database first"
+  },
+  {
+    "keyword": "best btech college in faridabad",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/best-btech-colleges-in-faridabad",
+    "status": "to_build",
+    "priority": 3,
+    "needs": "Add Faridabad engineering colleges to the database first"
+  },
+  {
+    "keyword": "engineering colleges in delhi ncr",
+    "cluster": "BTech NCR",
+    "intent": "commercial",
+    "page": "/colleges-delhi-ncr",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "jee main colleges in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/jee-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "jee main percentile for dtu",
+    "cluster": "Exam based",
+    "intent": "informational",
+    "page": "/cutoffs",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Official JAC Delhi cutoff tables with source"
+  },
+  {
+    "keyword": "jac delhi counselling 2026",
+    "cluster": "Exam based",
+    "intent": "informational",
+    "page": "/guides",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Official dates from the JAC Delhi portal"
+  },
+  {
+    "keyword": "colleges accepting cuet score in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/cuet-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "neet colleges in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/neet-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "mbbs colleges in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/mbbs-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "cat colleges in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/cat-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "colleges accepting cmat in delhi",
+    "cluster": "Exam based",
+    "intent": "commercial",
+    "page": "/cmat-colleges-delhi",
+    "status": "to_build",
+    "priority": 3,
+    "needs": "Verified list of schools accepting CMAT"
+  },
+  {
+    "keyword": "best bba college in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/bba-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "bba colleges in noida",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/bba-colleges-noida",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "best bca college in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/bca-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "bca colleges in noida",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/bca-colleges-noida",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "best bcom college in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/bcom-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "best commerce colleges in delhi university",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/du-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "best law college in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/law-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "best hotel management colleges in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/hotel-management-colleges-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "best nursing colleges in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/nursing-colleges-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "best design colleges in delhi",
+    "cluster": "Undergraduate",
+    "intent": "commercial",
+    "page": "/design-colleges-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "best mba college in delhi",
+    "cluster": "MBA",
+    "intent": "commercial",
+    "page": "/mba-colleges-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "best mba college in noida",
+    "cluster": "MBA",
+    "intent": "commercial",
+    "page": "/mba-colleges-noida",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "best mba college in gurgaon",
+    "cluster": "MBA",
+    "intent": "commercial",
+    "page": "/mba-colleges-gurgaon",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "mba without cat in delhi",
+    "cluster": "MBA",
+    "intent": "transactional",
+    "page": "/mba-admission-delhi-without-cat",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "pgdm vs mba",
+    "cluster": "MBA",
+    "intent": "informational",
+    "page": "/pgdm-vs-mba-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "low fee mba colleges in delhi",
+    "cluster": "MBA",
+    "intent": "commercial",
+    "page": "/low-fees-mba-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "top government mba colleges in delhi",
+    "cluster": "MBA",
+    "intent": "commercial",
+    "page": "/government-mba-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "best college in delhi",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/best-colleges-in-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "top colleges in delhi ncr",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/colleges-delhi-ncr",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "colleges in delhi with hostel",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/colleges-in-delhi-with-hostel",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "girls colleges in delhi",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/girls-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "colleges in delhi fees structure",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/colleges-delhi-fees",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "naac a plus colleges in delhi",
+    "cluster": "Head terms",
+    "intent": "commercial",
+    "page": "/naac-a-plus-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "best colleges in south delhi",
+    "cluster": "Local",
+    "intent": "commercial",
+    "page": "/colleges-south-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "colleges in dwarka",
+    "cluster": "Local",
+    "intent": "commercial",
+    "page": "/colleges-dwarka-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "colleges in rohini",
+    "cluster": "Local",
+    "intent": "commercial",
+    "page": "/colleges-rohini-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "colleges in east delhi",
+    "cluster": "Local",
+    "intent": "commercial",
+    "page": "/colleges-east-delhi",
+    "status": "existing",
+    "priority": 3
+  },
+  {
+    "keyword": "dtu vs nsut",
+    "cluster": "Comparison",
+    "intent": "commercial",
+    "page": "/dtu-vs-nsut",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "dtu vs iiit delhi",
+    "cluster": "Comparison",
+    "intent": "commercial",
+    "page": "/compare",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Verified branch-wise data for both"
+  },
+  {
+    "keyword": "fms delhi vs mdi gurgaon",
+    "cluster": "Comparison",
+    "intent": "commercial",
+    "page": "/compare",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Verified fee and placement reports"
+  },
+  {
+    "keyword": "du vs private university for btech",
+    "cluster": "Comparison",
+    "intent": "informational",
+    "page": "/guides",
+    "status": "to_build",
+    "priority": 3,
+    "needs": "Original editorial analysis"
+  },
+  {
+    "keyword": "is direct admission safe in delhi colleges",
+    "cluster": "Questions",
+    "intent": "informational",
+    "page": "/direct-admission-engineering-colleges-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "how to check if a college is ugc approved",
+    "cluster": "Questions",
+    "intent": "informational",
+    "page": "/guides",
+    "status": "to_build",
+    "priority": 2,
+    "needs": "Step by step with official portal links"
+  },
+  {
+    "keyword": "how to read nirf ranking",
+    "cluster": "Questions",
+    "intent": "informational",
+    "page": "/guides",
+    "status": "to_build",
+    "priority": 3,
+    "needs": "Explainer using the official NIRF site"
+  },
+  {
+    "keyword": "mba entrance exams",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-entrance-exams-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "which mba exam should i take",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-entrance-exams-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "cat vs xat vs cmat",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-entrance-exams-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "mba entrance exams other than cat",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-entrance-exams-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "mba cutoff in delhi",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-cutoffs-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "mba colleges in delhi by percentile",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "commercial",
+    "page": "/mba-cutoffs-delhi",
+    "status": "existing",
+    "priority": 1
+  },
+  {
+    "keyword": "how mba cutoffs work",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-cutoffs-delhi",
+    "status": "existing",
+    "priority": 2
+  },
+  {
+    "keyword": "mba shortlisting percentile",
+    "cluster": "MBA exams and cutoffs",
+    "intent": "informational",
+    "page": "/mba-cutoffs-delhi",
+    "status": "existing",
+    "priority": 2
+  }
+]

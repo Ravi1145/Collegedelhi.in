@@ -1,11 +1,34 @@
-// Single place that decides which backend the site talks to.
-// Set NEXT_PUBLIC_API_URL to the Delhi API, e.g. https://api.collegedelhi.in/api (it is baked in at build time).
-// There is no fallback to any older backend. In development it defaults to the local API; in production, if the
-// variable is missing, requests fail soft (the site shows its built-in data) and one warning is logged.
-const configured = process.env.NEXT_PUBLIC_API_URL?.startsWith("http") ? process.env.NEXT_PUBLIC_API_URL.replace(/\/$/, "") : ""
+// The site and its API are ONE app. Server code calls the API in-process through backendFetch(): no network hop,
+// no separate server, no CORS. The URL constant below is only a label that backendFetch understands.
+import { unstable_cache } from "next/cache"
 
-if (!configured && process.env.NODE_ENV === "production") {
-  console.warn("[backend] NEXT_PUBLIC_API_URL is not set; API-backed content will be empty.")
+export const BACKEND_URL = "http://cd.internal/api/v1"
+
+type Init = RequestInit & { next?: { revalidate?: number | false; tags?: string[] } }
+
+const unavailable = () =>
+  new Response(JSON.stringify({ success: false, message: "Service unavailable" }), { status: 503, headers: { "content-type": "application/json" } })
+
+async function dispatch(url: string, init: Init): Promise<Response> {
+  const { getApi } = await import("@/server/instance")
+  const app = await getApi()
+  return app.handle(new Request(url, { method: init.method, headers: init.headers, body: init.body as BodyInit | undefined }))
 }
 
-export const BACKEND_URL: string = configured || (process.env.NODE_ENV === "production" ? "http://127.0.0.1:9/api" : "http://localhost:5001/api")
+/** Drop-in for fetch() against the API. GETs with next.revalidate are cached (and failures are never cached). */
+export async function backendFetch(url: string, init: Init = {}): Promise<Response> {
+  const method = (init.method || "GET").toUpperCase()
+  const revalidate = init.next?.revalidate
+  if (method !== "GET" || init.cache === "no-store" || !revalidate) {
+    try { return await dispatch(url, init) } catch (e) { console.error("[backend]", e instanceof Error ? e.message : e); return unavailable() }
+  }
+  const cached = unstable_cache(async () => {
+    const r = await dispatch(url, { headers: init.headers })
+    if (r.status >= 500) throw new Error(`api ${r.status}`)   // throwing keeps errors out of the cache
+    return { status: r.status, body: await r.text() }
+  }, ["backend", url], { revalidate, tags: init.next?.tags })
+  try {
+    const v = await cached()
+    return new Response(v.body, { status: v.status, headers: { "content-type": "application/json" } })
+  } catch { return unavailable() }
+}

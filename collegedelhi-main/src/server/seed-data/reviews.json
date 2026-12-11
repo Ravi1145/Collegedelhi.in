@@ -1,0 +1,109 @@
+[
+ {
+  "_id": "6a25703d14b502f9712593c6",
+  "collegeId": "6a25703c14b502f9712593a0",
+  "collegeSlug": "aiims-delhi",
+  "collegeName": "AIIMS Delhi",
+  "userName": "Dr. Priya Nair",
+  "userEmail": "priya.nair@example.com",
+  "rating": 5,
+  "title": "AIIMS Delhi — The pinnacle of medical education in India",
+  "comment": "AIIMS Delhi is not just a college — it's an experience. The clinical exposure from Year 1, world-class faculty, and culture of excellence is unparalleled. Being trained at India's best hospital gave me a head start in my medical career.",
+  "pros": [
+   "Best clinical training in India",
+   "World-class faculty",
+   "Free education (₹9K total)",
+   "Unmatched hospital exposure"
+  ],
+  "cons": [
+   "Extremely difficult to get in (NEET rank <50)",
+   "Very demanding curriculum"
+  ],
+  "course": "MBBS",
+  "year": "2022",
+  "approvalStatus": "approved",
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.141Z",
+  "updatedAt": "2026-06-07T13:21:01.141Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593c5",
+  "collegeId": "6a25703c14b502f97125939f",
+  "collegeSlug": "fms-delhi",
+  "collegeName": "Faculty of Management Studies",
+  "userName": "Sneha Kapoor",
+  "userEmail": "sneha.k@example.com",
+  "rating": 5,
+  "title": "FMS Delhi — Best MBA ROI in the world",
+  "comment": "FMS Delhi is nothing short of miraculous. ₹50,000 fees for entire 2-year MBA and placed at McKinsey for ₹42 LPA. The ROI is unmatched anywhere in the world.",
+  "pros": [
+   "Unbeatable ROI (₹50K fees, 34 LPA avg)",
+   "Top-tier faculty",
+   "Excellent peer group",
+   "McKinsey/BCG recruit"
+  ],
+  "cons": [
+   "Extremely competitive CAT cutoff",
+   "Old building infrastructure"
+  ],
+  "course": "MBA",
+  "year": "2024",
+  "approvalStatus": "approved",
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.141Z",
+  "updatedAt": "2026-06-07T13:21:01.141Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593c3",
+  "collegeId": "6a25703c14b502f97125939c",
+  "collegeSlug": "iit-delhi",
+  "collegeName": "Indian Institute of Technology Delhi",
+  "userName": "Arjun Sharma",
+  "userEmail": "arjun.sharma@alumni.iitd.ac.in",
+  "rating": 5,
+  "title": "Best decision of my life — World class education and placements",
+  "comment": "IIT Delhi transformed my career completely. The faculty is exceptional, research opportunities are world-class, and the placement season was incredible. Got placed at Google with ₹45 LPA.",
+  "pros": [
+   "Exceptional faculty",
+   "World-class placements",
+   "Amazing research opportunities",
+   "Strong alumni network"
+  ],
+  "cons": [
+   "Extremely competitive environment",
+   "High academic pressure"
+  ],
+  "course": "B.Tech CSE",
+  "year": "2023",
+  "approvalStatus": "approved",
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.140Z",
+  "updatedAt": "2026-06-07T13:21:01.140Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593c4",
+  "collegeId": "6a25703c14b502f97125939d",
+  "collegeSlug": "dtu-delhi",
+  "collegeName": "Delhi Technological University",
+  "userName": "Rahul Verma",
+  "userEmail": "rahul.v@example.com",
+  "rating": 4,
+  "title": "Excellent government college with great placements at affordable fees",
+  "comment": "DTU offers excellent education at very affordable government fees. Got placed at Amazon with ₹32 LPA. Campus culture is vibrant with numerous technical and cultural clubs.",
+  "pros": [
+   "Affordable government fees",
+   "Excellent CS placements",
+   "Great campus culture"
+  ],
+  "cons": [
+   "Campus maintenance could be better",
+   "Some faculty teaching methods outdated"
+  ],
+  "course": "B.Tech CSE",
+  "year": "2024",
+  "approvalStatus": "approved",
+  "__v": 0,
+  "createdAt": "2026-06-07T13:21:01.140Z",
+  "updatedAt": "2026-06-07T13:21:01.140Z"
+ }
+]

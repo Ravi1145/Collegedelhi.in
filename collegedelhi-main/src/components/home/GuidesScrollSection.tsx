@@ -1,6 +1,6 @@
 ﻿import Link from "next/link"
 import { ArrowRight, Clock, BookOpen } from "lucide-react"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 300
 
@@ -43,7 +43,7 @@ const BACKEND_API = BACKEND_URL
 // ── Fetch from backend API — only approved blogs ──────────────────────────
 async function fetchGuides(): Promise<GuideCard[]> {
   try {
-    const res = await fetch(`${BACKEND_API}/blogs?status=approved&limit=12`, {
+    const res = await backendFetch(`${BACKEND_API}/blogs?status=approved&limit=12`, {
       next: { revalidate: 60 },
     })
     if (!res.ok) return []

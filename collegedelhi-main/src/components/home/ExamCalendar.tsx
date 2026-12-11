@@ -1,7 +1,7 @@
 ﻿import Link from "next/link"
 import { Calendar, ArrowRight, ExternalLink } from "lucide-react"
 import { cn } from "@/lib/utils"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 const API = BACKEND_URL
 
@@ -14,7 +14,7 @@ const levelColors: Record<string, string> = {
 
 async function fetchExams() {
   try {
-    const res = await fetch(`${API}/exams?status=published&limit=8`, {
+    const res = await backendFetch(`${API}/exams?status=published&limit=8`, {
       next: { revalidate: 60 },
     })
     if (!res.ok) return []

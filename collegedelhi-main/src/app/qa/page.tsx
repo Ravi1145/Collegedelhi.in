@@ -2,7 +2,7 @@
 import Link from "next/link"
 import { generateMetadata as genMeta } from "@/lib/seo"
 import QAPageClient from "@/components/home/QAPageClient"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 60
 
@@ -17,7 +17,7 @@ const API = BACKEND_URL
 
 async function fetchQnAs() {
   try {
-    const res = await fetch(`${API}/qna?limit=50`, { next: { revalidate: 60 } })
+    const res = await backendFetch(`${API}/qna?limit=50`, { next: { revalidate: 60 } })
     if (!res.ok) return []
     const data = await res.json()
     return data.success ? (data.data || []) : []

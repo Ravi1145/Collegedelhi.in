@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { Building2 } from "lucide-react"
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 // Color palette — cycle through for variety
 const COLORS = [
@@ -29,7 +29,7 @@ interface College {
 
 async function fetchColleges(): Promise<College[]> {
   try {
-    const res = await fetch(
+    const res = await backendFetch(
       `${BACKEND_URL}/colleges?status=published&limit=24`,
       { next: { revalidate: 300 } }
     )

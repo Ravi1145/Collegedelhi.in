@@ -10,14 +10,11 @@
  */
 import { NextRequest, NextResponse } from "next/server"
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const runtime = "nodejs"
 
-const BACKEND = (process.env.NEXT_PUBLIC_API_URL?.startsWith("http")
-  ? process.env.NEXT_PUBLIC_API_URL
-  : BACKEND_URL
-).replace(/\/+$/, "")
+const BACKEND = BACKEND_URL
 
 const GET_ALLOWED = new Set(["colleges", "courses", "exams", "qna", "blogs"])
 const POST_ALLOWED = new Set(["qna"])
@@ -39,7 +36,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
   if (!url) return NextResponse.json({ success: false, error: "Bad path" }, { status: 400 })
 
   try {
-    const res = await fetch(url, { next: { revalidate: 300 } })
+    const res = await backendFetch(url, { next: { revalidate: 300 } })
     let body = await res.text()
     if (res.ok && path[0] === "colleges") {
       try {
@@ -73,9 +70,9 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   }
 
   try {
-    const res = await fetch(url, {
+    const res = await backendFetch(url, {
       method: "POST",
-      headers: { "Content-Type": req.headers.get("content-type") ?? "application/json" },
+      headers: { "Content-Type": req.headers.get("content-type") ?? "application/json", "x-forwarded-for": req.headers.get("x-forwarded-for") ?? "" },
       body: raw,
       cache: "no-store",
     })

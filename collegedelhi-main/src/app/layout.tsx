@@ -4,6 +4,7 @@ import "./globals.css"
 import Header from "@/components/layout/Header"
 import { getNavMenu } from "@/lib/navMenu"
 import Footer from "@/components/layout/Footer"
+import ChromeGate from "@/components/layout/ChromeGate"
 import AIChatWidget from "@/components/ai/AIChatWidget"
 import { CompareFloatingBar } from "@/components/ui/CompareButton"
 import LeadWidgets from "@/components/leads/LeadWidgets"
@@ -180,18 +181,12 @@ export default async function RootLayout({
         }) }} />
       </head>
       <body className="min-h-full flex flex-col font-dm-sans bg-white">
-        <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-blue-700 text-white px-4 py-2 rounded z-50 font-semibold text-sm">
-          Skip to main content
-        </a>
-        <LeadBar />
-        <Header menu={navMenu} />
-        <main id="main-content" className="flex-1 pt-[calc(3.5rem+var(--leadbar-h,0px))] lg:pt-[calc(6rem+var(--leadbar-h,0px))]">
+        <ChromeGate
+          before={<><LeadBar /><Header menu={navMenu} /></>}
+          after={<><Footer /><AIChatWidget /><CompareFloatingBar /><LeadWidgets /></>}
+        >
           {children}
-        </main>
-        <Footer />
-        <AIChatWidget />
-        <CompareFloatingBar />
-        <LeadWidgets />
+        </ChromeGate>
       </body>
     </html>
   )

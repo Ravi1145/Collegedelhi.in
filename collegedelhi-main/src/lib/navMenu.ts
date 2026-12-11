@@ -6,14 +6,11 @@
  */
 import { unstable_cache } from "next/cache"
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL } from "@/lib/backend"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const NAV_REVALIDATE_SECONDS = 600
 
-const BACKEND_API = (process.env.NEXT_PUBLIC_API_URL?.startsWith("http")
-  ? process.env.NEXT_PUBLIC_API_URL
-  : BACKEND_URL
-).replace(/\/+$/, "")
+const BACKEND_API = BACKEND_URL
 
 const TIMEOUT_MS = process.env.NEXT_PHASE === "phase-production-build" ? 55_000 : 25_000
 
@@ -28,7 +25,7 @@ let lastGood: NavMenuData = EMPTY_NAV_MENU
 
 async function fetchList(path: string): Promise<Record<string, unknown>[]> {
   try {
-    const res = await fetch(`${BACKEND_API}${path}`, {
+    const res = await backendFetch(`${BACKEND_API}${path}`, {
       next: { revalidate: NAV_REVALIDATE_SECONDS },
       signal: AbortSignal.timeout(TIMEOUT_MS),
     })

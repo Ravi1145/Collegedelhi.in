@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
   turbopack: {},
   compress: true,
   // ✅ Keep nodemailer server-side only — prevents 'fs' error in client bundles
-  serverExternalPackages: ['nodemailer'],
+  serverExternalPackages: ['nodemailer', 'mysql2', 'bcryptjs', 'jsonwebtoken'],
   webpack: (config, { isServer }) => {
     if (!isServer) {
       config.resolve.fallback = {
@@ -42,12 +42,6 @@ const nextConfig: NextConfig = {
         pathname: "/**",
       },
     ],
-  },
-  // College logos uploaded through the new admin are served by the API; proxy them so the site can use same-origin /uploads/... URLs.
-  async rewrites() {
-    const api = process.env.NEXT_PUBLIC_API_URL
-    if (!api?.startsWith("http")) return []
-    return [{ source: "/uploads/:path*", destination: `${api.replace(/\/api\/?$/, "")}/uploads/:path*` }]
   },
   async redirects() {
     return [

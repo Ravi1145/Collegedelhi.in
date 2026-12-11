@@ -1,0 +1,82 @@
+[
+ {
+  "_id": "6a25703d14b502f9712593d0",
+  "name": "Neha Singh",
+  "email": "neha.singh@example.com",
+  "collegeId": {
+   "_id": "6a25703c14b502f97125939d",
+   "name": "Delhi Technological University",
+   "slug": "dtu-delhi"
+  },
+  "collegeName": "Delhi Technological University",
+  "graduationYear": 2022,
+  "currentRole": "Product Manager",
+  "company": "Flipkart",
+  "location": "Bangalore",
+  "message": "DTU gave me a solid engineering foundation at affordable government fees. The placement cell is very active — I got placed at Flipkart as PM with ₹28 LPA. DTU is excellent value for money compared to private colleges.",
+  "approvalStatus": "approved",
+  "createdAt": "2026-06-07T13:21:01.229Z",
+  "__v": 0,
+  "updatedAt": "2026-06-07T13:21:01.232Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593ce",
+  "name": "Anjali Sharma",
+  "email": "anjali.sharma@example.com",
+  "collegeId": {
+   "_id": "6a25703c14b502f97125939f",
+   "name": "Faculty of Management Studies",
+   "slug": "fms-delhi"
+  },
+  "collegeName": "Faculty of Management Studies",
+  "graduationYear": 2021,
+  "currentRole": "Associate Consultant",
+  "company": "McKinsey & Company",
+  "location": "New Delhi",
+  "message": "FMS Delhi is the best decision I made. ₹50,000 fees and placed at McKinsey for ₹38 LPA — the ROI is unmatched anywhere in the world. Quality of peers and faculty discussions prepared me perfectly for consulting.",
+  "approvalStatus": "approved",
+  "createdAt": "2026-06-07T13:21:01.229Z",
+  "__v": 0,
+  "updatedAt": "2026-06-07T13:21:01.232Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593cd",
+  "name": "Vikram Nair",
+  "email": "vikram.nair@example.com",
+  "collegeId": {
+   "_id": "6a25703c14b502f97125939c",
+   "name": "Indian Institute of Technology Delhi",
+   "slug": "iit-delhi"
+  },
+  "collegeName": "Indian Institute of Technology Delhi",
+  "graduationYear": 2018,
+  "currentRole": "Software Engineer L5",
+  "company": "Google",
+  "location": "Bangalore, India",
+  "message": "IIT Delhi gave me the foundation to crack Google L5 with ₹45 LPA. The competitive environment, amazing professors, and research exposure completely shaped my analytical thinking.",
+  "approvalStatus": "approved",
+  "createdAt": "2026-06-07T13:21:01.229Z",
+  "__v": 0,
+  "updatedAt": "2026-06-07T13:21:01.232Z"
+ },
+ {
+  "_id": "6a25703d14b502f9712593cf",
+  "name": "Dr. Suresh Patel",
+  "email": "suresh.patel@example.com",
+  "collegeId": {
+   "_id": "6a25703c14b502f9712593a0",
+   "name": "AIIMS Delhi",
+   "slug": "aiims-delhi"
+  },
+  "collegeName": "AIIMS Delhi",
+  "graduationYear": 2015,
+  "currentRole": "Senior Cardiologist",
+  "company": "AIIMS Delhi",
+  "location": "New Delhi",
+  "message": "AIIMS Delhi MBBS shaped me into the doctor I am today. Clinical exposure from Year 1 and world-class faculty is unparalleled. I am now back as faculty at AIIMS, continuing the legacy of excellence.",
+  "approvalStatus": "approved",
+  "createdAt": "2026-06-07T13:21:01.229Z",
+  "__v": 0,
+  "updatedAt": "2026-06-07T13:21:01.232Z"
+ }
+]
