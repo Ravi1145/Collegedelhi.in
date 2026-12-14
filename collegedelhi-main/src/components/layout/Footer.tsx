@@ -164,6 +164,8 @@ const footerLinks = {
     { label: "NEET Colleges Delhi",                href: "/neet-colleges-delhi" },
     { label: "CUET Colleges Delhi",                href: "/cuet-colleges-delhi" },
     { label: "CAT Colleges Delhi",                 href: "/cat-colleges-delhi" },
+    { label: "XAT Colleges Delhi NCR",             href: "/xat-colleges-delhi-ncr" },
+    { label: "MAT Colleges Delhi",                 href: "/mat-colleges-delhi" },
     { label: "CET Colleges Delhi",                 href: "/cet-colleges-delhi" },
     { label: "DU Colleges Delhi",                  href: "/du-colleges-delhi" },
     { label: "IPU Colleges Delhi",                 href: "/ipu-colleges-delhi" },

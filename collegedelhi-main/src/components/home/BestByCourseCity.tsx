@@ -21,6 +21,8 @@ const GROUPS: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "MBA cutoffs in Delhi NCR", href: "/mba-cutoffs-delhi" },
       { label: "CAT accepting colleges in Delhi", href: "/cat-colleges-delhi" },
       { label: "MBA admission without CAT", href: "/mba-admission-delhi-without-cat" },
+      { label: "XAT accepting colleges", href: "/xat-colleges-delhi-ncr" },
+      { label: "MAT accepting colleges", href: "/mat-colleges-delhi" },
       { label: "PGDM vs MBA", href: "/pgdm-vs-mba-delhi" },
       { label: "Low fee MBA colleges in Delhi", href: "/low-fees-mba-colleges-delhi" },
     ],

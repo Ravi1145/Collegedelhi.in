@@ -116,6 +116,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/pgdm-colleges-delhi`,                         lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/private-mba-colleges-delhi`,                  lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/cat-colleges-delhi`,                          lastModified: CONTENT_DATE },
+    { url: `${BASE_URL}/xat-colleges-delhi-ncr`,                      lastModified: CONTENT_DATE },
+    { url: `${BASE_URL}/mat-colleges-delhi`,                          lastModified: CONTENT_DATE },
     // Medical
     { url: `${BASE_URL}/mbbs-colleges-delhi`,                         lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/neet-colleges-delhi`,                         lastModified: CONTENT_DATE },

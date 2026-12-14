@@ -7,7 +7,7 @@ import { CheckCircle } from "lucide-react"
 export const revalidate = 300
 
 export const generateMetadata = staticMetadata({
-  title: "5 Delhi NCR MBA Colleges Without CAT 2026: MAT, CMAT, XAT",
+  title: "MBA Without CAT in Delhi 2026: Colleges via MAT, CMAT, XAT",
   absoluteTitle: true,
   description:
     "MBA admission in Delhi NCR without CAT: 5 colleges accepting MAT, CMAT, XAT and ATMA, fees ₹2.8L–₹22L total. Eligibility, cutoffs and deadlines inside.",

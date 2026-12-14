@@ -74,6 +74,8 @@ const EXAM_PAGE_MAP: Record<string, string> = {
   "cuet": "/cuet-colleges-delhi",
   "cuet ug": "/cuet-colleges-delhi",
   "cat": "/cat-colleges-delhi",
+  "xat": "/xat-colleges-delhi-ncr",
+  "mat": "/mat-colleges-delhi",
   "cet": "/cet-colleges-delhi",
   "ipu cet": "/cet-colleges-delhi",
 }
