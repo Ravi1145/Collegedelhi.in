@@ -6,6 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatCurrency(amount: number): string {
+  if (!amount) return "Not published"
   if (amount >= 100000) {
     return `₹${(amount / 100000).toFixed(1)} LPA`
   }
@@ -20,6 +21,7 @@ export function formatFees(amount: number): string {
 }
 
 export function formatFeesRange(min: number, max: number): string {
+  if (!min && !max) return "Not published"
   return `${formatFees(min)} – ${formatFees(max)}/yr`
 }
 

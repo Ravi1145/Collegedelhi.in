@@ -208,7 +208,7 @@ export function generateCollegeSchema(college: {
     email: college.email,
     url: college.website || pageUrl,
     sameAs: [college.website].filter(Boolean),
-    foundingDate: college.established.toString(),
+    foundingDate: college.established ? college.established.toString() : undefined,
     areaServed: {
       "@type": "City",
       name: "Delhi",

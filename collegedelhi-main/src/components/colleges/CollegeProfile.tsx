@@ -308,11 +308,11 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 <SectionCard title={`${college.shortName} Highlights`} icon={Layers}>
                   <table className="w-full">
                     <tbody>
-                      <TableRow label="Established" value={college.established} />
+                      {college.established ? <TableRow label="Established" value={college.established} /> : null}
                       <TableRow label="Type" value={college.type} />
                       <TableRow label="Location" value={college.address} />
                       <TableRow label="Affiliation" value={college.affiliation} />
-                      <TableRow label="NAAC Grade" value={<span className="font-bold text-blue-700">NAAC {college.naac}</span>} highlight />
+                      {college.naac && <TableRow label="NAAC Grade" value={<span className="font-bold text-blue-700">NAAC {college.naac}</span>} highlight />}
                       {college.nirfRank && <TableRow label="NIRF Rank" value={`#${college.nirfRank}`} highlight />}
                       {details?.campus_area && <TableRow label="Campus Area" value={details.campus_area} />}
                       {details?.total_students && <TableRow label="Total Students" value={details.total_students.toLocaleString()} />}
@@ -374,18 +374,27 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                   </h2>
                   <p>
                     <strong>{college.name}</strong> ({college.shortName}) is a {college.type.toLowerCase()} college
-                    located in {college.location}, established in {college.established}.
+                    located in {college.location}{college.established ? `, established in ${college.established}` : ''}.
                     {college.naac && ` It holds NAAC ${college.naac} accreditation`}
                     {college.nirfRank ? ` and is ranked #${college.nirfRank} in NIRF 2025.` : '.'}
                   </p>
-                  <p>
-                    <strong>Fees:</strong> Annual fees at {college.shortName} range from{' '}
-                    ₹{(college.feesRange.min / 100000).toFixed(1)}L to ₹{(college.feesRange.max / 100000).toFixed(1)}L per year
-                    depending on the program.{' '}
-                    <strong>Placements:</strong> The average placement package is{' '}
-                    ₹{(college.avgPlacement / 100000).toFixed(1)} LPA with the highest package reaching{' '}
-                    ₹{(college.highestPlacement / 100000).toFixed(1)} LPA.
-                  </p>
+                  {(college.feesRange.max > 0 || college.avgPlacement > 0 || college.highestPlacement > 0) && (
+                    <p>
+                      {college.feesRange.max > 0 && (
+                        <>
+                          <strong>Fees:</strong> Annual fees at {college.shortName} range from{' '}
+                          ₹{(college.feesRange.min / 100000).toFixed(1)}L to ₹{(college.feesRange.max / 100000).toFixed(1)}L per year
+                          depending on the program.{' '}
+                        </>
+                      )}
+                      {college.avgPlacement > 0 && (
+                        <>
+                          <strong>Placements:</strong> The average placement package is ₹{(college.avgPlacement / 100000).toFixed(1)} LPA.{' '}
+                        </>
+                      )}
+                      {college.highestPlacement > 0 && <>The highest package is ₹{(college.highestPlacement / 100000).toFixed(1)} LPA.</>}
+                    </p>
+                  )}
                   {college.entranceExams.length > 0 && (
                     <p>
                       <strong>Admission:</strong> {college.shortName} accepts{' '}
@@ -504,7 +513,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 {tabShows(["courses"]) && (<>
                 {/* ROI & Break-even calculator (embedded tool) */}
                 <SectionCard title="ROI & Break-even Calculator" icon={BarChart2}>
-                  <ROICalculatorEmbed feesMin={college.feesRange.min} feesMax={college.feesRange.max} avgPackage={college.avgPlacement} />
+                  {college.feesRange.max > 0 && college.avgPlacement > 0 && <ROICalculatorEmbed feesMin={college.feesRange.min} feesMax={college.feesRange.max} avgPackage={college.avgPlacement} />}
                 </SectionCard>
                 {/* Fees comparison with similar colleges */}
                 <SectionCard title={`Fees Comparison — Similar ${college.stream} Colleges`} icon={IndianRupee}>
@@ -540,16 +549,16 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 </>)}
                 {tabShows(["placements"]) && (<>
                 {/* Placement Highlights */}
-                {((details as any)?.placement_stats?.length || college.avgPlacement > 0) && (
+                {((details as any)?.placement_stats?.length || college.avgPlacement > 0 || college.highestPlacement > 0) && (
                   <SectionCard id="sec-placements" title="Placement Highlights" icon={Trophy}>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
-                      <StatBox label="Avg Package" value={`₹${(college.avgPlacement / 100000).toFixed(1)} LPA`} accent="green" />
+                      {college.avgPlacement > 0 && <StatBox label="Avg Package" value={`₹${(college.avgPlacement / 100000).toFixed(1)} LPA`} accent="green" />}
                       {/* Median is a more honest figure than the average — show
                           it right beside it whenever the admin has entered one. */}
                       {college.median_placement ? (
                         <StatBox label="Median Package" value={`₹${(college.median_placement / 100000).toFixed(1)} LPA`} accent="green" />
                       ) : null}
-                      <StatBox label="Highest" value={`₹${(college.highestPlacement / 100000).toFixed(1)} LPA`} accent="green" />
+                      {college.highestPlacement > 0 && <StatBox label="Highest" value={`₹${(college.highestPlacement / 100000).toFixed(1)} LPA`} accent="green" />}
                       {(details as any)?.placement_stats?.[0]?.placed_percent && (
                         <StatBox label="Placement %" value={`${(details as any).placement_stats[0].placed_percent}%`} accent="blue" />
                       )}
@@ -891,7 +900,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                     staticReviews={
                       (college as unknown as { reviews?: { id: number; studentName: string; course: string; year: string; rating: number; title: string; body: string; pros: string[]; cons: string[] }[] }).reviews ?? []
                     }
-                    staticRating={college.rating}
+                    staticRating={college.reviewCount > 0 ? college.rating : 0}
                   />
                 </div>
 
@@ -953,7 +962,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 <span className={cn("text-xs px-2.5 py-1 rounded-full", getTypeColor(college.type))}>
                   {college.type}
                 </span>
-                {college.established && (
+                {college.established > 0 && (
                   <span className="text-xs px-2.5 py-1 rounded-full bg-white/10 text-blue-200">
                     Estd. {college.established}
                   </span>
@@ -1043,7 +1052,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
               { label: "Annual Fees", value: formatFeesRange(college.feesRange.min, college.feesRange.max), icon: IndianRupee },
               { label: "Avg Package", value: formatCurrency(college.avgPlacement), icon: TrendingUp },
               { label: "Highest Package", value: formatCurrency(college.highestPlacement), icon: Award },
-              { label: "Rating", value: `${college.rating}/5 ⭐`, icon: Star },
+              ...(college.reviewCount > 0 ? [{ label: "Rating", value: `${college.rating}/5 ⭐`, icon: Star }] : []),
             ].map(({ label, value, icon: Icon }) => (
               <div key={label} className="bg-white/10 rounded-xl p-3">
                 <p className="text-xs text-blue-300 mb-0.5">{label}</p>
@@ -1099,10 +1108,10 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
               <h3 className="font-bold text-gray-900 mb-4">Quick Info</h3>
               <table className="w-full">
                 <tbody>
-                  <TableRow label="NAAC Grade" value={<span className="font-bold text-blue-700">NAAC {college.naac}</span>} />
+                  {college.naac && <TableRow label="NAAC Grade" value={<span className="font-bold text-blue-700">NAAC {college.naac}</span>} />}
                   {college.nirfRank && <TableRow label="NIRF Rank" value={`#${college.nirfRank}`} />}
                   <TableRow label="Type" value={college.type} />
-                  <TableRow label="Established" value={college.established} />
+                  {college.established ? <TableRow label="Established" value={college.established} /> : null}
                   <TableRow label="Annual Fees" value={formatFeesRange(college.feesRange.min, college.feesRange.max)} />
                   <TableRow label="Avg Package" value={formatCurrency(college.avgPlacement)} />
                   {details?.total_students && <TableRow label="Students" value={details.total_students.toLocaleString()} />}

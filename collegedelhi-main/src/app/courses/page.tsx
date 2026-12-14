@@ -7,7 +7,7 @@ import Link from "next/link"
 export const metadata: Metadata = genMeta({
   title: "Courses in Delhi 2026 — UG, PG, Diploma, Certificate & More",
   description:
-    "Browse 500+ courses offered by top Delhi colleges — B.Tech, MBA, MBBS, BCA, BBA, B.Arch and more. Compare fees, duration, avg salary and eligible colleges.",
+    "Browse courses offered by Delhi NCR colleges — B.Tech, MBA, MBBS, BCA, BBA, B.Arch and more. Compare fees, duration, avg salary and eligible colleges.",
   path: "/courses",
   keywords: ["courses in Delhi", "engineering courses Delhi", "mba courses Delhi", "btech Delhi", "bca Delhi", "ug pg courses Delhi"],
 })
@@ -33,9 +33,9 @@ export default function CoursesPage() {
           {/* Quick stats */}
           <div className="flex flex-wrap gap-6">
             {[
-              { icon: GraduationCap, label: "500+ Courses", sub: "UG to Doctorate" },
+              { icon: GraduationCap, label: "UG & PG Courses", sub: "UG to Doctorate" },
               { icon: BookOpen,      label: "12 Streams",   sub: "Engineering to Arts" },
-              { icon: TrendingUp,    label: "Avg ₹8 LPA",   sub: "Graduate salary" },
+              { icon: TrendingUp,    label: "Compare",      sub: "Fees and eligibility" },
               { icon: IndianRupee,   label: "₹20K – ₹20L",  sub: "Annual fees range" },
             ].map(({ icon: Icon, label, sub }) => (
               <div key={label} className="flex items-center gap-3">

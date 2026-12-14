@@ -12,7 +12,7 @@ const j = (key: string, label: string): Field => ({ key, label: `${label} (JSON)
 const schedule: Field = { key: "publishAt", label: "Publish automatically at", type: "datetime", hint: "Leave the status on Draft and pick a time: the site publishes it by itself." }
 const seo: Field[] = [{ key: "meta_title", label: "SEO title", wide: true }, { key: "meta_desc", label: "SEO description", type: "textarea", wide: true, rows: 3 }]
 
-export const BLOCK_TYPES = ["hero", "banner", "announcement", "testimonial", "video", "faq", "partner", "stat", "cta"]
+export const BLOCK_TYPES = ["hero", "banner", "announcement", "testimonial", "video", "video-section", "faq", "partner", "stat", "cta"]
 export const SORTS = ["featured", "rating", "nirf", "fees_low", "fees_high", "placement", "name"]
 
 export const RESOURCES: Record<string, ResourceCfg> = {
@@ -76,7 +76,7 @@ export const RESOURCES: Record<string, ResourceCfg> = {
       { key: "title", label: "Title", wide: true }, { key: "subtitle", label: "Subtitle", wide: true },
       { key: "imageUrl", label: "Image", type: "image" }, { key: "linkUrl", label: "Link" }, { key: "linkLabel", label: "Button text" }, status,
       { key: "startsAt", label: "Show from", type: "datetime" }, { key: "endsAt", label: "Hide after", type: "datetime" },
-      { key: "body", label: "Text", type: "textarea", wide: true, rows: 5 }, { key: "extra", label: "Extra details (JSON)", type: "json", wide: true, hint: "For example a testimonial's name and course, or a video URL." },
+      { key: "body", label: "Text", type: "textarea", wide: true, rows: 5 }, { key: "extra", label: "Extra details (JSON)", type: "json", wide: true, hint: 'video: put the YouTube link in "Link". video-section: Title = heading ("|" starts a new line), Subtitle = small line above it, Text = paragraph, and here {"pills": ["Free counselling"]}.' },
     ],
   },
   "listing-pages": {

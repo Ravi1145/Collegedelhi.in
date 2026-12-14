@@ -8,7 +8,7 @@ import { getAllColleges } from "@/lib/db"
 
 export const metadata: Metadata = genMeta({
   title: "All colleges in Delhi 2026 — Fees, Rankings & Reviews",
-  description: "Browse and compare 103+ colleges in Delhi. Filter by stream (Engineering, MBA, Medical), fees, NAAC grade, and location",
+  description: "Browse and compare colleges in Delhi NCR. Filter by stream (Engineering, MBA, Medical), fees, NAAC grade, and location",
   path: "/colleges",
   keywords: [
     "colleges in Delhi", "engineering colleges Delhi", "mba colleges Delhi",
@@ -54,7 +54,7 @@ export default async function CollegesPage() {
               All colleges in Delhi 2026
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl">
-              Discover and compare 100+ top engineering, MBA, medical and arts colleges in Delhi. Real fees, placements, and NAAC data.
+              Discover and compare top engineering, MBA, medical and arts colleges in Delhi. Real fees, placements, and NAAC data.
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               {[

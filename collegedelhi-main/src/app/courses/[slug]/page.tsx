@@ -16,7 +16,7 @@ async function getCourse(slug: string) {
 
   // 1. Try backend API — static entry fills in any rich fields the API omits
   try {
-    const res = await backendFetch(`${API}/courses/slug/${slug}`, { next: { revalidate: 300 } })
+    const res = await backendFetch(`${API}/courses/${slug}`, { next: { revalidate: 300 } })
     if (res.ok) {
       const data = await res.json()
       if (data.success && data.data) {

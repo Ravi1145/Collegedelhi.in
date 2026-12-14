@@ -15,7 +15,14 @@ export interface ExperienceVideo {
   duration?:    string
 }
 
-// Static pills — the promises the rest of the site already makes.
+export interface ExperienceCopy {
+  eyebrow?: string
+  heading?: string   // "|" starts a new line
+  text?:    string
+  pills?:   string[]
+}
+
+// Default pills — the promises the rest of the site already makes.
 const PILLS = ["25+ Delhi NCR campuses", "Real fees & cutoffs", "Free counselling"]
 
 /**
@@ -72,7 +79,8 @@ function YouTubePlayer({ videoId, poster }: { videoId: string; poster?: string }
   )
 }
 
-export default function ExperienceVideoSection({ videos }: { videos: ExperienceVideo[] }) {
+export default function ExperienceVideoSection({ videos, copy = {} }: { videos: ExperienceVideo[]; copy?: ExperienceCopy }) {
+  const heading = (copy.heading || "Inside the|CollegeDelhi|Experience.").split("|")
   const [index, setIndex] = useState(0)
   const [muted, setMuted] = useState(true)
   const videoRef = useRef<HTMLVideoElement>(null)
@@ -113,24 +121,22 @@ export default function ExperienceVideoSection({ videos }: { videos: ExperienceV
             <div className="flex items-center gap-3 mb-5">
               <span className="h-[3px] w-8 rounded-full bg-accent" />
               <p className="text-xs sm:text-sm font-bold tracking-[0.18em] uppercase text-accent">
-                Pehle dekho. Samjho. Phir choose karo.
+                {copy.eyebrow || "Pehle dekho. Samjho. Phir choose karo."}
               </p>
             </div>
 
             <h2 className="font-extrabold text-gray-900 leading-[1.05] tracking-tight mb-5"
               style={{ fontSize: "clamp(2rem, 4.4vw, 3.4rem)" }}>
-              Inside the<br />CollegeDelhi<br />Experience.
+              {heading.map((line, i) => <span key={i} className="block">{line.trim()}</span>)}
             </h2>
 
             <p className="text-base sm:text-lg text-gray-500 leading-relaxed max-w-lg mb-7">
-              Campus walkthroughs, honest placement talk and admission guidance from
-              counsellors who do this every day — see what Delhi NCR colleges actually look like
-              before you pick a college.
+              {copy.text || "Campus walkthroughs, honest placement talk and admission guidance from counsellors who do this every day — see what Delhi NCR colleges actually look like before you pick a college."}
             </p>
 
             {/* Pills */}
             <div className="flex flex-wrap gap-2.5 mb-8">
-              {PILLS.map(label => (
+              {(copy.pills ?? PILLS).map(label => (
                 <span key={label}
                   className="text-[11px] sm:text-xs font-bold tracking-wide uppercase text-gray-600 border border-gray-200 rounded-full px-4 py-2">
                   {label}

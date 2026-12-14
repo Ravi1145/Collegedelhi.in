@@ -9,6 +9,7 @@ import { config } from "./config.js"
 import alumniJson from "./seed-data/alumni.json" with { type: "json" }
 import blogsJson from "./seed-data/blogs.json" with { type: "json" }
 import collegesJson from "./seed-data/colleges.json" with { type: "json" }
+import collegeBatchJson from "./seed-data/colleges-2026-12.json" with { type: "json" }
 import coursesJson from "./seed-data/courses.json" with { type: "json" }
 import examsJson from "./seed-data/exams.json" with { type: "json" }
 import qnaJson from "./seed-data/qna.json" with { type: "json" }
@@ -42,6 +43,17 @@ function stmt(table, row, mode) {
   const head = `${mode === "ignore" ? "insert ignore" : "insert"} into ${q(table)} (${cols.map(q).join(",")}) values (${cols.map(() => "?").join(",")})`
   const upd = mode === "upsert" ? ` on duplicate key update ${cols.filter((c) => c !== "id" && c !== "slug").map((c) => `${q(c)}=values(${q(c)})`).join(",")}` : ""
   return { sql: head + upd, params: cols.map((c) => row[c]) }
+}
+
+// Colleges added after the first seed. Insert-only: a slug that already exists (or was edited in admin) is left alone.
+export const COLLEGE_BATCH = "_colleges_2026_12"
+export function collegeBatchStatements() {
+  return collegeBatchJson.map((c) => {
+    const d = toDb(RESOURCES.colleges, { ...c })
+    d.slug = c.slug
+    d.id = detId("colleges", c.slug)
+    return stmt(RESOURCES.colleges.table, d, "ignore")
+  })
 }
 
 export function contentStatements() {

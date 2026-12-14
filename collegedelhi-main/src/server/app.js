@@ -12,7 +12,7 @@ import { fire, leadEntity, startScheduler } from "./automation.js"
 import { mountCms } from "./cms.js"
 import { mountAdmin } from "./admin.js"
 import { bootstrapAdmin } from "./bootstrap.js"
-import { contentStatements } from "./seed-lib.js"
+import { contentStatements, collegeBatchStatements, COLLEGE_BATCH } from "./seed-lib.js"
 
 const SUB_SEARCH = { qna: ["question", "asked_by", "college"], reviews: ["comment", "user_name", "college_name", "title"], alumni: ["name", "company", "college_name"] }
 const STATUSES = ["draft", "published", "archived"]
@@ -30,6 +30,16 @@ async function seedOnFirstStart() {
   }
   await query("insert into site_settings (`key`, value, is_public) values ('_seeded', '\"1\"', 0)")
 }
+// One-time: add newer colleges to a database that was already seeded. A failure must not stop the site from starting.
+async function addCollegeBatch() {
+  try {
+    const done = await query("select 1 from site_settings where `key`=? limit 1", [COLLEGE_BATCH])
+    if (done.rows.length) return
+    for (const s of collegeBatchStatements()) await query(s.sql, s.params)
+    await query("insert into site_settings (`key`, value, is_public) values (?, '\"1\"', 0)", [COLLEGE_BATCH])
+    console.log("[seed] new colleges added")
+  } catch (e) { console.warn("[seed] could not add new colleges:", e.message) }
+}
 function copyStarterImages() {
   const bundled = path.resolve(process.cwd(), "seed-uploads")
   if (path.resolve(config.uploadDir) === bundled || !fs.existsSync(bundled)) return
@@ -42,6 +52,7 @@ export async function buildApp({ scheduler = false, seed = true } = {}) {
   if (seed) {
     copyStarterImages()
     await seedOnFirstStart()
+    await addCollegeBatch()
     await bootstrapAdmin({ log: console.log, requirePassword: true })
   }
   const app = createApp()

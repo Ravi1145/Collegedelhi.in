@@ -61,9 +61,11 @@ export default function CollegeCard({ college, variant = "default" }: CollegeCar
             </p>
             <p className="text-xs text-gray-500">{college.location}</p>
           </div>
-          <span className={cn("text-xs px-1.5 py-0.5 rounded font-semibold flex-shrink-0", getNaacColor(college.naac))}>
-            {college.naac}
-          </span>
+          {college.naac && (
+            <span className={cn("text-xs px-1.5 py-0.5 rounded font-semibold flex-shrink-0", getNaacColor(college.naac))}>
+              {college.naac}
+            </span>
+          )}
         </div>
       </Link>
     )
@@ -158,9 +160,11 @@ export default function CollegeCard({ college, variant = "default" }: CollegeCar
 
           {/* Badge row */}
           <div className="relative z-10 flex flex-nowrap items-center gap-1.5 mt-3 overflow-hidden">
-            <span className={cn("shrink-0 max-w-[130px] truncate text-xs px-2.5 py-0.5 rounded-full font-bold", getNaacColor(college.naac))}>
-              NAAC {college.naac}
-            </span>
+            {college.naac && (
+              <span className={cn("shrink-0 max-w-[130px] truncate text-xs px-2.5 py-0.5 rounded-full font-bold", getNaacColor(college.naac))}>
+                NAAC {college.naac}
+              </span>
+            )}
             <span className={cn("shrink-0 max-w-[120px] truncate text-xs px-2.5 py-0.5 rounded-full font-medium", getTypeColor(college.type))}>
               {college.type}
             </span>
@@ -170,7 +174,7 @@ export default function CollegeCard({ college, variant = "default" }: CollegeCar
               </span>
             ) : (
               <span className="shrink-0 whitespace-nowrap text-xs px-2.5 py-0.5 rounded-full font-bold bg-red-600 text-white">
-                Est. {college.established}
+                {college.established ? `Est. ${college.established}` : college.location}
               </span>
             )}
           </div>

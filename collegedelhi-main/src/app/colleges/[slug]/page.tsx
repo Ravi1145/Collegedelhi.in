@@ -24,9 +24,9 @@ function mapDBToCollege(db: DBCollege): College {
     name:             db.name,
     shortName:        db.short_name ?? db.name,
     type:             (db.type as College['type']) ?? 'Private',
-    established:      db.established ?? 2000,
+    established:      db.established ?? 0,
     affiliation:      db.affiliation ?? '',
-    naac:             (db.naac_grade as College['naac']) ?? 'A',
+    naac:             (db.naac_grade || '') as College['naac'],
     nirfRank:         db.nirf_rank ?? null,
     location:         ncrLocation(db.city),
     address:          db.address ?? db.city ?? 'Delhi',
@@ -123,8 +123,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const titleName = college.name.length > 30 && college.shortName ? college.shortName : college.name
 
   return genMeta({
-    title: `${titleName} Admission 2026 | NAAC ${college.naac}${nirfText} | Fees & Cutoff`,
-    description: `${college.name} (${college.shortName}) admission 2026 — ${college.type} college in Delhi. NAAC ${college.naac}${nirfText}${feesText}${placText}. Entrance: ${college.entranceExams.slice(0, 2).join(", ") || "JEE Main"}. Compare fees, cutoffs & reviews — free.`,
+    title: `${titleName} Admission 2026${college.naac ? ` | NAAC ${college.naac}` : ""}${nirfText} | Fees & Cutoff`,
+    description: `${college.name} (${college.shortName}) admission 2026 — ${college.type} college in ${college.location || "Delhi NCR"}.${college.naac ? ` NAAC ${college.naac}` : ""}${nirfText}${feesText}${placText}. Entrance: ${college.entranceExams.slice(0, 2).join(", ") || "check the institute website"}. Compare fees, cutoffs & reviews — free.`,
     path: `/colleges/${slug}`,
     keywords: [
       college.name.toLowerCase(),

@@ -1,2 +1,6 @@
 .claude/
 *.log
+
+# local secrets, never commit
+deploy/
+*.env
