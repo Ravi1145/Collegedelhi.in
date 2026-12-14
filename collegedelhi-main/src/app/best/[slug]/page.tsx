@@ -6,7 +6,7 @@ import { redirectOrNotFound } from "@/lib/redirect"
 import { lpa } from "@/lib/text"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
-import { getListingPage, getListingPageSlugs } from "@/lib/cms"
+import { getListingPage } from "@/lib/cms"
 
 // Pages built in the admin panel (Content > Listing pages). Colleges are picked by the admin's filters and pins.
 export const revalidate = 300
@@ -16,9 +16,9 @@ interface Props {
   params: Promise<{ slug: string }>
 }
 
+// Rendered on the first visit and then cached, so building the site does not depend on the database.
 export async function generateStaticParams() {
-  const rows = await getListingPageSlugs()
-  return rows.map((r) => ({ slug: r.slug }))
+  return []
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

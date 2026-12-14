@@ -64,11 +64,8 @@ function faqsFrom(html: string): { question: string; answer: string }[] {
   }).filter((f) => f.question && f.answer)
 }
 
+// Rendered on the first visit and then cached, so building the site does not depend on the database.
 export async function generateStaticParams() {
-  try {
-    const { blogs: dbBlogs } = await getAllBlogs({ limit: 200 })
-    return dbBlogs.map((b) => ({ slug: b.slug }))
-  } catch {}
   return []
 }
 

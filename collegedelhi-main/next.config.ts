@@ -14,6 +14,8 @@ const withPWA = withPWAInit({
 
 const nextConfig: NextConfig = {
   turbopack: {},
+  // Each build worker has its own database pool; without a cap Hostinger's build (63 cores) exhausts the MySQL user limit
+  experimental: { cpus: 2 },
   compress: true,
   // ✅ Keep nodemailer server-side only — prevents 'fs' error in client bundles
   serverExternalPackages: ['nodemailer', 'mysql2', 'bcryptjs', 'jsonwebtoken'],

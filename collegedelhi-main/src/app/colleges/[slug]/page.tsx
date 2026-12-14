@@ -65,24 +65,9 @@ interface Props {
   params: Promise<{ slug: string }>
 }
 
-// Generate static params: local static + Express backend published
+// Rendered on the first visit and then cached, so building the site does not depend on the database.
 export async function generateStaticParams() {
-  const localSlugs = colleges.map((c) => ({ slug: c.slug }))
-  const slugSet = new Set(localSlugs.map((s) => s.slug))
-
-  // Add Express backend published college slugs
-  try {
-    const { getAllColleges } = await import('@/lib/db')
-    const { colleges: dbColleges } = await getAllColleges({ status: 'published', limit: 500 })
-    for (const c of dbColleges) {
-      if (!slugSet.has(c.slug)) {
-        localSlugs.push({ slug: c.slug })
-        slugSet.add(c.slug)
-      }
-    }
-  } catch { /* ignore — backend not running yet */ }
-
-  return localSlugs
+  return []
 }
 
 // Resolve college + details: Supabase published first, then local, then external API

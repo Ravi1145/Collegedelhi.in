@@ -12,7 +12,9 @@ function connectionOptions() {
     timezone: "Z",                 // JS Dates are written/read as UTC
     decimalNumbers: true,          // DECIMAL columns come back as numbers, not strings
     waitForConnections: true,
-    connectionLimit: Number(process.env.DB_POOL_MAX || 8),
+    connectionLimit: process.env.NEXT_PHASE === "phase-production-build" ? 2 : Number(process.env.DB_POOL_MAX || 8),
+    maxIdle: 2,                    // hand idle connections back: the account has a fixed total
+    idleTimeout: 30000,
     enableKeepAlive: true,
     connectTimeout: 15000,
   }

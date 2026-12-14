@@ -3,7 +3,7 @@ import { Metadata } from "next"
 import { redirectOrNotFound } from "@/lib/redirect"
 import { admissionYear } from "@/lib/text"
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
-import { getAllColleges, getAllBlogs, getAllExams } from "@/lib/db"
+import { getAllColleges, getAllBlogs } from "@/lib/db"
 import ExamProfile from "@/components/exams/ExamProfile"
 import { fetchRecord } from "@/lib/backend"
 
@@ -11,13 +11,9 @@ interface Props { params: Promise<{ slug: string }> }
 
 export const revalidate = 300
 
+// Rendered on the first visit and then cached, so building the site does not depend on the database.
 export async function generateStaticParams() {
-  try {
-    const { exams } = await getAllExams({ limit: 100 })
-    return exams.map((e) => ({ slug: e.slug }))
-  } catch {
-    return []
-  }
+  return []
 }
 
 // ExamProfile reads the raw backend document (importantDates, faqs, syllabus...), so fetch that directly.
