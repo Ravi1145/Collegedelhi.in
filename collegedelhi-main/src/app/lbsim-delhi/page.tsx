@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "LBSIM Delhi PGDM 2026: ₹12.5L Fees, ₹10.5 LPA Avg, Cutoff",
   absoluteTitle: true,
   description: "LBSIM Delhi (Lal Bahadur Shastri Institute of Management) PGDM 2026: ₹12.5L total fees, ₹10.5–11 LPA average, CAT cutoff 70–75 percentile.",
@@ -58,7 +60,7 @@ export default function LBSIMDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

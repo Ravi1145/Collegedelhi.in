@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FMS Delhi vs IMI Delhi 2026",
   description: "FMS Delhi vs IMI Delhi 2026 comparison: fees (₹2.4L vs ₹22L), CAT cutoff (99+ vs 90+), average salary (₹32 LPA vs ₹17 LPA), campus, recruiters",
   path: "/fms-vs-imi-delhi",
@@ -115,7 +117,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">FMS Delhi vs IMI Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs IMI Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs IMI Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">FMS Delhi vs IMI Delhi 2026 comparison: fees (₹2.4L vs ₹22L), CAT cutoff (99+ vs 90+), average salary (₹32 LPA vs ₹17 LPA), campus, recruiters. Which MBA is right for your profile?</p>
         </div>
       </div>
@@ -239,7 +241,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"FMS Delhi vs MDI Gurgaon","href":"/fms-delhi-vs-mdi-gurgaon"},{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"IMI Delhi vs LBSIM","href":"/imi-delhi-vs-lbsim"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/imi-delhi"},{"label":"FMS Delhi Admission 2026","href":"/fms-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"FMS Delhi vs MDI Gurgaon","href":"/fms-delhi-vs-mdi-gurgaon"},{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"IMI Delhi vs LBSIM","href":"/imi-delhi-vs-lbsim"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/international-management-institute-new-delhi"},{"label":"FMS Delhi Admission 2026","href":"/fms-delhi"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

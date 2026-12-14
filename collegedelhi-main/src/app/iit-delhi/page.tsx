@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IIT Delhi B.Tech 2026 | NIRF #2 Engineering, Fees, JEE Advanced Cutoff",
   description: "IIT Delhi B.Tech 2026: NIRF #2 Engineering (Rank #4 Overall), fees up to ₹8.63L, CSE closing rank 126 (General, JoSAA), avg placement ₹25.9 LPA.",
   path: "/iit-delhi",
@@ -91,7 +93,7 @@ export default function IITDelhiPage() {
               <span className="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full font-semibold">JoSAA</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              IIT Delhi — Indian Institute of Technology Delhi 2026
+              IIT Delhi — Indian Institute of Technology Delhi {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
               India's #2 ranked engineering institute (NIRF 2025): B.Tech fees up to ₹8.63L, CSE closing rank 126 (General, JoSAA), average placement ₹25.9 LPA. Admission via JEE Advanced and JoSAA counselling only.

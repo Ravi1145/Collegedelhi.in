@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BCA Colleges in Noida 2026 | Fees, Cutoff & Placements",
   description: "Top BCA colleges in Noida NCR 2026 — Amity University, Galgotias University, Sharda University, GL Bajaj, NIET",
   path: "/bca-colleges-noida",
@@ -35,7 +38,7 @@ const faqs = [
 export default function BCACollegesNoidaPage() {
   const faqSchema = generateFAQSchema(faqs)
   const breadcrumbSchema = generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "BCA Colleges Delhi", url: "/bca-colleges-delhi" }, { name: "BCA Colleges Noida", url: "/bca-colleges-noida" }])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -50,7 +53,7 @@ export default function BCACollegesNoidaPage() {
             <Link href="/bca-colleges-delhi" className="hover:text-white">BCA Colleges</Link><span>/</span>
             <span className="text-white">Noida</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best BCA Colleges in Noida 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best BCA Colleges in Noida {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">Noida has 7+ BCA colleges — Amity (NAAC A+), Galgotias, Sharda, GL Bajaj, NIET. Fees ₹60K–2.5L/yr. Admission via IPU CET, CUET, or own tests. IT hub proximity = great internship access.</p>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[{ value: "7+", label: "BCA Colleges" }, { value: "NAAC A+", label: "Top Colleges Grade" }, { value: "₹60K", label: "Min. Fees/yr" }, { value: "3 Years", label: "Program Duration" }].map(s => (
@@ -72,7 +75,7 @@ export default function BCACollegesNoidaPage() {
             <div key={c.slug} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center gap-4">
               <div className="w-10 h-10 bg-[#0A1628] rounded-xl flex items-center justify-center text-white font-bold text-sm shrink-0">{c.rank}</div>
               <div className="flex-1">
-                <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
+                <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
                 <div className="flex flex-wrap gap-2 mt-1">
                   <span className="text-xs bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full">NAAC {c.naac}</span>
                   <span className="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full">{c.fees}</span>

@@ -1,13 +1,14 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { getAllColleges } from "@/lib/db"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema } from "@/lib/seo"
 import { GUIDE_INDEX } from "@/data/guideIndex"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 3600
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Site Directory — Every Delhi College, Course, Exam & Guide",
   description: "Complete A–Z index of every Delhi NCR college, course, entrance exam and admission guide on CollegeDelhi, in one place.",
   path: "/directory",

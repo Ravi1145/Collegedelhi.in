@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IMT Ghaziabad vs BIMTECH 2026",
   description: "IMT Ghaziabad vs BIMTECH (Birla Institute of Management Technology) 2026: NIRF rank, fees (₹19L vs ₹13L), CAT cutoff, placements (₹19 LPA vs ₹12 LPA), campus",
   path: "/imt-vs-bimtech",
@@ -115,7 +117,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">IMT Ghaziabad vs BIMTECH</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMT Ghaziabad vs BIMTECH 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMT Ghaziabad vs BIMTECH {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">IMT Ghaziabad vs BIMTECH (Birla Institute of Management Technology) 2026: NIRF rank, fees (₹19L vs ₹13L), CAT cutoff, placements (₹19 LPA vs ₹12 LPA), campus, specialisations.</p>
         </div>
       </div>

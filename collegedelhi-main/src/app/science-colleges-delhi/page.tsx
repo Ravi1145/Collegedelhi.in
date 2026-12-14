@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Science colleges in Delhi 2026 | BSc, MSc Colleges",
   description: "Top science colleges in Delhi for BSc and MSc 2026. Miranda House, Hindu College, Sri Venkateswara College -- compare fees, NAAC grades",
   path: "/science-colleges-delhi",
@@ -41,7 +43,7 @@ export default function ScienceCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

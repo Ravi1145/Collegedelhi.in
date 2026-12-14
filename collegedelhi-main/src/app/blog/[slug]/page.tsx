@@ -1,10 +1,12 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { pageMeta } from "@/lib/pageMeta"
+import { redirectOrNotFound } from "@/lib/redirect"
 import { Metadata } from "next"
 import Image from "next/image"
-import { notFound, permanentRedirect } from "next/navigation"
+import { permanentRedirect } from "next/navigation"
 import Link from "next/link"
-import Script from "next/script"
 import { getBlogBySlug as getDBBlog, getAllBlogs, getAllColleges } from "@/lib/db"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { Clock, Calendar, ChevronRight, Tag, ArrowRight, Star, GraduationCap, Phone, Lightbulb, Newspaper, FileText } from "lucide-react"
 import ShareButtons from "@/components/blog/ShareButtons"
 import StickyAside from "@/components/ui/StickyAside"
@@ -22,6 +24,7 @@ interface Post {
   body: string; author: string; date?: string; published_at?: string
   readTime?: string; read_time?: string; category: string; tags: string[]
   image_url?: string
+  updated_at?: string
   meta_title?: string
   meta_desc?: string
 }
@@ -49,6 +52,18 @@ const EXPLORE_LINKS = [
   { label: "Free Counselling",     href: "/counselling",                 icon: "🤝" },
 ]
 
+// An "FAQs" heading (h2) followed by question (h3) and answer paragraphs becomes FAQPage schema
+function faqsFrom(html: string): { question: string; answer: string }[] {
+  const start = html.search(/<h2[^>]*>(?:(?!<\/h2>)[\s\S])*?(?:FAQ|Frequently Asked)(?:(?!<\/h2>)[\s\S])*<\/h2>/i)
+  if (start < 0) return []
+  const section = html.slice(start).split(/<h2[\s>]/i)[1] ?? ""
+  const text = (s: string) => s.replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim()
+  return section.split(/<h3[^>]*>/i).slice(1).map((block) => {
+    const [question, rest = ""] = block.split(/<\/h3>/i)
+    return { question: text(question), answer: text([...rest.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => m[1]).join(" ")) }
+  }).filter((f) => f.question && f.answer)
+}
+
 export async function generateStaticParams() {
   try {
     const { blogs: dbBlogs } = await getAllBlogs({ limit: 200 })
@@ -58,7 +73,6 @@ export async function generateStaticParams() {
 }
 
 async function resolvePost(slug: string): Promise<Post | null> {
-  try {
     const db = await getDBBlog(slug)
     if (db && db.title && db.title.trim().length >= 10) {
       return {
@@ -68,10 +82,10 @@ async function resolvePost(slug: string): Promise<Post | null> {
         published_at: db.published_at, read_time: db.read_time,
         category: db.category ?? "General", tags: db.tags ?? [],
         image_url: db.image_url,
+        updated_at: db.updated_at,
         meta_title: db.meta_title, meta_desc: db.meta_desc,
       }
     }
-  } catch {}
   return null
 }
 
@@ -79,7 +93,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const post = await resolvePost(slug)
   if (!post) return {}
-  return genMeta({
+  return pageMeta({
+    exact: { title: !!post.meta_title, description: !!post.meta_desc },
     title: post.meta_title || post.title,
     description: post.meta_desc || post.excerpt,
     path: `/blog/${slug}`,
@@ -90,7 +105,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params
   const post = await resolvePost(slug)
-  if (!post) notFound()
+  if (!post) return redirectOrNotFound(`/blog/${slug}`)
 
   // The backend also resolves a post by its previously-published slugs, so a
   // renamed post is reachable via its old URL — send those to the canonical one.
@@ -199,6 +214,8 @@ export default async function BlogPostPage({ params }: Props) {
   // Schema reads the same fields the <head> metadata uses, so they never disagree.
   const seo = { description: post.meta_desc || post.excerpt, keywords: post.tags }
 
+  const faqs = faqsFrom(post.body)
+
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": ["Article", "BlogPosting"],
@@ -206,12 +223,12 @@ export default async function BlogPostPage({ params }: Props) {
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
     headline: post.title.slice(0, 110),
     description: seo.description,
-    author: { "@type": "Person", name: post.author, url: `${BASE_URL}/blog` },
+    author: { "@type": "Organization", name: "CollegeDelhi Editorial", url: `${BASE_URL}/about` },
     publisher: {
       "@type": "Organization", name: "CollegeDelhi", url: BASE_URL,
       logo: { "@type": "ImageObject", url: `${BASE_URL}/logo.png`, width: 242, height: 60 },
     },
-    datePublished: isoDate, dateModified: isoDate, url: pageUrl,
+    datePublished: isoDate, dateModified: post.updated_at ? new Date(post.updated_at).toISOString() : isoDate, url: pageUrl,
     image: { "@type": "ImageObject", url: post.image_url || `${BASE_URL}/og-image.png`, width: 1200, height: 630 },
     keywords: seo.keywords.join(", "),
     articleSection: post.category, inLanguage: "en-IN", wordCount,
@@ -219,8 +236,10 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <div className="blog-page-root bg-[#F5F6FA] min-h-screen max-lg:overflow-x-hidden">
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Script id="blog-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }} />
+      {/* Plain <script> tags so the schema is in the server HTML */}
+      {[breadcrumbSchema, blogPostingSchema, ...(faqs.length ? [generateFAQSchema(faqs)] : [])].map((schema, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      ))}
 
       {/* ── Inline critical CSS for blog content — guarantees formatting regardless of build cache ── */}
       <style dangerouslySetInnerHTML={{ __html: `
@@ -544,7 +563,7 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
               <div className="divide-y divide-gray-50">
                 {topColleges.length > 0 ? topColleges.map((college, i) => (
-                  <Link key={college.slug} href={`/colleges/${college.slug}`}
+                  <Link key={college.slug} href={collegeHref(college.slug)}
                     className="flex items-center gap-3 px-4 py-3 hover:bg-orange-50/50 transition-colors group">
                     <span className="text-xs font-extrabold text-gray-400 w-5 shrink-0">{i + 1}</span>
                     <div className="flex-1 min-w-0">
@@ -567,7 +586,7 @@ export default async function BlogPostPage({ params }: Props) {
                     { name: "AIIMS Delhi", slug: "aiims-delhi", type: "Medical" },
                     { name: "SRCC",       slug: "shri-ram-college-of-commerce", type: "Commerce" },
                   ].map((college, i) => (
-                    <Link key={college.slug} href={`/colleges/${college.slug}`}
+                    <Link key={college.slug} href={collegeHref(college.slug)}
                       className="flex items-center gap-3 px-4 py-3 hover:bg-orange-50/50 transition-colors group">
                       <span className="text-xs font-extrabold text-gray-400 w-5 shrink-0">{i + 1}</span>
                       <div className="flex-1 min-w-0">

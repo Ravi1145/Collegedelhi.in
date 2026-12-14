@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "NSUT vs IIIT Delhi 2026 — Placements, Fees, Cutoff",
   description: "NSUT vs IIIT Delhi 2026 head-to-head: JEE cutoff, fees, CSE/IT placements, research, campus. Which Delhi engineering college is better for CSE and tech careers?",
   path: "/nsut-vs-iiit-delhi",
@@ -119,7 +121,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">NSUT vs IIIT Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">NSUT vs IIIT Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">NSUT vs IIIT Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">NSUT vs IIIT Delhi 2026 head-to-head: JEE cutoff, fees, CSE/IT placements, research, campus. Which Delhi engineering college is better for CSE and tech careers?</p>
         </div>
       </div>

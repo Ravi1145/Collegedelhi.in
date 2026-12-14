@@ -1,8 +1,10 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { pageMeta } from "@/lib/pageMeta"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { getAllColleges, getCityPage } from "@/lib/db"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { MapPin, GraduationCap, ArrowRight, Star, Building } from "lucide-react"
 
 const VALID_CITIES  = ["Delhi", "noida", "gurugram", "greater-noida", "ghaziabad", "faridabad"]
@@ -55,7 +57,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { city, stream } = await params
   const cityLabel   = city.charAt(0).toUpperCase() + city.slice(1).replace(/-/g, " ")
   const streamLabel = STREAM_LABELS[stream] ?? stream
-  return genMeta({
+  return pageMeta({
     title: `Best ${streamLabel} Colleges in ${cityLabel} 2026 — Fees, Cutoff & Admissions`,
     description: `Explore top ${streamLabel} colleges in ${cityLabel}, Delhi. Compare fees, NAAC grades, placements and get free counseling. Updated 2026.`,
     path: `/city/${city}/${stream}`,
@@ -196,7 +198,7 @@ export default async function CityStreamPage({ params }: Props) {
                     {cityColleges.map((college, index) => (
                       <Link
                         key={college.slug}
-                        href={`/colleges/${college.slug}`}
+                        href={collegeHref(college.slug)}
                         className="block bg-white rounded-2xl border border-gray-100 shadow-sm p-5 hover:border-orange-200 hover:shadow-md transition-all group"
                       >
                         <div className="flex items-start justify-between gap-4">

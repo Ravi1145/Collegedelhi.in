@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IIT Delhi vs DTU 2026 — Placements, JEE Cutoff, Fees",
   description: "IIT Delhi vs DTU (Delhi Technological University) 2026: JEE cutoff, branch-wise placement, fees, campus life, research output",
   path: "/iit-delhi-vs-dtu",
@@ -123,7 +125,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">IIT Delhi vs DTU</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IIT Delhi vs DTU 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IIT Delhi vs DTU {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">IIT Delhi vs DTU (Delhi Technological University) 2026: JEE cutoff, branch-wise placement, fees, campus life, research output. Which college is right for your JEE rank?</p>
         </div>
       </div>

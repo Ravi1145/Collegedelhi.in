@@ -1,6 +1,5 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import CollegeFinderTool from "@/components/tools/CollegeFinderTool"
 import ToolPageSections, { toolFaqSchema } from "@/components/tools/ToolPageSections"
 import { TOOL_CONTENT, TOOL_NAMES } from "@/components/tools/toolPageContent"
@@ -8,7 +7,7 @@ import { Compass } from "lucide-react"
 
 const KEY = "college-finder"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "College Finder — Find Colleges in Delhi by Course, Exam Score & Cutoffs",
   description:
     "Use the CollegeDelhi College Finder to discover the best colleges in Delhi by course, entrance exam, your score, category, location and scholarships — matched against real published cutoffs.",
@@ -42,8 +41,7 @@ export default function CollegeFinderPage() {
 
       {/* Supporting content — how it works, data basis, exam mapping, tips, FAQs */}
       <ToolPageSections toolName={TOOL_NAMES[KEY]} content={TOOL_CONTENT[KEY]} />
-      <Script
-        id="tool-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolFaqSchema(TOOL_CONTENT[KEY].faqs)) }}
       />

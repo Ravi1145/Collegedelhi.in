@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BSc IT Colleges Delhi 2026",
   description: "Top BSc IT / BSc Computer Science colleges in Delhi 2026 — Hindu College, Sri Venkateswara College, and other DU constituent colleges",
   path: "/bsc-it-colleges-delhi",
@@ -105,7 +108,7 @@ export default function BBIMTECHCollegesDELHIPage() {
               <span className="text-white">BSc IT Colleges Delhi</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Best BSc IT / BSc CS colleges in Delhi 2026
+              Best BSc IT / BSc CS colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl mb-6">
               Top BSc Information Technology and Computer Science colleges in Delhi with fees, cutoffs, IT placements, and admission process.
@@ -137,7 +140,7 @@ export default function BBIMTECHCollegesDELHIPage() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
+                      <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
                         {c.name}
                       </Link>
                       <span className="text-[11px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.type}</span>
@@ -151,7 +154,7 @@ export default function BBIMTECHCollegesDELHIPage() {
                       <div><span className="font-semibold">Cutoff:</span> {c.cutoff}</div>
                     </div>
                   </div>
-                  <Link href={`/colleges/${c.slug}`}
+                  <Link href={collegeHref(c.slug)}
                     className="shrink-0 text-xs font-semibold text-red-700 hover:text-red-800 border border-red-200 hover:border-red-400 px-3 py-1.5 rounded-lg transition-colors">
                     View →
                   </Link>

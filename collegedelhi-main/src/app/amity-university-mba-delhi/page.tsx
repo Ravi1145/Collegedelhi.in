@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Amity University MBA Delhi/Noida 2026",
   description: "Amity University MBA Noida 2026: NAAC A+, fees ₹4–5.5L per year, 60+ MBA specializations, average placement ₹7–9 LPA. Admission without CAT (Amity JEE)",
   path: "/amity-university-mba-delhi",
@@ -61,7 +63,7 @@ export default function AmityMBADelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

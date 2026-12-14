@@ -1,12 +1,14 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"import LeadCTASection from "@/components/leads/LeadCTASection"
 import { SITE_URL } from "@/lib/site"
 
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BMS Colleges in Delhi 2026",
   description: "Top BMS colleges in Delhi 2026 — SSCBS, Shaheed Sukhdev, DU. Compare BMS fees ₹10K–₹1.5L/yr, CUET cutoffs, placement packages up to ₹15 LPA.",
   path: "/bms-colleges-delhi",
@@ -64,7 +66,7 @@ export default function BMSCollegesDelhi() {
             <span>›</span>
             <span className="text-white">BMS Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best BMS Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best BMS Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top Bachelor of Management Studies (BMS) colleges in Delhi — SSCBS, DDUC, DU colleges. Fees just ₹10K–₹14K/yr, CUET cutoffs, ₹14 LPA average placement at SSCBS.
           </p>

@@ -1,86 +1,51 @@
-﻿import Link from "next/link"
+import Link from "next/link"
+import { ArrowRight, BookOpen, Briefcase, Cpu, Monitor, PenTool, Pill, Scale, Stethoscope } from "lucide-react"
 
+// Class names are written out in full so Tailwind can find them.
 const categories = [
-  {
-    href: "/engineering-colleges-delhi",
-    icon: "", label: "Engineering", sub: "B.Tech / BE",
-    bg: "bg-blue-50", border: "border-blue-100", iconBg: "bg-blue-100",
-    badge: "Most Popular", badgeColor: "bg-blue-600 text-white", hoverBorder: "hover:border-blue-300",
-  },
-  {
-    href: "/mba-colleges-delhi",
-    icon: "", label: "MBA", sub: "Management",
-    bg: "bg-red-50", border: "border-red-100", iconBg: "bg-red-100",
-    badge: "CAT", badgeColor: "bg-red-600 text-white", hoverBorder: "hover:border-red-300",
-  },
-  {
-    href: "/medical-colleges-delhi",
-    icon: "", label: "Medical", sub: "MBBS / BDS",
-    bg: "bg-red-50", border: "border-red-100", iconBg: "bg-red-100",
-    badge: "NEET", badgeColor: "bg-red-500 text-white", hoverBorder: "hover:border-red-300",
-  },
-  {
-    href: "/arts-colleges-delhi",
-    icon: "", label: "Arts & Science", sub: "BA / BSc / BCom",
-    bg: "bg-purple-50", border: "border-purple-100", iconBg: "bg-purple-100",
-    badge: "CUET", badgeColor: "bg-purple-500 text-white", hoverBorder: "hover:border-purple-300",
-  },
-  {
-    href: "/law-colleges-delhi",
-    icon: "", label: "Law", sub: "LLB / BA LLB",
-    bg: "bg-slate-50", border: "border-slate-200", iconBg: "bg-slate-200",
-    badge: "AILET", badgeColor: "bg-slate-600 text-white", hoverBorder: "hover:border-slate-300",
-  },
-  {
-    href: "/design-colleges-delhi",
-    icon: "", label: "Design", sub: "B.Des / B.Arch",
-    bg: "bg-pink-50", border: "border-pink-100", iconBg: "bg-pink-100",
-    badge: "NATA", badgeColor: "bg-pink-500 text-white", hoverBorder: "hover:border-pink-300",
-  },
-  {
-    href: "/bca-colleges-delhi",
-    icon: "", label: "BCA / BSc IT", sub: "Computer Apps",
-    bg: "bg-cyan-50", border: "border-cyan-100", iconBg: "bg-cyan-100",
-    badge: "JEE Main", badgeColor: "bg-cyan-600 text-white", hoverBorder: "hover:border-cyan-300",
-  },
-  {
-    href: "/pharmacy-colleges-delhi",
-    icon: "", label: "Pharmacy", sub: "B.Pharm / D.Pharm",
-    bg: "bg-green-50", border: "border-green-100", iconBg: "bg-green-100",
-    badge: "JEE Main", badgeColor: "bg-green-600 text-white", hoverBorder: "hover:border-green-300",
-  },
+  { href: "/engineering-colleges-delhi", icon: Cpu,         label: "Engineering",    sub: "B.Tech / BE",      tag: "Most Popular", tile: "bg-blue-50 text-blue-600 group-hover:bg-blue-600" },
+  { href: "/mba-colleges-delhi",         icon: Briefcase,   label: "MBA",            sub: "Management",       tag: "CAT",          tile: "bg-orange-50 text-orange-600 group-hover:bg-orange-500" },
+  { href: "/medical-colleges-delhi",     icon: Stethoscope, label: "Medical",        sub: "MBBS / BDS",       tag: "NEET",         tile: "bg-rose-50 text-rose-600 group-hover:bg-rose-600" },
+  { href: "/arts-colleges-delhi",        icon: BookOpen,    label: "Arts & Science", sub: "BA / BSc / BCom",  tag: "CUET",         tile: "bg-purple-50 text-purple-600 group-hover:bg-purple-600" },
+  { href: "/law-colleges-delhi",         icon: Scale,       label: "Law",            sub: "LLB / BA LLB",     tag: "AILET",        tile: "bg-slate-100 text-slate-600 group-hover:bg-slate-700" },
+  { href: "/design-colleges-delhi",      icon: PenTool,     label: "Design",         sub: "B.Des / B.Arch",   tag: "NATA",         tile: "bg-pink-50 text-pink-600 group-hover:bg-pink-600" },
+  { href: "/bca-colleges-delhi",         icon: Monitor,     label: "BCA / BSc IT",   sub: "Computer Apps",    tag: "JEE Main",     tile: "bg-cyan-50 text-cyan-700 group-hover:bg-cyan-600" },
+  { href: "/pharmacy-colleges-delhi",    icon: Pill,        label: "Pharmacy",       sub: "B.Pharm / D.Pharm", tag: "JEE Main",    tile: "bg-green-50 text-green-600 group-hover:bg-green-600" },
 ]
 
 export default function QuickExploreSection() {
   return (
     <section className="py-12 bg-surface">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between mb-5">
+        <div className="flex items-end justify-between gap-4 mb-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-extrabold text-gray-900">Browse by Stream</h2>
-            <p className="text-sm text-gray-500 mt-0.5">Find the right college for your stream &amp; career goal</p>
+            <p className="text-sm text-gray-500 mt-1">Find the right college for your stream &amp; career goal</p>
           </div>
-          <Link href="/colleges" className="text-sm font-semibold text-red-700 hover:text-red-800 flex items-center gap-1">
-            View All <span>→</span>
+          <Link href="/colleges" className="shrink-0 text-sm font-semibold text-red-700 hover:text-red-800 flex items-center gap-1">
+            View All <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-3">
-          {categories.map((cat) => (
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          {categories.map(({ href, icon: Icon, label, sub, tag, tile }) => (
             <Link
-              key={cat.href}
-              href={cat.href}
-              className={`group flex items-center gap-3 p-4 rounded-2xl border-2 transition-all duration-200 ${cat.bg} ${cat.border} ${cat.hoverBorder} hover:shadow-md hover:-translate-y-0.5`}
+              key={href}
+              href={href}
+              className="group relative flex flex-col gap-3 rounded-2xl border border-gray-200 bg-white p-4 sm:p-5 transition duration-200 hover:-translate-y-0.5 hover:border-gray-300 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
             >
-              <div className={`w-12 h-12 rounded-xl ${cat.iconBg} flex items-center justify-center text-2xl flex-shrink-0 group-hover:scale-110 transition-transform`}>
-                {cat.icon}
-              </div>
-              <div className="min-w-0">
-                <p className="text-sm font-bold text-gray-900 leading-tight">{cat.label}</p>
-                <p className="text-xs text-gray-500 mt-0.5">{cat.sub}</p>
-                <span className={`mt-1 inline-block text-[10px] font-bold px-2 py-0.5 rounded-full ${cat.badgeColor}`}>
-                  {cat.badge}
+              <div className="flex items-start justify-between gap-2">
+                <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-colors group-hover:text-white ${tile}`}>
+                  <Icon className="h-5 w-5" aria-hidden />
                 </span>
+                <span className="rounded-full border border-gray-200 px-2 py-0.5 text-[10px] font-semibold text-gray-500 whitespace-nowrap">{tag}</span>
+              </div>
+              <div className="flex items-end justify-between gap-2">
+                <div className="min-w-0">
+                  <p className="text-sm sm:text-base font-bold leading-tight text-gray-900">{label}</p>
+                  <p className="mt-1 text-xs text-gray-500">{sub}</p>
+                </div>
+                <ArrowRight className="hidden sm:block h-4 w-4 shrink-0 text-gray-300 transition group-hover:translate-x-1 group-hover:text-gray-700" aria-hidden />
               </div>
             </Link>
           ))}
@@ -89,5 +54,3 @@ export default function QuickExploreSection() {
     </section>
   )
 }
-
-

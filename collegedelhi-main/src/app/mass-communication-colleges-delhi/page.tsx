@@ -1,11 +1,13 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Mass Communication Colleges in Delhi 2026",
   description: "Top mass communication & journalism colleges in Delhi 2026 — LSR, Jamia, IP University. BMC/BJMC fees ₹30K–₹2L/yr, CUET cutoffs, media placement data.",
   path: "/mass-communication-colleges-delhi",
@@ -64,7 +66,7 @@ export default function MassCommCollegesDelhi() {
             <span>›</span>
             <span className="text-white">Mass Communication Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Mass Communication Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Mass Communication Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top journalism, media & BMC colleges in Delhi — LSR, Jamia MCRC, IP University. Fees ₹12K–₹3L/yr, CUET cutoffs, media placement data.
           </p>

@@ -12,7 +12,7 @@ const getSendLeadEmail = () => import('@/lib/mailer').then(m => m.sendLeadEmail)
 export type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import type { Lead, Enquiry, CounsellingBooking, AdminStats } from '@/types'
 import { onlyNcr } from "@/lib/ncr"
-import { BACKEND_URL, backendFetch } from "@/lib/backend"
+import { BACKEND_URL, backendFetch, fetchRecord } from '@/lib/backend'
 
 function normalizeStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return []
@@ -197,6 +197,8 @@ function mapCollege(c: Record<string, unknown>): DBCollege {
     naac_grade:      c.naac_grade as string,
     nirf_rank:       (c.nirf_rank as number) ?? null,
     city:            c.city as string,
+    meta_title:      (c.meta_title as string) || undefined,
+    meta_desc:       (c.meta_desc as string) || undefined,
     address:         c.address as string,
     description:     c.about as string,
     highlights:      normalizeStringArray(c.highlights),
@@ -282,15 +284,8 @@ export async function getAllColleges(filters?: {
 export async function getCollegeById(_id: number): Promise<DBCollege | null> { return null }
 
 export async function getCollegeBySlug(slug: string): Promise<DBCollege | null> {
-  try {
-    const res = await backendFetch(`${BACKEND_API}/colleges/${slug}`, { next: { revalidate: 60 } })
-    if (!res.ok) return null
-    const data = await res.json()
-    return data.data ? mapCollege(data.data) : null
-  } catch (err) {
-    console.error('[db] getCollegeBySlug failed:', err)
-    return null
-  }
+  const c = await fetchRecord(`/colleges/${encodeURIComponent(slug)}`, 60)
+  return c ? mapCollege(c) : null
 }
 
 export async function insertCollege(): Promise<number> { return nextId() }
@@ -385,17 +380,8 @@ export async function getAllBlogs(filters?: {
 export async function getBlogById(_id: number): Promise<DBBlog | null> { return null }
 
 export async function getBlogBySlug(slug: string): Promise<DBBlog | null> {
-  try {
-    const res = await backendFetch(`${BACKEND_API}/blogs/${slug}`, { next: { revalidate: 300 } })
-    if (res.ok) {
-      const data = await res.json()
-      const b = data.data as Record<string, unknown> | null
-      if (b && (!b.status || b.status === 'published')) return mapBackendBlog(b, slug)
-    }
-  } catch (err) {
-    console.error('[db] getBlogBySlug fetch failed:', err)
-  }
-  return null
+  const b = await fetchRecord(`/blogs/${encodeURIComponent(slug)}`)
+  return b && (!b.status || b.status === 'published') ? mapBackendBlog(b, slug) : null
 }
 
 export async function insertBlog(): Promise<number> { return nextId() }

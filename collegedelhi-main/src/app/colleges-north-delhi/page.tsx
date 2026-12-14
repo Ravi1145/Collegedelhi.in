@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in North Delhi 2026",
   description: "Top colleges in North Delhi 2026 — Delhi University North Campus (Hindu, Hansraj, Kirori Mal, Miranda House), GTBIT, DTU Rohini",
   path: "/colleges-north-delhi",
@@ -58,7 +60,7 @@ export default function CollegesNorthDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

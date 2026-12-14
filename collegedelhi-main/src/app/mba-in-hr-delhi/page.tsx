@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 Best MBA HR Colleges in Delhi NCR 2026: Fees ₹2.4L–22L",
   absoluteTitle: true,
   description: "6 MBA HR colleges in Delhi NCR: MDI PGDM-HRM, FMS, IMI, LBSIM, BIMTECH, Amity. Fees ₹2.4L–₹22L total, HR avg packages ₹7–20 LPA. Compare cutoffs.",
@@ -59,7 +61,7 @@ export default function MBAHRDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

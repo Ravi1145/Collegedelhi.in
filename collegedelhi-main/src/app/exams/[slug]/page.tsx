@@ -1,15 +1,15 @@
+import { pageMeta } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import { notFound } from "next/navigation"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { redirectOrNotFound } from "@/lib/redirect"
+import { admissionYear } from "@/lib/text"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { getAllColleges, getAllBlogs, getAllExams } from "@/lib/db"
 import ExamProfile from "@/components/exams/ExamProfile"
-import { BACKEND_URL, backendFetch } from "@/lib/backend"
+import { fetchRecord } from "@/lib/backend"
 
 interface Props { params: Promise<{ slug: string }> }
 
 export const revalidate = 300
-
-const BACKEND = BACKEND_URL
 
 export async function generateStaticParams() {
   try {
@@ -23,21 +23,17 @@ export async function generateStaticParams() {
 // ExamProfile reads the raw backend document (importantDates, faqs, syllabus...), so fetch that directly.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 async function fetchExam(slug: string): Promise<any | null> {
-  try {
-    const r = await backendFetch(`${BACKEND}/exams/${encodeURIComponent(slug)}`, { next: { revalidate: 300 } })
-    if (!r.ok) return null
-    const d = await r.json()
-    return d?.success ? d.data : null
-  } catch { return null }
+  return fetchRecord(`/exams/${encodeURIComponent(slug)}`)
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const exam = await fetchExam(slug)
   if (!exam) return {}
-  return genMeta({
-    title: exam.meta_title || `${exam.name} 2026 — Dates, Eligibility & Colleges`,
-    description: exam.meta_desc || `${exam.fullName || exam.name} 2026: Eligibility, exam dates, syllabus overview, and top Delhi colleges accepting ${exam.name}.`,
+  return pageMeta({
+    exact: { title: !!exam.meta_title, description: !!exam.meta_desc },
+    title: exam.meta_title || `${exam.name} ${exam.cycleYear || admissionYear()} — Dates, Eligibility & Colleges`,
+    description: exam.meta_desc || `${exam.fullName || exam.name} ${exam.cycleYear || admissionYear()}: Eligibility, exam dates, syllabus overview, and top Delhi colleges accepting ${exam.name}.`,
     path: `/exams/${slug}`,
     keywords: exam.seo_keywords || [],
   })
@@ -46,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ExamDetailPage({ params }: Props) {
   const { slug } = await params
   const exam = await fetchExam(slug)
-  if (!exam) notFound()
+  if (!exam) return redirectOrNotFound(`/exams/${slug}`)
 
   // Sidebar data + colleges that accept this exam (feeds the FAQ schema)
   let featuredColleges: { name: string; slug: string; type?: string; naac_grade?: string }[] = []

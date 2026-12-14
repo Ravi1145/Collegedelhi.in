@@ -1,11 +1,12 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "5 Delhi NCR MBA Colleges Without CAT 2026: MAT, CMAT, XAT",
   absoluteTitle: true,
   description:

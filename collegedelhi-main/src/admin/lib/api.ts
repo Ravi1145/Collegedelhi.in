@@ -9,9 +9,11 @@ async function raw(path: string, init: RequestInit = {}) {
 // One automatic refresh on 401, then give up.
 export async function api<T = any>(path: string, init: RequestInit = {}): Promise<T> {
   let r = await raw(path, init)
-  if (r.status === 401 && !path.startsWith("/api/v1/auth/")) {
+  if (r.status === 401 && !/\/auth\/(login|refresh|logout)/.test(path)) {
     const rf = await raw("/api/v1/auth/refresh", { method: "POST" })
     if (rf.ok) r = await raw(path, init)
+    // Session is over: ask to sign in again on top of the page, so typed work stays put
+    if (r.status === 401 && typeof window !== "undefined") window.dispatchEvent(new Event("cd-signed-out"))
   }
   const j = await r.json().catch(() => ({}))
   if (!r.ok) throw Object.assign(new Error(j.message || `Request failed (${r.status})`), { status: r.status, body: j })

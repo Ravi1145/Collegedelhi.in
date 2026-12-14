@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "8 Best MBA Colleges in Noida 2026: Fees ₹3L–18L, Placements",
   absoluteTitle: true,
   description: "8 MBA colleges in Noida compared: Jaipuria, Amity, IILM, IMS, Galgotias, Sharda, GL Bajaj, NIET. Fees ₹3L–₹18L, avg packages ₹5.5–10 LPA. Compare now.",
@@ -50,7 +53,7 @@ export default function MBACollegesNoidaPage() {
     { name: "MBA Colleges Delhi", url: "/mba-colleges-delhi" },
     { name: "MBA Colleges Noida", url: "/mba-colleges-noida" },
   ])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `${c.type} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `${c.type} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -65,7 +68,7 @@ export default function MBACollegesNoidaPage() {
             <Link href="/mba-colleges-delhi" className="hover:text-white">MBA Colleges</Link><span>/</span>
             <span className="text-white">Noida</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best MBA Colleges in Noida 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best MBA Colleges in Noida {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             Noida has 8+ MBA and PGDM colleges led by Jaipuria Institute, Amity Business School, IILM, IMS Ghaziabad, and GL Bajaj. Most accept CAT 60-80 percentile with total fees ₹3L–18L.
           </p>
@@ -97,7 +100,7 @@ export default function MBACollegesNoidaPage() {
                 <tr key={c.slug} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                   <td className="px-3 py-3 text-gray-500 font-bold text-xs">{c.rank}</td>
                   <td className="px-3 py-3">
-                    <Link href={`/colleges/${c.slug}`} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
+                    <Link href={collegeHref(c.slug)} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
                     <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>
                   </td>
                   <td className="px-3 py-3 text-gray-600 text-xs whitespace-nowrap">{c.type}</td>

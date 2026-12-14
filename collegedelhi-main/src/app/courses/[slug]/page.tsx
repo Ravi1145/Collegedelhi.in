@@ -1,8 +1,12 @@
-﻿import { Metadata } from "next"
+﻿import { redirectOrNotFound } from "@/lib/redirect"
+import PageContent from "@/components/seo/PageContent"
+import { collegeHref } from "@/lib/collegeLink"
+import { Metadata } from "next"
+import { pageMeta } from "@/lib/pageMeta"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { GraduationCap, Clock, IndianRupee, TrendingUp, BookOpen, Users, CheckCircle, Building2, Briefcase, Star, ChevronRight, Award, Target } from "lucide-react"
-import { generateMetadata as genMeta, generateFAQSchema } from "@/lib/seo"
+import { generateFAQSchema } from "@/lib/seo"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 300
@@ -17,6 +21,7 @@ async function getCourse(slug: string) {
   // 1. Try backend API — static entry fills in any rich fields the API omits
   try {
     const res = await backendFetch(`${API}/courses/${slug}`, { next: { revalidate: 300 } })
+    if (res.status >= 500) throw new Error(`Content service unavailable for course ${slug}`)
     if (res.ok) {
       const data = await res.json()
       if (data.success && data.data) {
@@ -31,7 +36,7 @@ async function getCourse(slug: string) {
         return merged
       }
     }
-  } catch { /* fall through to static */ }
+  } catch (e) { if (!staticCourse) throw e }
 
   // 2. Fallback to static data
   if (staticCourse) return staticCourse
@@ -56,7 +61,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     ""
   )
   const titleSubject = subject && course.name ? `${course.name} ${subject}` : course.fullName || course.name
-  return genMeta({
+  return pageMeta({
+    exact: { title: !!course.meta_title, description: !!course.meta_desc },
     title: course.meta_title || `${titleSubject} in Delhi 2026 — Fees, Colleges, Scope`,
     description: course.meta_desc || course.description,
     path: `/courses/${slug}`,
@@ -75,7 +81,7 @@ const LEVEL_COLOR: Record<string, string> = {
 export default async function CourseDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const course = await getCourse(slug)
-  if (!course) notFound()
+  if (!course) return redirectOrNotFound(`/courses/${slug}`)
 
   const levelColor = LEVEL_COLOR[course.level] || 'bg-gray-500'
 
@@ -286,7 +292,7 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
                       <div className="flex items-center gap-3">
                         <div className="w-8 h-8 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center font-bold text-sm shrink-0">{i + 1}</div>
                         <div>
-                          {c.slug ? <Link href={`/${c.slug}`} className="font-semibold text-gray-800 hover:text-orange-600 transition">{c.name}</Link> : <p className="font-semibold text-gray-800">{c.name}</p>}
+                          {c.slug ? <Link href={collegeHref(c.slug)} className="font-semibold text-gray-800 hover:text-orange-600 transition">{c.name}</Link> : <p className="font-semibold text-gray-800">{c.name}</p>}
                           {c.fees > 0 && <p className="text-xs text-gray-400">Fees: {fmt(c.fees)}</p>}
                         </div>
                       </div>
@@ -375,6 +381,7 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
           </div>
         </div>
       </div>
+      <PageContent path={`/courses/${slug}`} faqSchema={!course.faqs?.length} />
     </div>
   )
 }

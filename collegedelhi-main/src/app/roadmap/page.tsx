@@ -1,13 +1,14 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Suspense } from "react"
 import Link from "next/link"
 import type { Metadata } from "next"
 import { Compass, PhoneCall, FileText } from "lucide-react"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import { RM } from "@/components/roadmap/theme"
 import { ROADMAPS } from "@/data/roadmaps"
 import RoadmapExplorer from "@/components/roadmap/RoadmapExplorer"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Class 9–12 Study Roadmaps 2026 — Stream, Subjects, Exams & Careers",
   description:
     "Pick your class and stream to get a month-by-month roadmap: subjects, exam calendar, career paths with salary ranges, and the Delhi NCR colleges each stream leads to.",

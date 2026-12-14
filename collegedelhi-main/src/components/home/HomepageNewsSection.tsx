@@ -14,64 +14,6 @@ export interface NewsArticle {
   category: string
 }
 
-// ── Static fallback article data ────────────────────────────────────────────
-const STATIC_ARTICLES: NewsArticle[] = [
-  {
-    slug:     "best-btech-colleges-delhi-2026",
-    title:    "Top 10 Best BTech colleges in Delhi 2026: Rankings, Fees & Placements",
-    author:   "CollegeDelhi Editorial",
-    date:     "15 Jan, 2026",
-    readTime: "8 min",
-    category: "Engineering",
-  },
-  {
-    slug:     "mba-colleges-delhi-fees-placements-2026",
-    title:    "Best MBA colleges in Delhi 2026: Fees, CAT Cutoff & Placements",
-    author:   "MBA Expert Team",
-    date:     "20 Jan, 2026",
-    readTime: "10 min",
-    category: "MBA",
-  },
-  {
-    slug:     "JEE Main-2026-preparation-strategy",
-    title:    "JEE Main 2026: Complete Preparation Strategy, Syllabus & Scoring Tips",
-    author:   "Academic Expert",
-    date:     "1 Feb, 2026",
-    readTime: "12 min",
-    category: "Exams",
-  },
-  {
-    slug:     "top-10-engineering-colleges-delhi-2026-nirf-rankings",
-    title:    "Delhi Engineering Colleges NIRF Rankings 2026 — Full List with Fees",
-    author:   "Rankings Desk",
-    date:     "5 Feb, 2026",
-    readTime: "7 min",
-    category: "Rankings",
-  },
-  {
-    slug:     "government-vs-private-college-fees-delhi-2026",
-    title:    "Government vs Private College Fees in Delhi 2026 — Worth the Cost?",
-    author:   "Finance Expert",
-    date:     "10 Feb, 2026",
-    readTime: "9 min",
-    category: "Fees",
-  },
-]
-
-// ── Sidebar news items ────────────────────────────────────────────────────
-const POPULAR_NEWS = [
-  { title: "JEE Main 2026 Result Date Announced — Check Scorecard Now", date: "15 May, 2026" },
-  { title: "DTU Delhi Admission 2026 Open — Direct Admission Process", date: "14 May, 2026" },
-  { title: "CAT 2026 Registration Opens — FMS Delhi, MDI Gurgaon Accept CAT Score", date: "13 May, 2026" },
-  { title: "NSP Delhi Scholarship Scholarship 2026: Apply Before June 30 Deadline", date: "12 May, 2026" },
-  { title: "JEE Advanced 2026 Cutoff for Delhi Colleges Released", date: "11 May, 2026" },
-  { title: "NEET UG 2026: AIIMS Delhi Seat Matrix & Cutoff Prediction", date: "10 May, 2026" },
-  { title: "Amity University Delhi Launches New AI & Robotics B.Tech Programme 2026", date: "9 May, 2026" },
-  { title: "IIIT Delhi Placement 2026: 100% Placement with ₹8.5 LPA Avg", date: "8 May, 2026" },
-  { title: "CAT 2026 Cutoff: FMS Delhi Expects 97 Percentile", date: "7 May, 2026" },
-  { title: "NSUT Delhi Admissions 2026: Fee Structure & Seats Announced", date: "6 May, 2026" },
-]
-
 const CATEGORY_COLORS: Record<string, string> = {
   Engineering: "bg-blue-100 text-blue-700",
   MBA:         "bg-red-100 text-red-800",
@@ -92,15 +34,15 @@ function Avatar({ title, size = "md" }: { title: string; size?: "sm" | "md" }) {
 }
 
 interface HomepageNewsSectionProps {
-  /** Live articles from the server. Falls back to static data when absent. */
+  /** Live articles from the server. The section is hidden when there are none. */
   articles?: NewsArticle[]
 }
 
 export default function HomepageNewsSection({ articles }: HomepageNewsSectionProps) {
   const scrollRef = useRef<HTMLDivElement>(null)
-  // Use live articles when provided, otherwise fall back to static
-  const isFallback = !(articles && articles.length > 0)
-  const ARTICLES = isFallback ? STATIC_ARTICLES : articles!
+  const ARTICLES = articles ?? []
+
+  if (ARTICLES.length === 0) return null
 
   return (
     <section className="py-10 bg-white border-t border-gray-100">
@@ -137,7 +79,7 @@ export default function HomepageNewsSection({ articles }: HomepageNewsSectionPro
               {ARTICLES.map((article, i) => (
                 <Link
                   key={article.slug}
-                  href={isFallback ? "/blog" : `/blog/${article.slug}`}
+                  href={`/blog/${article.slug}`}
                   className="group flex items-start gap-3 py-3.5 hover:bg-red-50/40 -mx-2 px-2 rounded-xl transition-colors"
                 >
                   {/* Index badge */}
@@ -226,10 +168,10 @@ export default function HomepageNewsSection({ articles }: HomepageNewsSectionPro
                   onMouseEnter={() => { if (scrollRef.current) scrollRef.current.style.animationPlayState = "paused" }}
                   onMouseLeave={() => { if (scrollRef.current) scrollRef.current.style.animationPlayState = "running" }}
                 >
-                  {[...POPULAR_NEWS, ...POPULAR_NEWS].map((news, i) => (
+                  {[...ARTICLES, ...ARTICLES].map((news, i) => (
                     <Link
                       key={i}
-                      href="/news"
+                      href={`/blog/${news.slug}`}
                       className="group flex items-start gap-2.5 px-3 py-2.5 hover:bg-red-50 transition-colors border-b border-gray-50"
                     >
                       <Avatar title={news.title} size="sm" />

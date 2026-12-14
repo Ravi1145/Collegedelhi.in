@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "MDI Gurgaon 2026: ₹22.5L Fees, ₹26 LPA Avg, 97%ile Cutoff",
   absoluteTitle: true,
   description: "MDI Gurgaon (NIRF #9) PGDM 2026: ₹22.5L total fees, ₹26 LPA average and ₹73 LPA highest package, CAT 97+ percentile cutoff, WAT-PI and deadlines.",
@@ -82,7 +84,7 @@ export default function MDIGurgaonPage() {
               <span className="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full font-semibold">Autonomous — Haryana</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              MDI Gurgaon — PGDM Admission 2026
+              MDI Gurgaon — PGDM Admission {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
               India's #9 ranked B-school (NIRF 2024). MDI Gurgaon PGDM: CAT 97+ percentile, ₹22.5L total fees, ₹26 LPA average placement. Located in Gurgaon's corporate hub with McKinsey, Goldman Sachs, and HUL as top recruiters.

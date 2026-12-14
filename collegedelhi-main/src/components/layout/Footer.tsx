@@ -1,3 +1,4 @@
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import { Mail, Phone, MapPin } from "lucide-react"
 
@@ -166,15 +167,15 @@ const footerLinks = {
     { label: "CET Colleges Delhi",                 href: "/cet-colleges-delhi" },
     { label: "DU Colleges Delhi",                  href: "/du-colleges-delhi" },
     { label: "IPU Colleges Delhi",                 href: "/ipu-colleges-delhi" },
-    { label: "Cutoffs 2026",                       href: "/cutoffs" },
-    { label: "JEE Main Cutoff 2026",              href: "/cutoffs/jee-main" },
-    { label: "NEET Cutoff 2026",                  href: "/cutoffs/neet" },
-    { label: "CAT Cutoff MBA 2026",               href: "/cutoffs/cat" },
-    { label: "IPU CET Cutoff 2026",               href: "/cutoffs/ipu-cet" },
-    { label: "CLAT Cutoff Delhi 2026",            href: "/cutoffs/clat" },
+    { label: `Cutoffs ${admissionYear()}`,                       href: "/cutoffs" },
+    { label: `JEE Main Cutoff ${admissionYear()}`,              href: "/cutoffs/jee-main" },
+    { label: `NEET Cutoff ${admissionYear()}`,                  href: "/cutoffs/neet" },
+    { label: `CAT Cutoff MBA ${admissionYear()}`,               href: "/cutoffs/cat" },
+    { label: `IPU CET Cutoff ${admissionYear()}`,               href: "/cutoffs/ipu-cet" },
+    { label: `CLAT Cutoff Delhi ${admissionYear()}`,            href: "/cutoffs/clat" },
     { label: "Delhi Admission Calendar 2026",      href: "/delhi-college-admission-calendar-2026" },
     { label: "Admission Deadline Tracker",         href: "/delhi-admission-deadline-tracker-2026" },
-    { label: "Scholarships 2026",                  href: "/scholarships" },
+    { label: `Scholarships ${admissionYear()}`,                  href: "/scholarships" },
     { label: "Free Counselling",                   href: "/counselling" },
   ],
   "Tools & Resources": [
@@ -199,8 +200,8 @@ const footerLinks = {
 }
 
 const seoLinks = [
-  { label: "Best Colleges in Delhi 2026",          href: "/best-colleges-in-delhi" },
-  { label: "Top Colleges in Delhi 2026",           href: "/best-colleges-in-delhi" },
+  { label: `Best Colleges in Delhi ${admissionYear()}`,          href: "/best-colleges-in-delhi" },
+  { label: `Top Colleges in Delhi ${admissionYear()}`,           href: "/best-colleges-in-delhi" },
   { label: "Best BTech College in Delhi",          href: "/engineering-colleges-delhi" },
   { label: "Best MBA College in Delhi",            href: "/mba-colleges-delhi" },
   { label: "Top 10 Engineering Colleges Delhi",    href: "/engineering-colleges-delhi" },
@@ -210,8 +211,8 @@ const seoLinks = [
   { label: "Top 10 Medical Colleges Delhi",        href: "/medical-colleges-delhi" },
   { label: "Private Engineering Colleges Delhi",   href: "/private-engineering-colleges-delhi" },
   { label: "Private MBA Colleges Delhi",           href: "/private-mba-colleges-delhi" },
-  { label: "Engineering Placement Delhi 2026",     href: "/engineering-colleges-delhi-placement" },
-  { label: "MBA Placement Delhi 2026",             href: "/mba-colleges-delhi-placement" },
+  { label: `Engineering Placement Delhi ${admissionYear()}`,     href: "/engineering-colleges-delhi-placement" },
+  { label: `MBA Placement Delhi ${admissionYear()}`,             href: "/mba-colleges-delhi-placement" },
   { label: "Low Fee Engineering Colleges Delhi",   href: "/low-fees-engineering-colleges-delhi" },
   { label: "Low Fee MBA Colleges Delhi",           href: "/low-fees-mba-colleges-delhi" },
   { label: "Direct Admission Engineering Delhi",   href: "/direct-admission-engineering-colleges-delhi" },
@@ -222,9 +223,9 @@ const seoLinks = [
   { label: "NEET Colleges Delhi",                  href: "/neet-colleges-delhi" },
   { label: "CUET Colleges Delhi",                  href: "/cuet-colleges-delhi" },
   { label: "CAT Colleges Delhi",                   href: "/cat-colleges-delhi" },
-  { label: "Cutoffs 2026 All Exams",               href: "/cutoffs" },
+  { label: `Cutoffs ${admissionYear()} All Exams`,               href: "/cutoffs" },
   { label: "ROI Calculator Delhi",                 href: "/roi-calculator" },
-  { label: "NIRF Rankings Delhi 2026",             href: "/nirf-insights" },
+  { label: `NIRF Rankings Delhi ${admissionYear()}`,             href: "/nirf-insights" },
   { label: "Government Colleges Delhi",            href: "/government-colleges-delhi" },
   { label: "Law Colleges Delhi",                   href: "/law-colleges-delhi" },
   { label: "LLB Colleges Delhi",                   href: "/llb-colleges-delhi" },
@@ -260,21 +261,21 @@ const seoLinks = [
   { label: "Low Fee Colleges Delhi",               href: "/low-fee-colleges-delhi" },
   { label: "NAAC A+ Colleges Delhi",              href: "/naac-a-plus-colleges-delhi" },
   { label: "Top Placement Colleges Delhi",         href: "/top-placement-colleges-delhi" },
-  { label: "IIT Delhi vs DTU 2026",               href: "/iit-delhi-vs-dtu" },
-  { label: "DTU vs NSUT 2026",                    href: "/dtu-vs-nsut" },
-  { label: "NSUT vs IIIT Delhi 2026",             href: "/nsut-vs-iiit-delhi" },
-  { label: "DTU vs IIIT Delhi 2026",              href: "/dtu-vs-iiit-delhi" },
+  { label: `IIT Delhi vs DTU ${admissionYear()}`,               href: "/iit-delhi-vs-dtu" },
+  { label: `DTU vs NSUT ${admissionYear()}`,                    href: "/dtu-vs-nsut" },
+  { label: `NSUT vs IIIT Delhi ${admissionYear()}`,             href: "/nsut-vs-iiit-delhi" },
+  { label: `DTU vs IIIT Delhi ${admissionYear()}`,              href: "/dtu-vs-iiit-delhi" },
   { label: "MAIT vs MSIT Delhi",                  href: "/mait-vs-msit" },
   { label: "FMS vs IIFT Delhi",                   href: "/fms-delhi-vs-iift-delhi" },
   { label: "FMS Delhi vs MDI Gurgaon",            href: "/fms-delhi-vs-mdi-gurgaon" },
   { label: "MDI vs IMI Delhi",                    href: "/mdi-vs-imi" },
   { label: "IMI Delhi vs FORE",                   href: "/imi-delhi-vs-fore" },
   { label: "Miranda House vs LSR",                href: "/miranda-house-vs-lsr" },
-  { label: "JEE Main Cutoff Delhi 2026",          href: "/cutoffs/jee-main" },
-  { label: "NEET Cutoff Delhi 2026",              href: "/cutoffs/neet" },
-  { label: "CAT Cutoff MBA Delhi 2026",           href: "/cutoffs/cat" },
-  { label: "IPU CET Cutoff 2026",                 href: "/cutoffs/ipu-cet" },
-  { label: "CLAT Cutoff Delhi 2026",              href: "/cutoffs/clat" },
+  { label: `JEE Main Cutoff Delhi ${admissionYear()}`,          href: "/cutoffs/jee-main" },
+  { label: `NEET Cutoff Delhi ${admissionYear()}`,              href: "/cutoffs/neet" },
+  { label: `CAT Cutoff MBA Delhi ${admissionYear()}`,           href: "/cutoffs/cat" },
+  { label: `IPU CET Cutoff ${admissionYear()}`,                 href: "/cutoffs/ipu-cet" },
+  { label: `CLAT Cutoff Delhi ${admissionYear()}`,              href: "/cutoffs/clat" },
   { label: "MBA Finance Colleges Delhi",          href: "/mba-in-finance-delhi" },
   { label: "MBA Marketing Colleges Delhi",        href: "/mba-in-marketing-delhi" },
   { label: "MBA Business Analytics Delhi",        href: "/mba-in-business-analytics-delhi" },
@@ -383,7 +384,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-gray-500">
-            &copy; 2026 collegedelhi.in &middot; All rights reserved &middot; AI-powered college discovery for Delhi
+            &copy; {new Date().getFullYear()} collegedelhi.in &middot; All rights reserved &middot; AI-powered college discovery for Delhi
           </p>
           <div className="flex items-center gap-5 text-xs text-gray-500">
             <Link href="/privacy"           className="hover:text-gray-300 transition-colors">Privacy Policy</Link>

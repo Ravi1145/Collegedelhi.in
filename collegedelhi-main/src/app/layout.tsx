@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next"
+import { forAdmissionYear } from "@/lib/text"
 import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google"
 import "./globals.css"
 import Header from "@/components/layout/Header"
@@ -10,6 +11,7 @@ import { CompareFloatingBar } from "@/components/ui/CompareButton"
 import LeadWidgets from "@/components/leads/LeadWidgets"
 import LeadBar from "@/components/leads/LeadBar"
 import { SITE_URL } from "@/lib/site"
+import TrackingTags from "@/components/layout/TrackingTags"
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -30,40 +32,40 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Best Colleges in Delhi 2026 | CollegeDelhi - AI-Powered Discovery",
+    default: forAdmissionYear("Best Colleges in Delhi 2026 | CollegeDelhi - AI-Powered Discovery"),
     template: "%s",
   },
   description: "India's AI-powered college discovery portal for Delhi. Find and compare engineering, MBA, medical, and arts colleges in Delhi with real fees, placements, NAAC grades, and student reviews.",
   keywords: [
     "colleges in Delhi",
-    "colleges in Delhi 2026",
+    forAdmissionYear("colleges in Delhi 2026"),
     "best college in Delhi",
-    "best college in Delhi 2026",
-    "best colleges in Delhi 2026",
-    "top colleges in Delhi 2026",
+    forAdmissionYear("best college in Delhi 2026"),
+    forAdmissionYear("best colleges in Delhi 2026"),
+    forAdmissionYear("top colleges in Delhi 2026"),
     "engineering colleges Delhi",
-    "engineering colleges in Delhi 2026",
-    "best engineering college in Delhi 2026",
+    forAdmissionYear("engineering colleges in Delhi 2026"),
+    forAdmissionYear("best engineering college in Delhi 2026"),
     "mba colleges Delhi",
-    "best mba colleges in Delhi 2026",
-    "medical colleges Delhi 2026",
-    "arts colleges in Delhi 2026",
-    "bca colleges in Delhi 2026",
-    "bba colleges in Delhi 2026",
-    "naac a+ colleges in Delhi 2026",
-    "nirf ranked colleges Delhi 2026",
-    "college admission Delhi 2026",
-    "du colleges Delhi 2026",
+    forAdmissionYear("best mba colleges in Delhi 2026"),
+    forAdmissionYear("medical colleges Delhi 2026"),
+    forAdmissionYear("arts colleges in Delhi 2026"),
+    forAdmissionYear("bca colleges in Delhi 2026"),
+    forAdmissionYear("bba colleges in Delhi 2026"),
+    forAdmissionYear("naac a+ colleges in Delhi 2026"),
+    forAdmissionYear("nirf ranked colleges Delhi 2026"),
+    forAdmissionYear("college admission Delhi 2026"),
+    forAdmissionYear("du colleges Delhi 2026"),
     "delhi university colleges",
-    "ip university affiliated colleges 2026",
-    "government colleges in Delhi 2026",
-    "private colleges in Delhi 2026",
-    "top 10 colleges in Delhi 2026",
-    "colleges in Delhi with fees 2026",
-    "low fee colleges Delhi 2026",
-    "DTU Delhi admission 2026",
-    "NSUT Delhi admission 2026",
-    "AIIMS Delhi admission 2026",
+    forAdmissionYear("ip university affiliated colleges 2026"),
+    forAdmissionYear("government colleges in Delhi 2026"),
+    forAdmissionYear("private colleges in Delhi 2026"),
+    forAdmissionYear("top 10 colleges in Delhi 2026"),
+    forAdmissionYear("colleges in Delhi with fees 2026"),
+    forAdmissionYear("low fee colleges Delhi 2026"),
+    forAdmissionYear("DTU Delhi admission 2026"),
+    forAdmissionYear("NSUT Delhi admission 2026"),
+    forAdmissionYear("AIIMS Delhi admission 2026"),
     "FMS Delhi MBA admission",
   ],
   authors: [{ name: "CollegeDelhi Editorial Team" }],
@@ -98,7 +100,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "CollegeDelhi - Best Colleges in Delhi 2026",
+        alt: forAdmissionYear("CollegeDelhi - Best Colleges in Delhi 2026"),
       },
     ],
   },
@@ -164,7 +166,7 @@ export default async function RootLayout({
           "@type": "WebSite",
           "name": "CollegeDelhi",
           "url": SITE_URL,
-          "description": "Find and compare the best colleges in Delhi 2026 — engineering, MBA, medical, law, arts, BCA. Real fees, NAAC grades, NIRF rankings, cutoffs, and placements.",
+          "description": forAdmissionYear("Find and compare the best colleges in Delhi 2026 — engineering, MBA, medical, law, arts, BCA. Real fees, NAAC grades, NIRF rankings, cutoffs, and placements."),
           "publisher": {
             "@type": "Organization",
             "name": "CollegeDelhi"
@@ -183,7 +185,7 @@ export default async function RootLayout({
       <body className="min-h-full flex flex-col font-dm-sans bg-white">
         <ChromeGate
           before={<><LeadBar /><Header menu={navMenu} /></>}
-          after={<><Footer /><AIChatWidget /><CompareFloatingBar /><LeadWidgets /></>}
+          after={<><Footer /><AIChatWidget /><CompareFloatingBar /><LeadWidgets /><TrackingTags /></>}
         >
           {children}
         </ChromeGate>

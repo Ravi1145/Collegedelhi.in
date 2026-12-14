@@ -1,9 +1,11 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { cutoffsData, examLabels, streamLabels } from "@/data/cutoffs"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "JEE Main JEE NEET Cutoffs for Delhi Colleges 2026",
   description: "Year-wise cutoffs (2020–2026) for top Delhi colleges. JEE Main, NEET, CAT cutoffs for DTU Delhi, NSUT, IIIT Delhi, FMS Delhi, AIIMS",
   path: "/cutoffs",
@@ -81,7 +83,7 @@ export default function CutoffsPage() {
               <span className="text-white">Cutoffs 2026</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Delhi College Cutoffs 2026
+              Delhi College Cutoffs {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl mb-5">
               Year-wise cutoffs (2020–2026) for JEE Main, JEE, NEET, SNAP & CAT at top Delhi colleges. Check your admission chances across all categories.

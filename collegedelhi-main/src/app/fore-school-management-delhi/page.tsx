@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FORE School Delhi PGDM 2026: ₹16.5L Fees, ₹12 LPA Avg",
   absoluteTitle: true,
   description: "FORE School of Management Delhi PGDM 2026: ₹16.5L total fees, ₹12–13.5 LPA average across 4 programmes, CAT cutoff 80–85 percentile. Admission guide.",
@@ -60,7 +62,7 @@ export default function FORESchoolManagementDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

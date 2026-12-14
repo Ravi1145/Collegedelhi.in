@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IMI Delhi vs LBSIM Delhi 2026",
   description: "IMI Delhi vs LBSIM (Lal Bahadur Shastri Institute of Management) 2026: fees (₹22L vs ₹12.5L), CAT cutoff, average placements (₹17 LPA vs ₹10.5 LPA), campus",
   path: "/imi-delhi-vs-lbsim",
@@ -115,7 +117,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">IMI Delhi vs LBSIM Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMI Delhi vs LBSIM Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMI Delhi vs LBSIM Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">IMI Delhi vs LBSIM (Lal Bahadur Shastri Institute of Management) 2026: fees (₹22L vs ₹12.5L), CAT cutoff, average placements (₹17 LPA vs ₹10.5 LPA), campus, accreditation comparison.</p>
         </div>
       </div>
@@ -239,7 +241,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"FMS vs IMI Delhi","href":"/fms-vs-imi-delhi"},{"label":"MDI vs IMI","href":"/mdi-vs-imi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"LBSIM Delhi Admission 2026","href":"/lbsim-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/imi-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"FMS vs IMI Delhi","href":"/fms-vs-imi-delhi"},{"label":"MDI vs IMI","href":"/mdi-vs-imi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"LBSIM Delhi Admission 2026","href":"/lbsim-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/international-management-institute-new-delhi"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

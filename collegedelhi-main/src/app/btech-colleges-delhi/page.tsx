@@ -1,11 +1,13 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 import DeepGuide from "@/components/seo/DeepGuide"
 import { btechGuide } from "@/data/deepGuides"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BTech Colleges in Delhi 2026",
   description: "Top BTech colleges in Delhi 2026: DTU (₹80K/yr, ₹12 LPA), NSUT, IIIT Delhi, NIT Delhi. JEE Main cutoffs, fees ₹80K–4.8L/yr, NAAC grades compared.",
   path: "/btech-colleges-delhi",
@@ -30,7 +32,7 @@ export const metadata: Metadata = genMeta({
 export const revalidate = 300
 
 const colleges = [
-  { name: "Delhi Technological University (DTU)", location: "Bawana Road, Rohini, Delhi", naac: "A++", fees: "₹80K–1.8L/yr", placement: "₹18 LPA avg", slug: "dtu-delhi-delhi-technological-university" },
+  { name: "Delhi Technological University (DTU)", location: "Bawana Road, Rohini, Delhi", naac: "A++", fees: "₹80K–1.8L/yr", placement: "₹18 LPA avg", slug: "dtu-delhi" },
   { name: "NSUT — Netaji Subhas University of Technology", location: "Dwarka Sector 3, Delhi", naac: "A+", fees: "₹1.4L–1.9L/yr", placement: "₹16 LPA avg", slug: "nsut-delhi" },
   { name: "IIIT Delhi — Indraprastha Institute of Information Technology", location: "Okhla Phase III, Delhi", naac: "A+", fees: "₹1.6L–2.2L/yr", placement: "₹20 LPA avg", slug: "indraprastha-institute-of-information-technology-delhi" },
   { name: "NIT Delhi — National Institute of Technology", location: "Dwarka Sector 3, Delhi", naac: "A", fees: "₹1.5L–2.0L/yr", placement: "₹10 LPA avg", slug: "nit-delhi-national-institute-of-technology" },
@@ -72,7 +74,7 @@ export default function BtechCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

@@ -1,13 +1,16 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema, generateCourseSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema, generateCourseSchema, generateArticleSchema } from "@/lib/seo"
 import TopicalHub from "@/components/seo/TopicalHub"
 import ReviewedByline from "@/components/seo/ReviewedByline"
 import { CheckCircle, TrendingUp, Award, MapPin, ExternalLink, BookOpen } from "lucide-react"
 
 const LAST_UPDATED = "June 2026"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Engineering Colleges in Delhi 2026",
   description: "Top 12 engineering colleges in Delhi 2026 — DTU (NIRF 49), NSUT, IGDTUW, IIT Delhi, Amity, Jamia Millia",
   path: "/engineering-colleges-delhi",
@@ -66,7 +69,7 @@ export default function EngineeringCollegesDelhiPage() {
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs)
   const itemListSchema = generateItemListSchema(colleges.map(c => ({
     name: c.name,
-    url: `/colleges/${c.slug}`,
+    url: collegeHref(c.slug),
     description: `${c.type} | NIRF ${c.nirf ?? "N/A"} | NAAC ${c.naac} | ${c.fees} | ${c.placement}`,
   })))
 
@@ -108,7 +111,7 @@ export default function EngineeringCollegesDelhiPage() {
           </nav>
           <ReviewedByline lastUpdated={LAST_UPDATED} />
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Best Engineering Colleges in Delhi 2026
+            Best Engineering Colleges in Delhi {admissionYear()}
           </h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             There are 12+ government and private engineering colleges in Delhi. The top options are DTU (NIRF 49), NSUT (NIRF 52), IGDTUW, IIT Delhi, and IIIT Delhi — all admitting through JEE Main via JAC Delhi counselling.
@@ -166,7 +169,7 @@ export default function EngineeringCollegesDelhiPage() {
                   <td className="px-4 py-3 text-green-700 font-semibold whitespace-nowrap">{c.placement.split("|")[0].trim()}</td>
                   <td className="px-4 py-3 text-gray-600 whitespace-nowrap">{c.exam}</td>
                   <td className="px-4 py-3">
-                    <Link href={`/colleges/${c.slug}`} className="text-red-700 hover:underline text-xs font-semibold flex items-center gap-1 whitespace-nowrap">
+                    <Link href={collegeHref(c.slug)} className="text-red-700 hover:underline text-xs font-semibold flex items-center gap-1 whitespace-nowrap">
                       Details <ExternalLink className="w-3 h-3" />
                     </Link>
                   </td>

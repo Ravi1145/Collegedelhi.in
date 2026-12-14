@@ -1,8 +1,10 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "DTU vs IIIT Delhi 2026 — Which is Better for CS?",
   description: "DTU vs IIIT Delhi detailed comparison 2026: JEE Main cutoff, CSE placements, fees, research culture, campus life",
   path: "/dtu-vs-iiit-delhi",
@@ -61,7 +63,7 @@ export default function DTUvsIIITDelhiPage() {
             <Link href="/compare" className="hover:text-white">Compare</Link><span>/</span>
             <span className="text-white">DTU vs IIIT Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">DTU vs IIIT Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">DTU vs IIIT Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">A data-driven comparison for students who get CSE/IT at both DTU (NIRF 49) and IIIT Delhi (NIRF 81) — covering placements, fees, research, campus, and career outcomes.</p>
         </div>
       </div>

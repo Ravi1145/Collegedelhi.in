@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 Best MBA International Business Colleges in Delhi 2026",
   absoluteTitle: true,
   description: "6 MBA International Business colleges in Delhi NCR: IIFT, FMS, MDI, FORE, IMI, BIMTECH. Fees ₹2.4L–₹22.5L, avg packages ₹10–32 LPA. Compare cutoffs.",
@@ -62,7 +64,7 @@ export default function MBAInternationalBusinessDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

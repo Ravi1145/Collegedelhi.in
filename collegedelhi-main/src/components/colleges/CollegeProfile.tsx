@@ -1,4 +1,6 @@
 "use client"
+import { admissionYear } from "@/lib/text"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect } from "react"
 import Image from "next/image"
 import dynamic from "next/dynamic"
@@ -370,7 +372,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 {/* GEO Content Block — AI-readable direct answers */}
                 <section className="geo-content bg-blue-50 rounded-2xl border border-blue-100 p-6 text-sm text-gray-700 leading-relaxed space-y-3">
                   <h2 className="font-bold text-gray-900 text-base">
-                    {college.name} — Key Facts for 2026
+                    {college.name} — Key Facts for {admissionYear()}
                   </h2>
                   <p>
                     <strong>{college.name}</strong> ({college.shortName}) is a {college.type.toLowerCase()} college
@@ -529,7 +531,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 {tabShows(["admissions"]) && (<>
                 {/* Admission Process */}
                 {details?.admission_process?.length ? (
-                  <SectionCard id="sec-admissions" title="Admission Process 2026" icon={CheckCircle2}>
+                  <SectionCard id="sec-admissions" title={`Admission Process ${admissionYear()}`} icon={CheckCircle2}>
                     <div className="space-y-3">
                       {details.admission_process.map((step, i) => (
                         <div key={i} className="flex gap-3">
@@ -1188,7 +1190,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
                 </div>
                 <div className="divide-y divide-gray-50">
                   {featuredColleges.map((c: any, i: number) => (
-                    <Link key={c.slug} href={`/colleges/${c.slug}`}
+                    <Link key={c.slug} href={collegeHref(c.slug)}
                       className="flex items-center gap-3 px-4 py-3 hover:bg-orange-50/40 transition-colors group">
                       <span className="text-xs font-extrabold text-gray-400 w-5 shrink-0">{i + 1}</span>
                       <div className="flex-1 min-w-0">
@@ -1261,7 +1263,7 @@ export default function CollegeProfile({ college, details }: CollegeProfileProps
           <h2 className="text-base font-semibold text-gray-700 mb-4">Related Searches</h2>
           <div className="flex flex-wrap gap-2">
             {([
-              { label: `Best ${college.stream} colleges in Delhi`, href: `/${college.stream.toLowerCase().replace(/[^a-z]/g, '-')}-colleges-delhi` },
+              { label: `Best ${college.stream} colleges in Delhi`, href: `/colleges?stream=${encodeURIComponent(college.stream)}` },
               typePageHref(college.type) ? { label: `${college.type} colleges in Delhi`, href: typePageHref(college.type)! } : null,
               { label: "Colleges with Best Placements in Delhi", href: "/top-placement-colleges-delhi" },
               { label: "NAAC A+ Colleges in Delhi", href: "/naac-a-plus-colleges-delhi" },

@@ -1,6 +1,5 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import TopRankedFinderTool from "@/components/tools/TopRankedFinderTool"
 import ToolPageSections, { toolFaqSchema } from "@/components/tools/ToolPageSections"
 import { TOOL_CONTENT, TOOL_NAMES } from "@/components/tools/toolPageContent"
@@ -8,7 +7,7 @@ import { Award } from "lucide-react"
 
 const KEY = "top-ranked-colleges"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Ranked Colleges in Delhi — NIRF, Rating & Placement",
   description: "Find the top-ranked colleges in Delhi by NIRF rank, student rating or placement. Filter by stream to see the best colleges, with CollegeDelhi recommended picks.",
   path: "/top-ranked-colleges",
@@ -29,8 +28,7 @@ export default function TopRankedCollegesPage() {
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8"><TopRankedFinderTool /></div>
       <ToolPageSections toolName={TOOL_NAMES[KEY]} content={TOOL_CONTENT[KEY]} />
-      <Script
-        id="tool-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolFaqSchema(TOOL_CONTENT[KEY].faqs)) }}
       />

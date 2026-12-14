@@ -1,5 +1,7 @@
 import { MetadataRoute } from "next"
-import { getAllColleges, getAllBlogs, getAllExams, getAllCourses } from "@/lib/db"
+import { BACKEND_URL, backendFetch } from "@/lib/backend"
+import { getRedirects } from "@/lib/redirect"
+import { courses as staticCourses } from "@/data/courses"
 import { getAllCutoffParams } from "@/data/cutoffs"
 import { SITE_URL } from "@/lib/site"
 import { ROADMAPS } from "@/data/roadmaps"
@@ -10,6 +12,25 @@ const BASE_URL = SITE_URL
 // Use real content dates — update these only when content actually changes
 const CONTENT_DATE = new Date("2026-06-22")
 const STATIC_DATE  = new Date("2026-06-11")
+
+// Built on request from the database (reads are cached), so published content appears without a rebuild.
+export const dynamic = "force-dynamic"
+
+const CONFIG_REDIRECTS = ["/top-colleges-in-delhi", "/top-engineering-colleges-delhi", "/top-10-engineering-colleges-in-delhi", "/best-mba-colleges-delhi",
+  "/top-10-mba-colleges-in-delhi", "/top-10-medical-colleges-in-delhi", "/fms-vs-iift", "/engineering-admission-delhi-without-jee"]
+
+async function records(resource: "colleges" | "blogs" | "exams" | "courses"): Promise<MetadataRoute.Sitemap> {
+  const out: MetadataRoute.Sitemap = []
+  for (let page = 1; page <= 100; page++) {
+    const res = await backendFetch(`${BACKEND_URL}/${resource}?limit=200&page=${page}`, { next: { revalidate: 3600 } })
+    if (!res.ok) throw new Error(`sitemap: ${resource} unavailable`)   // better a retry by Google than a half-empty map
+    const { data, totalPages } = await res.json()
+    for (const r of data as { slug: string; updatedAt?: string }[])
+      if (!r.slug.includes("test")) out.push({ url: `${BASE_URL}/${resource === "blogs" ? "blog" : resource}/${r.slug}`, lastModified: r.updatedAt ? new Date(r.updatedAt) : CONTENT_DATE })
+    if (page >= (totalPages ?? 1)) break
+  }
+  return out
+}
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
@@ -42,49 +63,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/terms`,                    lastModified: new Date("2025-01-01") },
   ]
 
-  // College detail pages
-  let collegeSlugs: string[] = []
-  try {
-    const { colleges } = await getAllColleges({ status: 'published', limit: 500 })
-    collegeSlugs = colleges.map(c => c.slug).filter(s => !s.includes('test'))
-  } catch { /* fall through */ }
-  const collegePages: MetadataRoute.Sitemap = collegeSlugs.map(slug => ({
-    url: `${BASE_URL}/colleges/${slug}`,
-    lastModified: CONTENT_DATE,
-  }))
-
-  // Blog pages
-  let blogSlugs: string[] = []
-  try {
-    const { blogs } = await getAllBlogs({ limit: 500 })
-    blogSlugs = blogs.map(b => b.slug)
-  } catch { /* fall through */ }
-  const blogPages: MetadataRoute.Sitemap = blogSlugs.map(slug => ({
-    url: `${BASE_URL}/blog/${slug}`,
-    lastModified: CONTENT_DATE,
-  }))
-
-  // Exam detail pages
-  let examSlugs: string[] = []
-  try {
-    const { exams } = await getAllExams({ limit: 100 })
-    examSlugs = exams.map(e => e.slug)
-  } catch { /* fall through */ }
-  const examPages: MetadataRoute.Sitemap = examSlugs.map(slug => ({
-    url: `${BASE_URL}/exams/${slug}`,
-    lastModified: CONTENT_DATE,
-  }))
-
-  // Course detail pages
-  let courseSlugs: string[] = []
-  try {
-    const { courses } = await getAllCourses({ limit: 200 })
-    courseSlugs = courses.map(c => c.slug)
-  } catch { /* fall through */ }
-  const coursePages: MetadataRoute.Sitemap = courseSlugs.map(slug => ({
-    url: `${BASE_URL}/courses/${slug}`,
-    lastModified: CONTENT_DATE,
-  }))
+  // Everything published in the database, with its real last-change date
+  const [collegePages, blogPages, examPages, courseRows] = await Promise.all([
+    records("colleges"), records("blogs"), records("exams"), records("courses"),
+  ])
+  const known = new Set(courseRows.map(r => r.url))
+  const coursePages = [
+    ...courseRows,
+    ...staticCourses.map(c => ({ url: `${BASE_URL}/courses/${c.slug}`, lastModified: CONTENT_DATE })).filter(r => !known.has(r.url)),
+  ]
 
   // Delhi SEO landing pages
   const seoPages: MetadataRoute.Sitemap = [
@@ -296,5 +283,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const roadmapPages: MetadataRoute.Sitemap = ROADMAPS.map(r => ({ url: `${BASE_URL}/roadmap/${r.slug}`, lastModified: CONTENT_DATE }))
 
-  return [...staticPages, ...roadmapPages, ...seoPages, ...ncrPages, ...universityPages, ...newPages, ...orphanPages, ...comparisonPages, ...cutoffExamPages, ...cutoffCollegePages, ...collegePages, ...listingPages, ...blogPages, ...examPages, ...coursePages]
+  const all = [...staticPages, ...roadmapPages, ...seoPages, ...ncrPages, ...universityPages, ...newPages, ...orphanPages, ...comparisonPages, ...cutoffExamPages, ...cutoffCollegePages, ...collegePages, ...listingPages, ...blogPages, ...examPages, ...coursePages]
+
+  // Leave out anything that redirects (admin rules and next.config) and never list a URL twice
+  const moved = new Set([...(await getRedirects()).map(r => r.from), ...CONFIG_REDIRECTS])
+  const seen = new Set<string>()
+  return all.filter(({ url }) => {
+    const path = url.slice(BASE_URL.length) || "/"
+    if (moved.has(path) || seen.has(url)) return false
+    seen.add(url)
+    return true
+  })
 }

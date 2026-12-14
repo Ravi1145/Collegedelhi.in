@@ -1,4 +1,5 @@
 ﻿"use client"
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { useState } from "react"
 import { ChevronRight, GraduationCap, Phone, Shield, ChevronDown } from "lucide-react"
@@ -160,7 +161,7 @@ export default function SEOLandingPage({
                       <td className="px-4 py-3 font-medium text-gray-500">{i + 1}</td>
                       <td className="px-4 py-3">
                         {col.slug ? (
-                          <Link href={`/colleges/${col.slug}`} className="font-semibold text-red-700 hover:underline">
+                          <Link href={collegeHref(col.slug)} className="font-semibold text-red-700 hover:underline">
                             {col.name}
                           </Link>
                         ) : (

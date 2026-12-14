@@ -1,11 +1,13 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BA Colleges in Delhi 2026",
   description: "Top BA colleges in Delhi 2026 — Miranda House, LSR, Hindu, Hansraj. Compare BA Hons fees ₹10K–₹80K/yr, CUET cutoffs and career options after BA.",
   path: "/ba-colleges-delhi",
@@ -66,7 +68,7 @@ export default function BACollegesDelhi() {
             <span>›</span>
             <span className="text-white">BA Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best BA Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best BA Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top BA Hons colleges in Delhi — Miranda House, LSR, Hindu College. Fees just ₹10K–₹16K/yr, CUET cutoffs, and career paths after BA.
           </p>

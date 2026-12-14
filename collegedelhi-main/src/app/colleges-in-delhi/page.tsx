@@ -1,12 +1,15 @@
 ﻿import type { Metadata } from "next"
+import PageContent from "@/components/seo/PageContent"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import { BookOpen, Building2, GraduationCap, MapPin, TrendingUp, Shield } from "lucide-react"
 import { seoPages } from "@/data/seoPages"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema } from "@/lib/seo"
 import InPageLinks from "@/components/seo/InPageLinks"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Delhi 2026 — Complete List, Fees & Rankings",
   description:
     "Explore all colleges in Delhi 2026. Filter by stream (Engineering, MBA, Medical, Law), type (Government, Private, Deemed), entrance exam, fees, and location",
@@ -116,7 +119,7 @@ export default function CollegesInDELHIPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-blue-700 to-blue-900 text-white py-16 px-4">
         <div className="max-w-5xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">Colleges in Delhi 2026 — Complete List &amp; Rankings</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">Colleges in Delhi {admissionYear()} — Complete List &amp; Rankings</h1>
           <p className="text-blue-100 text-xl max-w-3xl mx-auto">
             Delhi is one of India&apos;s biggest education hubs. Explore by stream, type,
             entrance exam, location, and more.
@@ -241,6 +244,7 @@ export default function CollegesInDELHIPage() {
           </div>
         </section>
       </div>
+      <PageContent path="/colleges-in-delhi" />
     </main>
     </>
   )

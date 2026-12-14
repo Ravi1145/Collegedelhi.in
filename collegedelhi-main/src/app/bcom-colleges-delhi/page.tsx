@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best B.Com Colleges in Delhi 2026",
   description: "Complete list of best B.Com colleges in Delhi 2026. SRCC, LSR, Hansraj, Shri Ram, Kamala Nehru — compare CUET cutoffs, fees, CA placements",
   path: "/bcom-colleges-delhi",
@@ -46,7 +48,7 @@ export default function BComCollegesDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

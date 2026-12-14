@@ -1,4 +1,5 @@
 ﻿"use client"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect } from "react"
 import { GraduationCap, Search, ChevronRight, MapPin, TrendingUp, Award, ExternalLink, Sparkles } from "lucide-react"
 import Link from "next/link"
@@ -238,7 +239,7 @@ export default function PredictorPage() {
                           <span className={cn("text-[11px] font-bold px-2 py-0.5 rounded-full", color)}>{label}</span>
                         </div>
                         <Link
-                          href={`/colleges/${college.slug}`}
+                          href={collegeHref(college.slug)}
                           className="flex items-center gap-1 text-xs text-red-700 font-semibold hover:underline whitespace-nowrap"
                         >
                           View Details <ExternalLink className="w-3 h-3" />

@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 Best MBA Marketing Colleges in Delhi 2026: ₹10–32 LPA",
   absoluteTitle: true,
   description: "6 MBA Marketing colleges in Delhi NCR: FMS, MDI, IMI, FORE, LBSIM, BIMTECH. Fees ₹2.4L–₹22.5L total, avg packages ₹10–32 LPA, CAT cutoffs. Compare now.",
@@ -60,7 +62,7 @@ export default function MBAMarketingDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

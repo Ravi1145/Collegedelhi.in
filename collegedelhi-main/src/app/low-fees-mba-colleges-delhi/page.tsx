@@ -1,12 +1,15 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, TrendingUp, IndianRupee } from "lucide-react"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "8 Cheapest MBA Colleges in Delhi Under ₹5 Lakh (2026)",
   absoluteTitle: true,
   description:
@@ -167,7 +170,7 @@ function CollegeFeeTable({ items, accent }: { items: FeeCollege[]; accent: "gree
         </thead>
         <tbody className="divide-y divide-gray-50">
           {items.map((c) => {
-            const detailHref = c.href ?? (c.slug ? `/colleges/${c.slug}` : "/colleges")
+            const detailHref = c.href ?? (c.slug ? collegeHref(c.slug) : "/colleges")
             return (
               <tr key={c.name} className="hover:bg-red-50/30 transition-colors">
                 <td className="px-4 py-3">
@@ -214,7 +217,7 @@ export default function LowFeesMBACollegesDELHIPage() {
               <span className="text-white">Low Fees MBA Colleges Delhi</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Cheapest MBA Colleges in Delhi 2026 — Government & Private Under ₹5 Lakh
+              Cheapest MBA Colleges in Delhi {admissionYear()} — Government & Private Under ₹5 Lakh
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               The cheapest good MBAs in Delhi are government ones: FMS Delhi costs about ₹2.43 lakh total with among India&apos;s best placements. Compare all government and private MBA options under ₹5 lakh by fees, entrance exam, and ROI.

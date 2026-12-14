@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FMS Delhi MBA 2026: ₹2.43L Fees, ₹32 LPA Avg, CAT 99+%ile",
   absoluteTitle: true,
   description: "FMS Delhi MBA 2026: ₹2.43L total fees, ₹32 LPA average and ₹75 LPA highest package, CAT cutoff 99+ percentile. Admission process, WAT-PI and deadlines.",
@@ -101,7 +103,7 @@ export default function FMSDelhiPage() {
               <span className="text-xs bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full font-semibold">Govt — DU</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              FMS Delhi — Faculty of Management Studies 2026
+              FMS Delhi — Faculty of Management Studies {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
               India's best MBA value: ₹2.43L total fees, ₹32 LPA average placement, CAT 99+ percentile cutoff. FMS Delhi is ranked #13 nationally (NIRF) and consistently places in India's top MBA colleges for ROI.

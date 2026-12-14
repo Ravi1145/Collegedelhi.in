@@ -1,6 +1,9 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema, generateArticleSchema } from "@/lib/seo"
 import TopicalHub from "@/components/seo/TopicalHub"
 import ReviewedByline from "@/components/seo/ReviewedByline"
 import DeepGuide from "@/components/seo/DeepGuide"
@@ -13,7 +16,7 @@ import { SITE_URL } from "@/lib/site"
 
 const LAST_UPDATED = "June 2026"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "10 Best MBA Colleges in Delhi 2026: Fees ₹2.4L–22.5L",
   absoluteTitle: true,
   description: "Top 10 MBA colleges in Delhi NCR for 2026: FMS, MDI, IMI, FORE, LBSIM and more. Fees ₹2.4L–₹22.5L, avg packages ₹9.5–32 LPA, CAT cutoffs. Compare now.",
@@ -86,7 +89,7 @@ export default function MBACollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -141,7 +144,7 @@ export default function MBACollegesDELHIPage() {
               </div>
               <ReviewedByline lastUpdated={LAST_UPDATED} />
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-                Best MBA colleges in Delhi 2026
+                Best MBA colleges in Delhi {admissionYear()}
               </h1>
               <p className="text-gray-300 text-lg leading-relaxed mb-6">
                 Compare top MBA colleges in Delhi NCR by NIRF ranking, CAT/XAT cutoff, total fees (₹2.4L–₹22L), average placements (₹7–32 LPA), and recruiter quality for 2026 admissions.
@@ -220,7 +223,7 @@ export default function MBACollegesDELHIPage() {
                 <li className="flex gap-2"><Star className="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5" /><span>Exam: <strong>CAT / XAT (85+ %ile)</strong></span></li>
                 <li className="flex gap-2"><Users className="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5" /><span>Recruiters: EY, KPMG, HUL, ITC, Nestle</span></li>
               </ul>
-              <Link href="/colleges/imi-delhi-international-management-institute" className="mt-4 block text-center bg-green-500 hover:bg-green-600 text-white font-semibold py-2.5 rounded-xl text-sm transition-colors">
+              <Link href="/colleges/international-management-institute-new-delhi" className="mt-4 block text-center bg-green-500 hover:bg-green-600 text-white font-semibold py-2.5 rounded-xl text-sm transition-colors">
                 View Full Profile →
               </Link>
             </div>

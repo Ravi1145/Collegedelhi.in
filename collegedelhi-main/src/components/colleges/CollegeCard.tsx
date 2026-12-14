@@ -1,5 +1,6 @@
 ﻿"use client"
 
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import Image from "next/image"
@@ -39,7 +40,7 @@ export default function CollegeCard({ college, variant = "default" }: CollegeCar
   /* ── Compact variant ── */
   if (variant === "compact") {
     return (
-      <Link href={`/colleges/${college.slug}`} className="block">
+      <Link href={collegeHref(college.slug)} className="block">
         <div className="flex items-center gap-3 p-3 bg-white rounded-xl border border-gray-100 hover:border-red-200 hover:shadow-md transition-all group">
           <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-red-600 to-red-700 flex-shrink-0 flex items-center justify-center overflow-hidden">
             {college.image ? (
@@ -84,7 +85,7 @@ export default function CollegeCard({ college, variant = "default" }: CollegeCar
   const extraCourses = college.courses.length - 3
 
   return (
-    <Link href={`/colleges/${college.slug}`} className="block group h-full">
+    <Link href={collegeHref(college.slug)} className="block group h-full">
       <article className="bg-white rounded-2xl border border-gray-100 hover:border-red-400 hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col h-full">
 
         {/* ── Header with campus image as background ── */}

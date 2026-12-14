@@ -1,11 +1,13 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Journalism Colleges in Delhi 2026",
   description: "Top journalism colleges in Delhi 2026 — LSR, Jamia MCRC, IIMC. Compare BJMC fees ₹12K–₹2.5L/yr, CUET cutoffs, media placements at NDTV, BBC, Times of India.",
   path: "/journalism-colleges-delhi",
@@ -63,7 +65,7 @@ export default function JournalismCollegesDelhi() {
             <span>›</span>
             <span className="text-white">Journalism Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Journalism Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Journalism Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top BJMC & BA Journalism colleges in Delhi — IIMC, LSR, Jamia MCRC. Fees ₹12K–₹2.5L/yr, CUET cutoffs, placements at NDTV, BBC, Times of India.
           </p>

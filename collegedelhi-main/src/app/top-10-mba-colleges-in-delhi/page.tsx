@@ -1,6 +1,9 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
 import { CheckCircle, MapPin, ExternalLink, BookOpen } from "lucide-react"
 import ReviewedByline from "@/components/seo/ReviewedByline"
 import { SITE_URL } from "@/lib/site"
@@ -9,7 +12,7 @@ const LAST_UPDATED = "June 2026"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top 10 MBA colleges in Delhi 2026",
   description:
     "Top 10 MBA colleges in Delhi 2026: FMS Delhi (₹32 LPA avg, ₹2.43L fees), MDI Gurgaon (₹26 LPA), IIFT Delhi (₹22 LPA), IMI Delhi (₹17 LPA)",
@@ -335,7 +338,7 @@ export default function Top10MBACollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -369,7 +372,7 @@ export default function Top10MBACollegesDELHIPage() {
             </nav>
             <ReviewedByline lastUpdated={LAST_UPDATED} />
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Top 10 MBA colleges in Delhi 2026 (NIRF Ranked &amp; CAT Cutoffs)
+              Top 10 MBA colleges in Delhi {admissionYear()} (NIRF Ranked &amp; CAT Cutoffs)
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Definitive ranked list of Delhi&apos;s top 10 MBA colleges for 2026. Compare NIRF rank, CAT cutoffs, total fees, average placement packages, and top recruiters — all in one place.
@@ -444,7 +447,7 @@ export default function Top10MBACollegesDELHIPage() {
                       <td className="px-3 sm:px-4 py-3 text-right text-xs font-semibold text-green-700 hidden lg:table-cell">{c.avgPackage}</td>
                       <td className="px-3 sm:px-4 py-3 text-center text-xs text-gray-500 hidden sm:table-cell">{c.exam}</td>
                       <td className="px-3 sm:px-4 py-3 text-center">
-                        <Link href={`/colleges/${c.slug}`} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
+                        <Link href={collegeHref(c.slug)} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
                           View <ExternalLink className="w-3 h-3" />
                         </Link>
                       </td>
@@ -471,7 +474,7 @@ export default function Top10MBACollegesDELHIPage() {
                     <h3 className="text-lg font-bold text-gray-900">{c.rank}. {c.name}</h3>
                     <p className="text-sm text-gray-500 flex items-center gap-1 mt-0.5"><MapPin className="w-3 h-3" /> {c.location}</p>
                   </div>
-                  <Link href={`/colleges/${c.slug}`} className="inline-flex items-center gap-2 bg-[#0A1628] text-white text-sm font-semibold px-4 py-2 rounded-xl hover:bg-[#1E3A5F] transition-colors flex-shrink-0">
+                  <Link href={collegeHref(c.slug)} className="inline-flex items-center gap-2 bg-[#0A1628] text-white text-sm font-semibold px-4 py-2 rounded-xl hover:bg-[#1E3A5F] transition-colors flex-shrink-0">
                     Full Details →
                   </Link>
                 </div>

@@ -1,5 +1,6 @@
 "use client"
 
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { Star, MapPin, IndianRupee, TrendingUp, Sparkles, ArrowRight } from "lucide-react"
 import type { College } from "@/types"
@@ -12,7 +13,7 @@ import { cn, formatFeesRange, formatCurrency, getNaacColor } from "@/lib/utils"
 export default function ToolResultCard({ college }: { college: College }) {
   const rec = !!college.isRecommended
   return (
-    <Link href={`/colleges/${college.slug}`} className="block group">
+    <Link href={collegeHref(college.slug)} className="block group">
       <article
         className={cn(
           "relative bg-white rounded-2xl border p-4 h-full flex flex-col transition-all duration-300",

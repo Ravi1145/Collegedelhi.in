@@ -1,8 +1,10 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Miranda House vs LSR 2026 — Which DU College is Better?",
   description: "Miranda House vs Lady Shri Ram College (LSR) detailed comparison 2026: CUET cutoff, NAAC grade, courses, placement, campus life, hostel",
   path: "/miranda-house-vs-lsr",
@@ -58,7 +60,7 @@ export default function MirandaHousevsLSRPage() {
             <Link href="/compare" className="hover:text-white">Compare</Link><span>/</span>
             <span className="text-white">Miranda House vs LSR</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Miranda House vs LSR 2026 — Which DU College is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Miranda House vs LSR {admissionYear()} — Which DU College is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">India's two top women's colleges — Miranda House (India's #1 college, NAAC A++) and Lady Shri Ram College (NAAC A++) — compared on CUET cutoff, streams, alumni, placement, and campus culture.</p>
         </div>
       </div>

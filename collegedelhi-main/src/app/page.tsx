@@ -1,4 +1,6 @@
 ﻿import { Metadata } from "next"
+import { admissionYear } from "@/lib/text"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
 import HeroSection from "@/components/home/HeroSection"
 import CollegeMarquee from "@/components/home/CollegeMarquee"
@@ -15,13 +17,13 @@ import ExperienceVideos from "@/components/home/ExperienceVideos"
 import QuickExploreSection from "@/components/home/QuickExploreSection"
 import HomepageNewsSection from "@/components/home/HomepageNewsSection"
 import AlumniQASection from "@/components/home/AlumniQASection"
-import { generateMetadata as genMeta, generateFAQSchema } from "@/lib/seo"
+import { generateFAQSchema } from "@/lib/seo"
 import LeadCapture from "@/components/leads/LeadCapture"
 import { getAllBlogs } from "@/lib/db"
 import type { NewsArticle } from "@/components/home/HomepageNewsSection"
 
-export const metadata: Metadata = genMeta({
-  title: "Best Colleges in Delhi 2026: MBA, BTech, Medical | CollegeDelhi",
+export const generateMetadata = staticMetadata({
+  title: `Best Colleges in Delhi ${admissionYear()}: MBA, BTech, Medical | CollegeDelhi`,
   description: "Best colleges in Delhi 2026: IIT Delhi, FMS Delhi, AIIMS, DTU, Miranda House. Compare fees (₹15K–25L/yr), placements, NAAC grades & CAT/JEE/NEET cutoffs",
   path: "/",
   keywords: [
@@ -58,19 +60,19 @@ export const metadata: Metadata = genMeta({
 })
 
 const faqData = [
-  { question: "Which is the best BTech college in Delhi in 2026?", answer: "DTU (Delhi Technological University) is the best B.Tech college in Delhi in 2026 — NIRF Rank 49, NAAC A+, fees ₹80K–1.8L/yr, average placement ₹12 LPA, highest ₹45 LPA. JEE Main cutoff: 97+ percentile for CSE. Followed by NSUT (best for CS/IT) and IIIT Delhi (NIRF #101)." },
-  { question: "What is the best MBA college in Delhi in 2026?", answer: "FMS Delhi (Faculty of Management Studies, Delhi University) is the best MBA college in Delhi with average placement of ₹32 LPA. Admission via CAT 2025 (98+ percentile). Fees: ₹2.43L total — India's best MBA value. Top recruiters: McKinsey, BCG, Goldman Sachs, Deloitte, and P&G." },
+  { question: `Which is the best BTech college in Delhi in ${admissionYear()}?`, answer: "DTU (Delhi Technological University) is the best B.Tech college in Delhi in 2026 — NIRF Rank 49, NAAC A+, fees ₹80K–1.8L/yr, average placement ₹12 LPA, highest ₹45 LPA. JEE Main cutoff: 97+ percentile for CSE. Followed by NSUT (best for CS/IT) and IIIT Delhi (NIRF #101)." },
+  { question: `What is the best MBA college in Delhi in ${admissionYear()}?`, answer: "FMS Delhi (Faculty of Management Studies, Delhi University) is the best MBA college in Delhi with average placement of ₹32 LPA. Admission via CAT 2025 (98+ percentile). Fees: ₹2.43L total — India's best MBA value. Top recruiters: McKinsey, BCG, Goldman Sachs, Deloitte, and P&G." },
   { question: "Which is the best medical college in Delhi?", answer: "AIIMS Delhi (All India Institute of Medical Sciences, NIRF Rank 1, NAAC A++) is the best medical college in Delhi with fees of just ₹1,628 for the full MBBS program. Requires 700+ NEET score. Maulana Azad Medical College (NIRF #18) is the best government option at 625+ NEET score and ₹60K–1.2L/yr fees." },
-  { question: "What are the fees for engineering colleges in Delhi 2026?", answer: "Engineering fees in Delhi 2026: IIT Delhi ₹2.24L/yr; Government colleges (DTU, NSUT) ₹1.4L–2L/yr; Central university (Jamia Millia) ₹80K–1.5L/yr; Autonomous (IIIT Delhi) ₹2.5L–3L/yr; Private deemed (Amity, Bennett) ₹2.5L–5L/yr. SC/ST students at government colleges get full fee waiver under state/central scholarship schemes." },
-  { question: "What entrance exam is required for Delhi colleges in 2026?", answer: "JEE Advanced for IIT Delhi; JEE Main (via JAC Delhi) for DTU, NSUT, IIIT Delhi, IGDTUW; NEET for AIIMS Delhi and Maulana Azad Medical College; CAT 2025 (November) for FMS Delhi, MDI Gurgaon, IMI Delhi; CUET 2026 for Delhi University colleges (Miranda House, SRCC, Hindu College); IPU CET for IP University-affiliated colleges." },
-  { question: "Which Delhi college has the highest placement package in 2026?", answer: "FMS Delhi leads with ₹32 LPA average MBA placement and McKinsey/BCG offers. For engineering, DTU Delhi has the highest average (₹12 LPA) with individual offers reaching ₹45 LPA from Goldman Sachs and Google. NSUT's CS branch sees highest median salary of ₹10 LPA with product company offers reaching ₹40+ LPA." },
-  { question: "How to get admission in DTU Delhi 2026?", answer: "For DTU Delhi 2026 admission: Score 97+ percentile in JEE Main (April–May 2026) or qualify JEE Main Session 1/2. Register on JEE Main CAP portal after results (June 2026). Fill document verification at facilitation centre. Choose DTU Delhi in preference list during JAC Delhi Round 1 (July 2026). DTU Delhi is a government college — fees are just ₹80,000–1.8L/year." },
+  { question: `What are the fees for engineering colleges in Delhi ${admissionYear()}?`, answer: "Engineering fees in Delhi 2026: IIT Delhi ₹2.24L/yr; Government colleges (DTU, NSUT) ₹1.4L–2L/yr; Central university (Jamia Millia) ₹80K–1.5L/yr; Autonomous (IIIT Delhi) ₹2.5L–3L/yr; Private deemed (Amity, Bennett) ₹2.5L–5L/yr. SC/ST students at government colleges get full fee waiver under state/central scholarship schemes." },
+  { question: `What entrance exam is required for Delhi colleges in ${admissionYear()}?`, answer: "JEE Advanced for IIT Delhi; JEE Main (via JAC Delhi) for DTU, NSUT, IIIT Delhi, IGDTUW; NEET for AIIMS Delhi and Maulana Azad Medical College; CAT 2025 (November) for FMS Delhi, MDI Gurgaon, IMI Delhi; CUET 2026 for Delhi University colleges (Miranda House, SRCC, Hindu College); IPU CET for IP University-affiliated colleges." },
+  { question: `Which Delhi college has the highest placement package in ${admissionYear()}?`, answer: "FMS Delhi leads with ₹32 LPA average MBA placement and McKinsey/BCG offers. For engineering, DTU Delhi has the highest average (₹12 LPA) with individual offers reaching ₹45 LPA from Goldman Sachs and Google. NSUT's CS branch sees highest median salary of ₹10 LPA with product company offers reaching ₹40+ LPA." },
+  { question: `How to get admission in DTU Delhi ${admissionYear()}?`, answer: "For DTU Delhi 2026 admission: Score 97+ percentile in JEE Main (April–May 2026) or qualify JEE Main Session 1/2. Register on JEE Main CAP portal after results (June 2026). Fill document verification at facilitation centre. Choose DTU Delhi in preference list during JAC Delhi Round 1 (July 2026). DTU Delhi is a government college — fees are just ₹80,000–1.8L/year." },
   { question: "What is the difference between DTU Delhi, NSUT, and IIIT Delhi?", answer: "DTU Delhi: Government, NIRF #49, NAAC A+, fees ₹80K–1.8L/yr, avg placement ₹12 LPA — best overall value. NSUT: Autonomous private, NAAC A, fees ₹1.4L–1.9L/yr, avg placement ₹7.5 LPA — best for CS/IT focus. IIIT Delhi: Autonomous, NIRF #101, NAAC A+, fees ₹1.6L–2.2L/yr, avg placement ₹8.5 LPA — best for Mechanical and Electronics. For CS/IT, DTU Delhi > NSUT > IIIT Delhi. For Mechanical, DTU Delhi > IIIT Delhi > GL Bajaj." },
-  { question: "Which is the No. 1 college in Delhi in 2026?", answer: "AIIMS Delhi holds the highest NIRF rank among Delhi colleges at #4 nationally. Among engineering colleges, DTU Delhi is #1 in Delhi (NIRF #49). Among MBA colleges, MDI Gurgaon is NIRF #9 and FMS Delhi is the lowest-fee top option (₹2.43L total). For arts and science, Miranda House College (Est. 1885) is the most prestigious. For design, Pearl Academy Delhi (SID) is ranked among India's top 5." },
-  { question: "Which colleges in Delhi are NAAC A+ accredited in 2026?", answer: "NAAC A++ colleges in Delhi (2026): IIT Delhi, AIIMS Delhi, Jamia Millia Islamia. NAAC A+ colleges: DTU Delhi, NSUT, IIIT Delhi, IGDTUW, Amity University Delhi, IMI Delhi, Miranda House, Hindu College, Gargi College, FMS Delhi, Bennett University. NAAC A++ is the highest grade indicating world-class academic standards." },
-  { question: "When does college admission start in Delhi for 2026?", answer: "Delhi college admissions 2026 timeline: JEE Main exam — April 20–May 15, 2026. NEET — May 3, 2026. JEE Main results — June 2026. JAC Delhi Round 1 (engineering) — July 2026. Arts, Commerce, Science (CUET-based) — June–July 2026. MBA (CAT/SNAP-based) — December 2026 for the 2027 batch. Direct admissions (management quota) open in July–August 2026 after JAC Delhi Rounds." },
-  { question: "Which colleges in Delhi have hostel facilities in 2026?", answer: "Top Delhi colleges with hostel in 2026: IIT Delhi (₹1.1L–1.4L/yr), DTU Delhi (₹55K–70K/yr), IIIT Delhi (₹80K–1L/yr), Amity University Delhi (₹90K–1.2L/yr), FMS Delhi (limited hostel), AIIMS Delhi (₹10K–20K/yr), Maulana Azad Medical College (₹60K–75K/yr), Miranda House (₹40K–55K/yr). Apply immediately after admission — government college hostels fill within days." },
-  { question: "What is the cheapest college in Delhi for engineering in 2026?", answer: "The cheapest engineering colleges in Delhi 2026: DTU Delhi (₹80,000/year — government), NIET Noida COE (₹1.1L/year), GL Bajaj NIET (₹1.2L/year), HMR Institute Delhi (₹95K/year). SC/ST/OBC students at government colleges get full fee waiver through state government scholarships. EBC (Economically Backward Class) scholarship available for annual family income below ₹8 lakh." },
+  { question: `Which is the No. 1 college in Delhi in ${admissionYear()}?`, answer: "AIIMS Delhi holds the highest NIRF rank among Delhi colleges at #4 nationally. Among engineering colleges, DTU Delhi is #1 in Delhi (NIRF #49). Among MBA colleges, MDI Gurgaon is NIRF #9 and FMS Delhi is the lowest-fee top option (₹2.43L total). For arts and science, Miranda House College (Est. 1885) is the most prestigious. For design, Pearl Academy Delhi (SID) is ranked among India's top 5." },
+  { question: `Which colleges in Delhi are NAAC A+ accredited in ${admissionYear()}?`, answer: "NAAC A++ colleges in Delhi (2026): IIT Delhi, AIIMS Delhi, Jamia Millia Islamia. NAAC A+ colleges: DTU Delhi, NSUT, IIIT Delhi, IGDTUW, Amity University Delhi, IMI Delhi, Miranda House, Hindu College, Gargi College, FMS Delhi, Bennett University. NAAC A++ is the highest grade indicating world-class academic standards." },
+  { question: `When does college admission start in Delhi for ${admissionYear()}?`, answer: "Delhi admissions follow a yearly cycle: JEE Main runs in two sessions (January and April), NEET is usually held in May, CUET in May–June, and CAT in November for the following academic year. JAC Delhi and Delhi University counselling run from about June to August. Confirm exact dates on the official exam websites." },
+  { question: `Which colleges in Delhi have hostel facilities in ${admissionYear()}?`, answer: "Top Delhi colleges with hostel in 2026: IIT Delhi (₹1.1L–1.4L/yr), DTU Delhi (₹55K–70K/yr), IIIT Delhi (₹80K–1L/yr), Amity University Delhi (₹90K–1.2L/yr), FMS Delhi (limited hostel), AIIMS Delhi (₹10K–20K/yr), Maulana Azad Medical College (₹60K–75K/yr), Miranda House (₹40K–55K/yr). Apply immediately after admission — government college hostels fill within days." },
+  { question: `What is the cheapest college in Delhi for engineering in ${admissionYear()}?`, answer: "The cheapest engineering colleges in Delhi 2026: DTU Delhi (₹80,000/year — government), NIET Noida COE (₹1.1L/year), GL Bajaj NIET (₹1.2L/year), HMR Institute Delhi (₹95K/year). SC/ST/OBC students at government colleges get full fee waiver through state government scholarships. EBC (Economically Backward Class) scholarship available for annual family income below ₹8 lakh." },
   { question: "Which areas of Delhi have the most colleges?", answer: "Major college hubs in Delhi NCR 2026: North Campus DU (Miranda House, SRCC, Hindu College, Kirori Mal). Hauz Khas / South Delhi (IIT Delhi, JNU, Jamia Millia Islamia). Rohini Sector 22–27 (DTU). Dwarka Sector 3–12 (NSUT, IIIT Delhi, IGDTUW, LBSIM). Connaught Place area (FMS Delhi, IMI Delhi, FORE). Gurgaon Sector 17 (MDI Gurgaon). Greater Noida Knowledge Park (BIMTECH, Bennett University, Galgotias)." },
 ]
 
@@ -179,7 +181,7 @@ export default async function HomePage() {
                 </h3>
                 <ul className="space-y-2.5">
                   {[
-                    { label: "Best Engineering Colleges Delhi 2026", href: "/engineering-colleges-delhi" },
+                    { label: `Best Engineering Colleges Delhi ${admissionYear()}`, href: "/engineering-colleges-delhi" },
                     { label: "Placement Guide — Avg & Highest LPA", href: "/engineering-colleges-delhi-placement" },
                     { label: "Low Fees Colleges (Under ₹5L)", href: "/low-fees-engineering-colleges-delhi" },
                     { label: "Scholarships for Engineering", href: "/engineering-colleges-delhi-scholarship" },
@@ -203,7 +205,7 @@ export default async function HomePage() {
                 </h3>
                 <ul className="space-y-2.5">
                   {[
-                    { label: "Best MBA Colleges Delhi 2026", href: "/mba-colleges-delhi" },
+                    { label: `Best MBA Colleges Delhi ${admissionYear()}`, href: "/mba-colleges-delhi" },
                     { label: "MBA Placement Guide — LPA & Recruiters", href: "/mba-colleges-delhi-placement" },
                     { label: "Low Fees MBA Colleges", href: "/low-fees-mba-colleges-delhi" },
                     { label: "MBA Scholarships Delhi", href: "/mba-colleges-delhi-scholarship" },

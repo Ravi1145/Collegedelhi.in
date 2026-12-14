@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import PlacementComparator from "@/components/tools/PlacementComparator"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Placement Comparator 2026",
   description:
     "Compare placement packages across Delhi engineering and MBA colleges. Interactive comparator for average salary, highest package, and placement % — 2026 data",
@@ -99,7 +101,7 @@ export default function DELHICollegePlacementComparatorPage() {
               <span className="text-white">Placement Comparator</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
-              Delhi College Placement Comparator 2026
+              Delhi College Placement Comparator {admissionYear()}
             </h1>
             <p className="text-blue-200 text-sm max-w-2xl">
               Compare average salary, highest package, and placement % across Delhi engineering and MBA colleges. Select up to 4 colleges and see side-by-side bar charts.

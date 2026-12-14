@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/pageMeta"
 import { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -7,7 +8,7 @@ import {
   examDescriptions,
   unitSuffix,
 } from "@/data/cutoffs"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 
 interface Props {
   params: Promise<{ exam: string }>
@@ -21,7 +22,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { exam } = await params
   const label = examLabels[exam] ?? exam.toUpperCase()
-  return genMeta({
+  return pageMeta({
     title: `${label} Cutoff 2026 — Delhi Colleges | Category-wise Trend`,
     description: `${label} cutoff 2026 for top Delhi colleges — Open, OBC, SC, ST category-wise. Year-wise trend (2021–2026) to check your admission chances.`,
     path: `/cutoffs/${exam}`,

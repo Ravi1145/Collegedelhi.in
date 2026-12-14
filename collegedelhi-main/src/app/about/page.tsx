@@ -1,8 +1,9 @@
 ﻿import type { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateOrganizationSchema } from "@/lib/seo"
+import { generateOrganizationSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "About CollegeDelhi — India's Delhi College Discovery",
   description: "CollegeDelhi is India's AI-powered portal for Delhi college discovery",
   path: "/about",

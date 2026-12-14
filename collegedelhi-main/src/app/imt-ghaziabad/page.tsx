@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IMT Ghaziabad PGDM 2026: ₹17.6L Fees, ₹12.5 LPA Avg, Cutoff",
   absoluteTitle: true,
   description: "IMT Ghaziabad PGDM 2026: ₹17.6L total fees, ₹12.5 LPA average and ₹35 LPA top package, CAT/XAT cutoff 80–85 percentile. Admission process and dates.",
@@ -62,7 +64,7 @@ export default function IMTGhaziabadPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

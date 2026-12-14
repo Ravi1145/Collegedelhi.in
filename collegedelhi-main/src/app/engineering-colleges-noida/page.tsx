@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Engineering Colleges in Noida 2026",
   description: "Top engineering colleges in Noida 2026 — Amity University, Jaypee Institute, NIET, JSS Noida, Galgotias College, GL Bajaj",
   path: "/engineering-colleges-noida",
@@ -55,7 +58,7 @@ export default function EngineeringCollegesNoidaPage() {
     { name: "Engineering Colleges", url: "/engineering-colleges-delhi" },
     { name: "Engineering Colleges Noida", url: "/engineering-colleges-noida" },
   ])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `${c.type} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `${c.type} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -70,7 +73,7 @@ export default function EngineeringCollegesNoidaPage() {
             <Link href="/engineering-colleges-delhi" className="hover:text-white">Engineering</Link><span>/</span>
             <span className="text-white">Noida</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best Engineering Colleges in Noida 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best Engineering Colleges in Noida {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             Noida has 12+ engineering colleges led by JIIT (NIRF 87), Amity University (NAAC A+), GL Bajaj, Galgotias College, and NIET. Admission through JEE Main via IPU CET or own entrance tests.
           </p>
@@ -106,7 +109,7 @@ export default function EngineeringCollegesNoidaPage() {
                 <tr key={c.slug} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                   <td className="px-3 py-3 text-gray-500 font-bold text-xs">{c.rank}</td>
                   <td className="px-3 py-3">
-                    <Link href={`/colleges/${c.slug}`} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
+                    <Link href={collegeHref(c.slug)} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
                     <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>
                   </td>
                   <td className="px-3 py-3 text-gray-600 text-xs whitespace-nowrap">{c.type}</td>

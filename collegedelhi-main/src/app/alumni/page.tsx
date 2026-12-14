@@ -1,12 +1,12 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import { CheckCircle, GraduationCap } from "lucide-react"
 import { allAlumni } from "@/data/alumni"
 
 export const revalidate = 3600
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Alumni Network 2026 | Ask Graduates Directly",
   description: "Read alumni profiles from Delhi colleges and ask about placements, campus life and admission.",
   path: "/alumni",

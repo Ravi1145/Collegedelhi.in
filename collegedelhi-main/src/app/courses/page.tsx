@@ -1,10 +1,11 @@
 ﻿import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import CoursesClient from "@/components/courses/CoursesClient"
 import { GraduationCap, TrendingUp, IndianRupee, BookOpen } from "lucide-react"
 import Link from "next/link"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Courses in Delhi 2026 — UG, PG, Diploma, Certificate & More",
   description:
     "Browse courses offered by Delhi NCR colleges — B.Tech, MBA, MBBS, BCA, BBA, B.Arch and more. Compare fees, duration, avg salary and eligible colleges.",
@@ -25,7 +26,7 @@ export default function CoursesPage() {
             <span className="text-white">Courses</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold mb-3">
-            Courses in Delhi 2026
+            Courses in Delhi {admissionYear()}
           </h1>
           <p className="text-blue-200 max-w-2xl text-base mb-8">
             Explore UG, PG, Diploma and Certificate courses from top Delhi colleges. Compare fees, duration, salary and admission requirements.

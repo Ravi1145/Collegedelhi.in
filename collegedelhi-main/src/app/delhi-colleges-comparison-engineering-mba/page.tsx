@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Engineering vs MBA in Delhi 2026",
   description:
     "Should you choose Engineering (B.Tech) or MBA in Delhi 2026? Compare fees, starting salary, top colleges, entrance exams, and 10-year career paths",
@@ -107,7 +109,7 @@ export default function DELHICollegesComparisonPage() {
               <span className="text-white">Engineering vs MBA Delhi</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Engineering vs MBA in Delhi 2026 — Fees, Rankings & Career Comparison
+              Engineering vs MBA in Delhi {admissionYear()} — Fees, Rankings & Career Comparison
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Side-by-side comparison of engineering (B.Tech) and MBA colleges in Delhi — fees, entrance exams, average salaries, top recruiters, and career paths. Make the right choice for 2026.

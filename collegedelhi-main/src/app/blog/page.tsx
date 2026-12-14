@@ -1,6 +1,6 @@
+import { pageMeta } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema } from "@/lib/seo"
 import { SITE_URL } from "@/lib/site"
 import { getAllBlogs } from "@/lib/db"
 import BlogListing, { SLUG_TO_CATEGORY, CATEGORY_CONFIG } from "@/components/blog/BlogListing"
@@ -47,7 +47,7 @@ export async function generateMetadata({
     "Fees & Finance": "Scholarships and fee structures for Delhi college students.",
   }
 
-  return genMeta({
+  return pageMeta({
     title: titles[category] ?? titles.All,
     description: descs[category] ?? descs.All,
     path: cat ? `/blog?cat=${cat}` : "/blog",
@@ -98,8 +98,8 @@ export default async function BlogPage({
 
   return (
     <div className="bg-[#F5F6FA] min-h-screen">
-      <Script id="blog-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
-      <Script id="blog-list-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListSchema) }} />
       <BlogListing posts={posts} totalCount={total} initialCategory={initialCategory} />
     </div>
   )

@@ -1,9 +1,9 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import MbaContentPage from "@/components/seo/MbaContentPage"
 import { mbaCutoffsGuide } from "@/data/mbaGuides"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "MBA Cutoffs in Delhi NCR 2026: How to Check Yours",
   description: "How MBA cutoffs work in Delhi NCR, where to find official shortlisting percentiles, and how to build a safe, target and reach list for your score.",
   path: "/mba-cutoffs-delhi",

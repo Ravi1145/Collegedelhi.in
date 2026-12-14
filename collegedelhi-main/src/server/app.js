@@ -274,6 +274,12 @@ export async function buildApp({ scheduler = false, seed = true } = {}) {
       if (!body.slug) return fail(res, 400, "Slug is required")
       if (!body.status) body.status = "draft"
       if (!STATUSES.includes(body.status)) return fail(res, 400, "Invalid status")
+      if (name === "colleges") {   // the same college under another slug splits its ranking
+        const key = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "")
+        const { rows } = await query("select slug, name from colleges where lower(city)=lower(?) and status<>'archived'", [String(body.city || "")])
+        const twin = rows.find((r) => key(r.name) === key(title))
+        if (twin) return fail(res, 409, `${twin.name} already exists in this city (/colleges/${twin.slug}). Edit that record instead.`)
+      }
       const d = toDb(def, body); d.created_by = req.admin.id
       if (name === "blogs" && d.status === "published" && !d.published_at) d.published_at = new Date()
       try {

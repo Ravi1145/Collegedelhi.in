@@ -1,4 +1,5 @@
 ﻿"use client"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { MessageCircle, ChevronRight, CheckCircle, ThumbsUp, ChevronDown, ChevronUp, Send, Loader2 } from "lucide-react"
@@ -75,7 +76,7 @@ function QACard({ qa }: { qa: any }) {
           </span>
         </div>
         {qa.collegeSlug && (
-          <Link href={`/${qa.collegeSlug}`}
+          <Link href={collegeHref(qa.collegeSlug)}
             className="text-[10px] font-semibold text-red-700 hover:opacity-80 transition-opacity flex items-center gap-0.5">
             View college <ChevronRight className="w-3 h-3" />
           </Link>

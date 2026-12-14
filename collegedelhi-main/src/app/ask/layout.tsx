@@ -1,7 +1,7 @@
-﻿import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
+import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Ask a Question About Delhi Colleges — Get Answers in 48 Hours",
   description: "Ask any question about Delhi college admissions, fees, placements, hostels or campus life. Our verified alumni and counselors answer within 48 hours — completely free.",
   path: "/ask",

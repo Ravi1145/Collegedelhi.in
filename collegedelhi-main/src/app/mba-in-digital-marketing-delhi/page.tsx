@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "5 MBA Digital Marketing Colleges for Delhi 2026: ₹7–17 LPA",
   absoluteTitle: true,
   description: "5 MBA/PGDM Digital Marketing options for Delhi students: MICA, IMI, LBSIM, Amity, BIMTECH. Fees ₹4.5L–₹22L total, avg packages ₹7–17 LPA. Compare now.",
@@ -59,7 +61,7 @@ export default function MBADigitalMarketingDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

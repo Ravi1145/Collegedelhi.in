@@ -1,12 +1,15 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Suspense } from "react"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema, generateItemListSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema, generateItemListSchema } from "@/lib/seo"
 import Link from "next/link"
 import CollegeGrid from "@/components/colleges/CollegeGrid"
 import { getAllColleges } from "@/lib/db"
 
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "All colleges in Delhi 2026 — Fees, Rankings & Reviews",
   description: "Browse and compare colleges in Delhi NCR. Filter by stream (Engineering, MBA, Medical), fees, NAAC grade, and location",
   path: "/colleges",
@@ -33,7 +36,7 @@ export default async function CollegesPage() {
   ])
   const faqSchema = generateFAQSchema(listingFaqs)
   const itemList = generateItemListSchema(
-    topColleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `${c.type ?? ''} college, NAAC ${c.naac_grade ?? 'N/A'}, avg placement ₹${((c.avg_placement ?? 0)/100000).toFixed(1)} LPA` }))
+    topColleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `${c.type ?? ''} college, NAAC ${c.naac_grade ?? 'N/A'}, avg placement ₹${((c.avg_placement ?? 0)/100000).toFixed(1)} LPA` }))
   )
 
   return (
@@ -51,7 +54,7 @@ export default async function CollegesPage() {
               <span className="text-white">colleges in Delhi</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              All colleges in Delhi 2026
+              All colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl">
               Discover and compare top engineering, MBA, medical and arts colleges in Delhi. Real fees, placements, and NAAC data.

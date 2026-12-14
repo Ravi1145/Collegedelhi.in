@@ -1,9 +1,11 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "DTU vs NSUT 2026 — Which is Better? Placements, Fees, Cutoff",
   description: "DTU vs NSUT detailed comparison 2026: NIRF rank, JEE Main cutoff, branch-wise placements, fees, hostel, campus size. Which is better for CSE, ECE, Mechanical",
   path: "/dtu-vs-nsut",
@@ -71,7 +73,7 @@ export default function DTUvsNSUTPage() {
             <span>/</span>
             <span className="text-white">DTU vs NSUT</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">DTU vs NSUT 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">DTU vs NSUT {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">
             A head-to-head comparison of Delhi Technological University (DTU) and Netaji Subhas University of Technology (NSUT) on placements, JEE cutoffs, fees, campus, and more.
           </p>

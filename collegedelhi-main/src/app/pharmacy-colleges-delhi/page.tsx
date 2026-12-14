@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Pharmacy Colleges in Delhi 2026",
   description: "Top pharmacy colleges in Delhi 2026. Compare DIPSAR and other verified D.Pharm, B.Pharm, M.Pharm colleges by fees and admission",
   path: "/pharmacy-colleges-delhi",
@@ -71,7 +73,7 @@ export default function PharmacyCollegesDELHI() {
             <span>›</span>
             <span className="text-white">Pharmacy Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Pharmacy colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Pharmacy colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Compare verified B.Pharm, M.Pharm &amp; D.Pharm colleges in Delhi NCR — fees, JEE Main cutoffs, and career outcomes.
           </p>

@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "DTU Delhi B.Tech 2026 | Fees ₹2.97L–6.42L, CSE Cutoff & Placements",
   description: "DTU (Delhi Technological University) B.Tech 2026: NIRF #30 Engineering, fees ₹2.97L–6.42L, CSE closing rank ~11,352 (General), avg placement ₹15.45 LPA.",
   path: "/dtu-delhi",
@@ -91,7 +93,7 @@ export default function DTUDelhiPage() {
               <span className="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full font-semibold">JAC Delhi</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              DTU Delhi — Delhi Technological University 2026
+              DTU Delhi — Delhi Technological University {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
               One of Delhi's most established government engineering universities: B.Tech fees ₹2.97L–6.42L, CSE closing rank ~11,352 (General, JAC Delhi), average placement ₹15.45 LPA. Admission via JEE Main and JAC Delhi counselling — not JoSAA.

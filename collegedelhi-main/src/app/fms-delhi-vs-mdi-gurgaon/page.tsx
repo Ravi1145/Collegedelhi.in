@@ -1,8 +1,10 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FMS Delhi vs MDI Gurgaon 2026 — Which MBA is Better?",
   description: "FMS Delhi vs MDI Gurgaon detailed comparison: CAT cutoff, fees, average placement, ROI, campus culture. Which is the better MBA college near Delhi",
   path: "/fms-delhi-vs-mdi-gurgaon",
@@ -66,7 +68,7 @@ export default function FMSvsMDIPage() {
             <span>/</span>
             <span className="text-white">FMS Delhi vs MDI Gurgaon</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs MDI Gurgaon 2026 — Which MBA is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs MDI Gurgaon {admissionYear()} — Which MBA is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">
             A data-driven comparison of FMS Delhi (government, ₹2.43L total fees, ₹32 LPA avg) and MDI Gurgaon (₹22.5L fees, ₹26 LPA avg) — the two premier MBA options near Delhi.
           </p>

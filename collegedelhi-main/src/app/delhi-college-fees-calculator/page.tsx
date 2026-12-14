@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import FeesCalculator from "@/components/tools/FeesCalculator"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Fees Calculator 2026",
   description:
     "Calculate total 4-year engineering or 2-year MBA fees at Delhi colleges. Compare DTU Delhi (₹80K/yr), IIIT Delhi, FMS Delhi (₹2.43L total), IMI Delhi",
@@ -91,7 +93,7 @@ export default function DELHICollegeFeesCalculatorPage() {
               <span className="text-white">College Fees Calculator</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
-              Delhi College Fees Calculator 2026
+              Delhi College Fees Calculator {admissionYear()}
             </h1>
             <p className="text-blue-200 text-sm max-w-2xl">
               Estimate your total engineering or MBA college fees in Delhi — with scholarship deductions for SC/ST, OBC, and EBC categories. Free, instant, no login required.

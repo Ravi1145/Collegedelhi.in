@@ -1,6 +1,5 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import NaacFinderTool from "@/components/tools/NaacFinderTool"
 import ToolPageSections, { toolFaqSchema } from "@/components/tools/ToolPageSections"
 import { TOOL_CONTENT, TOOL_NAMES } from "@/components/tools/toolPageContent"
@@ -8,7 +7,7 @@ import { ShieldCheck } from "lucide-react"
 
 const KEY = "naac-accredited-colleges"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "NAAC Accredited Colleges in Delhi — Finder Tool",
   description: "Find NAAC A++, A+ and A accredited colleges in Delhi by stream, with recommended picks from CollegeDelhi.",
   path: "/naac-accredited-colleges",
@@ -29,8 +28,7 @@ export default function Page() {
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8"><NaacFinderTool /></div>
       <ToolPageSections toolName={TOOL_NAMES[KEY]} content={TOOL_CONTENT[KEY]} />
-      <Script
-        id="tool-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolFaqSchema(TOOL_CONTENT[KEY].faqs)) }}
       />

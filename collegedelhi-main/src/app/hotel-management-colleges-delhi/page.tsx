@@ -1,11 +1,13 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Hotel Management Colleges in Delhi 2026",
   description: "Top hotel management colleges in Delhi 2026 — IHM Delhi, Amity, IIHM. Compare BHM fees ₹80K–₹4L/yr, NCHMCT JEE cutoffs, placement packages up to ₹8 LPA.",
   path: "/hotel-management-colleges-delhi",
@@ -64,7 +66,7 @@ export default function HotelManagementCollegesDelhi() {
             <span>›</span>
             <span className="text-white">Hotel Management Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Hotel Management Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Hotel Management Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Compare top BHM & B.Sc. HM colleges in Delhi — IHM Delhi, Amity, IIHM. Fees ₹60K–₹3.5L/yr, NCHMCT JEE cutoffs, Taj & Marriott placements.
           </p>

@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FMS Delhi vs IIFT Delhi 2026",
   description: "FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.43L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus",
   path: "/fms-vs-iift",
@@ -119,7 +121,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">FMS Delhi vs IIFT Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs IIFT Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs IIFT Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.43L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus. Honest verdict for MBA aspirants.</p>
         </div>
       </div>

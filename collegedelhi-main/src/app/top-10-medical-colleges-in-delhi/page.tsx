@@ -1,6 +1,9 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
 import { CheckCircle, MapPin, ExternalLink, BookOpen } from "lucide-react"
 import ReviewedByline from "@/components/seo/ReviewedByline"
 
@@ -8,7 +11,7 @@ const LAST_UPDATED = "June 2026"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Medical Colleges in Delhi 2026 (NIRF Ranked)",
   description:
     "Top government medical colleges in Delhi 2026: AIIMS Delhi (NIRF #1), Vardhman Mahavir Medical College, ABVIMS — NEET admission, fees, and hospital attachments",
@@ -127,7 +130,7 @@ export default function Top10MedicalCollegesPage() {
             </nav>
             <ReviewedByline lastUpdated={LAST_UPDATED} />
             <h1 className="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">
-              Top Medical Colleges in Delhi 2026
+              Top Medical Colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-white/70 text-lg max-w-2xl mb-6">
               Delhi's verified government medical colleges for MBBS 2026. Compare NIRF rank, fees, hospital attachments, and admission routes.
@@ -160,7 +163,7 @@ export default function Top10MedicalCollegesPage() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1">
-                        <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-base transition-colors">
+                        <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-base transition-colors">
                           {c.name}
                         </Link>
                         <span className="text-[11px] bg-red-50 text-red-700 px-2 py-0.5 rounded-full font-semibold">{c.type}</span>
@@ -178,7 +181,7 @@ export default function Top10MedicalCollegesPage() {
                         <div><span className="font-semibold">Exam:</span> {c.exam}</div>
                       </div>
                     </div>
-                    <Link href={`/colleges/${c.slug}`} className="shrink-0 text-xs font-semibold text-red-700 hover:text-red-800 border border-red-200 hover:border-red-400 px-3 py-1.5 rounded-lg transition-colors">
+                    <Link href={collegeHref(c.slug)} className="shrink-0 text-xs font-semibold text-red-700 hover:text-red-800 border border-red-200 hover:border-red-400 px-3 py-1.5 rounded-lg transition-colors">
                       View →
                     </Link>
                   </div>

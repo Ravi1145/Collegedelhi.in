@@ -1,8 +1,9 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Admission Calendar 2026 — All Important Dates",
   description: "Delhi college admission calendar 2026: JEE Main, NEET, CUET, JAC Delhi, DU CSAS, IPU CET, CAT, CLAT — all exam and counselling dates in one place.",
   path: "/delhi-college-admission-calendar-2026",

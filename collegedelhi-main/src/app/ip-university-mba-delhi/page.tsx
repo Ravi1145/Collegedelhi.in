@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 IP University MBA Colleges in Delhi 2026: Fees from ₹1.8L",
   absoluteTitle: true,
   description: "6 GGSIPU MBA colleges compared: USMS, JIMS, BPIT, VIPS, MAIT, MSIT. Fees ₹1.8L–₹2.2L/yr, avg packages ₹4.5–6.5 LPA, IPU CET cutoffs. Compare now.",
@@ -62,7 +64,7 @@ export default function IPUniversityMBADelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

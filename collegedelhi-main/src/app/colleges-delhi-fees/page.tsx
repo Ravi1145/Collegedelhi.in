@@ -1,9 +1,11 @@
 ﻿ import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "College Fees in Delhi 2026",
   description: "Complete fee structure for colleges in Delhi 2026. Engineering fees ₹80K-4.8L/yr, MBA ₹4L-18L total, MBBS ₹1L-22L/yr",
   path: "/colleges-delhi-fees",
@@ -46,7 +48,7 @@ export default function CollegesDELHIFeesPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

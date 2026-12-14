@@ -1,3 +1,4 @@
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { Building2 } from "lucide-react"
 import { onlyNcr } from "@/lib/ncr"
@@ -123,7 +124,7 @@ function CollegeCard({
 }) {
   return (
     <Link
-      href={`/colleges/${slug}`}
+      href={collegeHref(slug)}
       className="group/card flex items-center gap-3 bg-white border border-gray-100 hover:border-gray-200 rounded-2xl px-4 py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 min-w-[210px] cursor-pointer"
     >
       {/* Logo — real image if available, else letter avatar */}

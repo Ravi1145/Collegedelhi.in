@@ -1,6 +1,9 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users, ShieldCheck } from "lucide-react"
 import ReviewedByline from "@/components/seo/ReviewedByline"import LeadCTASection from "@/components/leads/LeadCTASection"
 import { SITE_URL } from "@/lib/site"
@@ -8,7 +11,7 @@ import { SITE_URL } from "@/lib/site"
 
 const LAST_UPDATED = "June 2026"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Government Colleges in Delhi 2026 — List, Fees & Cutoffs",
   description: "All top government colleges in Delhi 2026 — DTU, NSUT, IIT Delhi, AIIMS, Miranda House, Hindu College, NLU. Compare fees (from ₹10K/yr), cutoffs & admission routes.",
   path: "/government-colleges-delhi",
@@ -141,7 +144,7 @@ export default function GovernmentCollegesDELHI() {
             <span className="text-white">Government Colleges Delhi</span>
           </nav>
           <ReviewedByline lastUpdated={LAST_UPDATED} center />
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Government Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Government Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Real, verified government colleges in Delhi — engineering, medical, arts, commerce, law &amp; management. Government fee structures with scholarship options.
           </p>
@@ -191,7 +194,7 @@ export default function GovernmentCollegesDELHI() {
                     {colleges.map((c, i) => (
                       <tr key={c.slug} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                         <td className="px-4 py-3">
-                          <Link href={`/colleges/${c.slug}`} className="font-semibold text-blue-700 hover:text-red-700 transition-colors">
+                          <Link href={collegeHref(c.slug)} className="font-semibold text-blue-700 hover:text-red-700 transition-colors">
                             {c.name}
                           </Link>
                         </td>

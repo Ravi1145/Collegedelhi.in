@@ -1,7 +1,10 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
 import { CheckCircle, TrendingUp, Award, BookOpen, Users, AlertCircle } from "lucide-react"
 import { getCutoff } from "@/data/cutoffs"
 import GatedCutoffChartClient from "@/components/ui/GatedCutoffChartClient"
@@ -11,7 +14,7 @@ import { SITE_URL } from "@/lib/site"
 
 const LAST_UPDATED = "June 2026"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Medical colleges in Delhi 2026",
   description: "Top government medical colleges in Delhi 2026: AIIMS Delhi (NIRF #1), Vardhman Mahavir Medical College, ABVIMS — NEET admission, fees, and hospital",
   path: "/medical-colleges-delhi",
@@ -66,7 +69,7 @@ export default function MedicalCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -123,7 +126,7 @@ const articleSchema = generateArticleSchema({
               </div>
               <ReviewedByline lastUpdated={LAST_UPDATED} />
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-                Best Medical colleges in Delhi 2026
+                Best Medical colleges in Delhi {admissionYear()}
               </h1>
               <p className="text-gray-300 text-lg leading-relaxed mb-6">
                 Compare AIIMS Delhi (NIRF #1 Medical), Vardhman Mahavir Medical College (Safdarjung Hospital), and Atal Bihari Vajpayee Institute of Medical Sciences (Dr. RML Hospital) by fees, hospital attachment, and admission route.

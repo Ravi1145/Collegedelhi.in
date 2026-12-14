@@ -1,5 +1,6 @@
 "use client"
 
+import { admissionYear } from "@/lib/text"
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
@@ -94,7 +95,7 @@ export default function HeroSection() {
               style={{ border: "1.5px solid color-mix(in srgb, var(--color-accent) 60%, transparent)", color: "var(--color-accent)" }}
             >
               <Sparkles className="w-3.5 h-3.5 shrink-0" />
-              India&apos;s AI-Powered College Portal 2026
+              India&apos;s AI-Powered College Portal {admissionYear()}
             </div>
 
             <h1
@@ -102,7 +103,7 @@ export default function HeroSection() {
               style={{ fontSize: "clamp(1.6rem, 3.2vw, 2.6rem)" }}
             >
               <span className="text-accent">Best Colleges in Delhi</span>{" "}
-              <span className="text-white">2026</span>
+              <span className="text-white">{admissionYear()}</span>
             </h1>
 
             <p

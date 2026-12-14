@@ -1,4 +1,6 @@
 ﻿"use client"
+import { admissionYear } from "@/lib/text"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import { Trophy, TrendingUp, ExternalLink } from "lucide-react"
@@ -7,9 +9,9 @@ import { formatCurrency, formatFeesRange, getNaacColor, cn } from "@/lib/utils"
 import * as Tabs from "@radix-ui/react-tabs"
 
 const tabs = [
-  { id: "engineering", label: "Top BTech Colleges", title: "Top 10 BTech colleges in Delhi 2026" },
-  { id: "mba", label: "Top MBA Colleges", title: "Top 10 MBA colleges in Delhi 2026" },
-  { id: "medical", label: "Top Medical Colleges", title: "Top Medical colleges in Delhi 2026" },
+  { id: "engineering", label: "Top BTech Colleges", title: `Top 10 BTech colleges in Delhi ${admissionYear()}` },
+  { id: "mba", label: "Top MBA Colleges", title: `Top 10 MBA colleges in Delhi ${admissionYear()}` },
+  { id: "medical", label: "Top Medical Colleges", title: `Top Medical colleges in Delhi ${admissionYear()}` },
 ]
 
 function RankTable({ colleges, title }: { colleges: College[]; title: string }) {
@@ -43,7 +45,7 @@ function RankTable({ colleges, title }: { colleges: College[]; title: string }) 
                   </div>
                 </td>
                 <td className="px-2 sm:px-4 py-3">
-                  <Link href={`/colleges/${college.slug}`} className="group-hover:text-red-700 transition-colors">
+                  <Link href={collegeHref(college.slug)} className="group-hover:text-red-700 transition-colors">
                     <p className="font-semibold text-gray-900 text-sm">{college.name}</p>
                     <p className="text-xs text-gray-500 mt-0.5">{college.location}</p>
                   </Link>
@@ -65,7 +67,7 @@ function RankTable({ colleges, title }: { colleges: College[]; title: string }) 
                 </td>
                 <td className="px-4 py-3.5 text-center">
                   <Link
-                    href={`/colleges/${college.slug}`}
+                    href={collegeHref(college.slug)}
                     className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2 sm:px-3 py-2 rounded-lg transition-colors min-h-[36px]"
                   >
                     View <ExternalLink className="w-3 h-3" />
@@ -108,7 +110,7 @@ export default function RankingTables() {
             <Trophy className="w-5 h-5 text-red-700" />
           </div>
           <div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">Delhi College Rankings 2026</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">Delhi College Rankings {admissionYear()}</h2>
             <p className="text-gray-500 text-sm mt-0.5">Based on NAAC grade, NIRF rank, placements & student reviews</p>
           </div>
         </div>
@@ -127,13 +129,13 @@ export default function RankingTables() {
           </Tabs.List>
 
           <Tabs.Content value="engineering">
-            <RankTable colleges={engineering} title="Top 10 B.Tech Engineering colleges in Delhi 2026" />
+            <RankTable colleges={engineering} title={`Top 10 B.Tech Engineering colleges in Delhi ${admissionYear()}`} />
           </Tabs.Content>
           <Tabs.Content value="mba">
-            <RankTable colleges={mba} title="Top 10 MBA colleges in Delhi 2026" />
+            <RankTable colleges={mba} title={`Top 10 MBA colleges in Delhi ${admissionYear()}`} />
           </Tabs.Content>
           <Tabs.Content value="medical">
-            <RankTable colleges={medical} title="Top Medical colleges in Delhi 2026 (NEET)" />
+            <RankTable colleges={medical} title={`Top Medical colleges in Delhi ${admissionYear()} (NEET)`} />
           </Tabs.Content>
         </Tabs.Root>
       </div>

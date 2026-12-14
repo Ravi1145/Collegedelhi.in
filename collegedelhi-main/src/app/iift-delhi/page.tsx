@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IIFT Delhi MBA 2026: ₹18.5L Fees, ₹22 LPA Avg, Cutoff",
   absoluteTitle: true,
   description: "IIFT Delhi MBA (International Business) 2026: ₹18.5L total fees, ₹22 LPA average and ₹50 LPA highest package, cutoff and admission process explained.",
@@ -83,7 +85,7 @@ export default function IIFTDelhiPage() {
               <span className="text-xs bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full font-semibold">Central Govt — Ministry of Commerce</span>
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              IIFT Delhi — MBA International Business 2026
+              IIFT Delhi — MBA International Business {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
               India's only specialized MBA in International Business. IIFT Delhi (Indian Institute of Foreign Trade) combines Finance + Trade expertise. IIFT exam cutoff ~48 marks, ₹18.5L total fees, ₹22 LPA average placement.

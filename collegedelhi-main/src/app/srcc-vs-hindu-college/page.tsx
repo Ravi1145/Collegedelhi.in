@@ -1,8 +1,10 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "SRCC vs Hindu College 2026",
   description: "SRCC vs Hindu College detailed comparison 2026: CUET cutoff, BCom Hons placements, fees, campus, courses. Which Delhi University college should you choose",
   path: "/srcc-vs-hindu-college",
@@ -65,7 +67,7 @@ export default function SRCCvsHinduCollegePage() {
             <span>/</span>
             <span className="text-white">SRCC vs Hindu College</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">SRCC vs Hindu College 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">SRCC vs Hindu College {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">
             Comparing Delhi University's top two colleges — SRCC (best for commerce) and Hindu College (best for arts & science) — on CUET cutoffs, placements, campus culture, and career outcomes.
           </p>

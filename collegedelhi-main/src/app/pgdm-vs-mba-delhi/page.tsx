@@ -1,11 +1,12 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "PGDM vs MBA in Delhi 2026: 8 Colleges Compared, Fees & ROI",
   absoluteTitle: true,
   description: "PGDM vs MBA: eligibility, fees, recognition and ROI explained, with 8 Delhi NCR colleges compared (FMS, MDI, IMI, FORE, IMT). See which suits you in 2026.",

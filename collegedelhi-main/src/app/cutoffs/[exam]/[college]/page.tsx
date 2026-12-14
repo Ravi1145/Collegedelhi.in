@@ -1,3 +1,5 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { pageMeta } from "@/lib/pageMeta"
 import { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -7,7 +9,7 @@ import {
   examLabels,
   unitSuffix,
 } from "@/data/cutoffs"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import ShareBar from "@/components/ui/ShareBar"
 import CutoffChart from "@/components/ui/CutoffChart"
 
@@ -26,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const examLabel = examLabels[exam] ?? exam.toUpperCase()
   const sfx = unitSuffix[data.unit ?? "percentile"] ?? ""
   const latest = data.cutoffs[data.cutoffs.length - 1]
-  return genMeta({
+  return pageMeta({
     title: `${data.college_short} ${examLabel} Cutoff 2026 | Category-wise Trend (2021–2026)`,
     description: `${data.college_name} ${examLabel} cutoff 2026 — Open: ${latest.open}${sfx}, OBC: ${latest.obc}${sfx}, SC: ${latest.sc}${sfx}. Year-wise trend 2021–2026 with chart. Check your admission chances.`,
     path: `/cutoffs/${exam}/${college}`,
@@ -302,7 +304,7 @@ export default async function CollegeCutoffPage({ params }: Props) {
               { label: "JEE Main Cutoff Delhi",    href: "/cutoffs/jee-main" },
               { label: "CAT Cutoff MBA",           href: "/cutoffs/cat" },
               { label: "NEET Cutoff Delhi",        href: "/cutoffs/neet" },
-              { label: `${data.college_short} Profile`, href: `/colleges/${college}` },
+              { label: `${data.college_short} Profile`, href: collegeHref(college) },
               { label: "College Predictor",        href: "/predictor" },
             ].map(l => (
               <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">

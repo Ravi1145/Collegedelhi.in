@@ -1,10 +1,12 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "CUET Colleges in Delhi 2026",
   description: "Top CUET colleges in Delhi 2026 — DU colleges, IP University, Jamia. CUET cutoffs, seat matrix, best colleges for 95–99 percentile in Delhi.",
   path: "/cuet-colleges-delhi",
@@ -65,7 +67,7 @@ export default function CUETCollegesDelhi() {
             <span>›</span>
             <span className="text-white">CUET Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">CUET Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">CUET Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top Delhi University colleges accepting CUET 2026 — SRCC, Miranda House, Hindu College, LSR. CUET cutoffs, seat matrix, and admission process explained.
           </p>

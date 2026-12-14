@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "MDI Gurgaon vs IMT Ghaziabad 2026",
   description: "MDI Gurgaon vs IMT Ghaziabad 2026 MBA comparison: NIRF rank (#9 vs #30), CAT cutoff (97+ vs 93+), fees (₹22L vs ₹19L), placements (₹26 LPA vs ₹19 LPA), campus",
   path: "/mdi-vs-imt",
@@ -115,7 +117,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">MDI Gurgaon vs IMT Ghaziabad</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">MDI Gurgaon vs IMT Ghaziabad 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">MDI Gurgaon vs IMT Ghaziabad {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">MDI Gurgaon vs IMT Ghaziabad 2026 MBA comparison: NIRF rank (#9 vs #30), CAT cutoff (97+ vs 93+), fees (₹22L vs ₹19L), placements (₹26 LPA vs ₹19 LPA), campus. Detailed head-to-head.</p>
         </div>
       </div>

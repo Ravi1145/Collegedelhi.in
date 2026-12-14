@@ -1,6 +1,5 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import CourseFinderTool from "@/components/tools/CourseFinderTool"
 import ToolPageSections, { toolFaqSchema } from "@/components/tools/ToolPageSections"
 import { TOOL_CONTENT, TOOL_NAMES } from "@/components/tools/toolPageContent"
@@ -8,7 +7,7 @@ import { BookOpen } from "lucide-react"
 
 const KEY = "course-finder"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Course Finder — Find Colleges by Course in Delhi",
   description: "Search any course or programme to find the best colleges in Delhi that offer it, with recommended picks from CollegeDelhi.",
   path: "/course-finder",
@@ -29,8 +28,7 @@ export default function Page() {
       </div>
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8"><CourseFinderTool /></div>
       <ToolPageSections toolName={TOOL_NAMES[KEY]} content={TOOL_CONTENT[KEY]} />
-      <Script
-        id="tool-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolFaqSchema(TOOL_CONTENT[KEY].faqs)) }}
       />

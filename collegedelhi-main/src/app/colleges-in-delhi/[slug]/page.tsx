@@ -1,4 +1,5 @@
 ﻿import type { Metadata } from "next"
+import { pageMeta } from "@/lib/pageMeta"
 import { notFound } from "next/navigation"
 import { colleges } from "@/data/colleges"
 import { seoPages, getSEOPageBySlug } from "@/data/seoPages"
@@ -119,12 +120,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = getSEOPageBySlug(slug)
   if (!page) return {}
-  return {
-    title: page.title,
-    description: page.description,
-    keywords: page.keywords,
-    alternates: { canonical: `${SITE_URL}/colleges-in-delhi/${slug}` },
-  }
+  return pageMeta({ title: page.title, description: page.description, keywords: page.keywords, path: `/colleges-in-delhi/${slug}` })
 }
 
 export default async function SEOCollegePage({ params }: Props) {

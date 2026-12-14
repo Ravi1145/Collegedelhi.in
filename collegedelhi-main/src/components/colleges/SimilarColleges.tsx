@@ -1,5 +1,6 @@
 "use client"
 
+import { collegeHref } from "@/lib/collegeLink"
 import { useEffect, useState } from "react"
 import Link from "next/link"
 import { ArrowRight, MapPin, Star, IndianRupee } from "lucide-react"
@@ -46,7 +47,7 @@ export default function SimilarColleges({
     <div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {colleges.map(c => (
-          <Link key={c.slug} href={`/colleges/${c.slug}`}
+          <Link key={c.slug} href={collegeHref(c.slug)}
             className="group flex items-center gap-3 bg-white border border-gray-100 rounded-xl p-3 hover:border-orange-300 hover:shadow-md transition-all">
             <div className="w-11 h-11 rounded-lg bg-blue-50 flex items-center justify-center shrink-0 text-xs font-bold text-blue-700 overflow-hidden">
               {c.logo_base64 || c.image

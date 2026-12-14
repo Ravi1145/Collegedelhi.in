@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Colleges in Greater Noida 2026 | Fees, Admission Guide",
   description: "Top 20 colleges in Greater Noida 2026 — Galgotias (NAAC A+), Sharda, BIMTECH (NIRF #61), Shiv Nadar, GL Bajaj. Compare fees, NAAC grades & placements.",
   path: "/colleges-greater-noida",
@@ -301,7 +304,7 @@ export default function CollegesGreaterNoidaPage() {
     { name: "Colleges in Greater Noida", url: "/colleges-greater-noida" },
   ])
   const itemListSchema = generateItemListSchema(
-    colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
+    colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
   )
 
   const orgSchema = {
@@ -337,7 +340,7 @@ export default function CollegesGreaterNoidaPage() {
             <span className="text-white">Greater Noida</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3 leading-tight">
-            Best Colleges in Greater Noida 2026
+            Best Colleges in Greater Noida {admissionYear()}
           </h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             Greater Noida&apos;s Knowledge Park cluster is India&apos;s largest private university zone — 20+ universities and colleges offering Engineering, MBA, MBBS, Law, BBA, BCA. Galgotias (NAAC A+), Sharda (NAAC A+), BIMTECH (NIRF #61), Shiv Nadar (HCL Group), Bennett (Times Group), GL Bajaj. Aqua Line metro connectivity to all major campuses.
@@ -392,7 +395,7 @@ export default function CollegesGreaterNoidaPage() {
                   {c.rank}
                 </div>
                 <div className="flex-1 min-w-0">
-                  <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-blue-700 text-sm">
+                  <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-blue-700 text-sm">
                     {c.name}
                   </Link>
                   <div className="text-[10px] text-blue-700 font-semibold mt-0.5">{c.highlight}</div>

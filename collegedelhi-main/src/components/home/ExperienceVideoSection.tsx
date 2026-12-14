@@ -20,6 +20,7 @@ export interface ExperienceCopy {
   heading?: string   // "|" starts a new line
   text?:    string
   pills?:   string[]
+  cta?:     { href: string; label: string }
 }
 
 // Default pills — the promises the rest of the site already makes.
@@ -145,9 +146,9 @@ export default function ExperienceVideoSection({ videos, copy = {} }: { videos: 
             </div>
 
             <div className="flex flex-wrap items-center gap-3">
-              <Link href="/counselling"
+              <Link href={copy.cta?.href ?? "/counselling"}
                 className="inline-flex items-center gap-2 bg-accent hover:opacity-90 text-white font-bold px-7 py-3 rounded-xl transition-opacity text-sm">
-                Get Free Counselling →
+                {copy.cta?.label ?? "Get Free Counselling →"}
               </Link>
               <Link href="/colleges"
                 className="inline-flex items-center gap-2 border border-gray-200 text-gray-700 hover:border-accent hover:text-accent font-semibold px-7 py-3 rounded-xl transition-colors text-sm">

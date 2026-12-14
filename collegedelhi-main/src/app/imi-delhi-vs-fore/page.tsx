@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IMI Delhi vs FORE 2026: ₹22L vs ₹16.5L Fees, ₹17 vs ₹12 LPA",
   absoluteTitle: true,
   description: "IMI Delhi vs FORE School 2026: fees ₹22L vs ₹16.5L, avg placement ₹17 LPA vs ₹12 LPA, CAT cutoffs, campus and accreditation. See which suits your profile.",
@@ -116,7 +118,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">IMI Delhi vs FORE School</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMI Delhi vs FORE School 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">IMI Delhi vs FORE School {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">IMI Delhi vs FORE School of Management 2026: fees (₹22L vs ₹16.5L), CAT cutoff, placements (₹17 LPA vs ₹12 LPA), campus, accreditation, recruiters. Detailed MBA comparison.</p>
         </div>
       </div>
@@ -240,7 +242,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"FMS Delhi vs IMI Delhi","href":"/fms-vs-imi-delhi"},{"label":"IMI Delhi vs LBSIM","href":"/imi-delhi-vs-lbsim"},{"label":"MDI vs IMI","href":"/mdi-vs-imi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/imi-delhi"},{"label":"FORE School Admission 2026","href":"/fore-school-management-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"FMS Delhi vs IMI Delhi","href":"/fms-vs-imi-delhi"},{"label":"IMI Delhi vs LBSIM","href":"/imi-delhi-vs-lbsim"},{"label":"MDI vs IMI","href":"/mdi-vs-imi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"IMI Delhi Admission 2026","href":"/colleges/international-management-institute-new-delhi"},{"label":"FORE School Admission 2026","href":"/fore-school-management-delhi"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

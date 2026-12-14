@@ -1,9 +1,10 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { CheckCircle, Clock, Phone, Users, Star, Award } from "lucide-react"
 import CounsellingBooking from "@/components/leads/CounsellingBooking"
-import { generateMetadata as genMeta } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Free College Counselling in Delhi 2026",
   description:
     "Book a FREE 15-minute expert counselling session for Delhi college admissions",
@@ -54,7 +55,7 @@ export default function CounsellingPage() {
           </span>
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
             Get Free Expert Counselling for{" "}
-            <span className="text-red-400">Delhi College Admissions 2026</span>
+            <span className="text-red-400">Delhi College Admissions {admissionYear()}</span>
           </h1>
           <p className="text-blue-200 text-base max-w-2xl mx-auto mb-6">
             Talk to our Delhi education specialists. Get a personalized college shortlist, fee breakdown, and admission roadmap — in just 15 minutes.

@@ -1,4 +1,5 @@
 ﻿"use client"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useMemo, useEffect } from "react"
 import { Award, TrendingUp, MapPin, ExternalLink, Filter, ChevronUp, ChevronDown } from "lucide-react"
 import Link from "next/link"
@@ -64,7 +65,7 @@ export default function NIRFInsightsPage() {
         .map((c, idx) => ({
           "@type": "ListItem",
           position: idx + 1,
-          item: { "@type": "EducationalOrganization", name: c.name, url: `${BASE_URL}/colleges/${c.slug}` },
+          item: { "@type": "EducationalOrganization", name: c.name, url: `${BASE_URL}${collegeHref(c.slug)}` },
         })),
     },
   }), [allColleges])
@@ -332,7 +333,7 @@ export default function NIRFInsightsPage() {
                           <span className="text-xs text-gray-500">{college.stream}</span>
                         </td>
                         <td className="px-2 sm:px-4 py-3 text-center">
-                          <Link href={`/colleges/${college.slug}`} className="text-xs text-red-700 font-semibold hover:underline flex items-center justify-center gap-1">
+                          <Link href={collegeHref(college.slug)} className="text-xs text-red-700 font-semibold hover:underline flex items-center justify-center gap-1">
                             View <ExternalLink className="w-3 h-3" />
                           </Link>
                         </td>
@@ -381,7 +382,7 @@ export default function NIRFInsightsPage() {
                           <span className="text-xs text-gray-500">{college.stream}</span>
                         </td>
                         <td className="px-2 sm:px-4 py-3 text-center">
-                          <Link href={`/colleges/${college.slug}`} className="text-xs text-red-700 font-semibold hover:underline flex items-center justify-center gap-1">
+                          <Link href={collegeHref(college.slug)} className="text-xs text-red-700 font-semibold hover:underline flex items-center justify-center gap-1">
                             View <ExternalLink className="w-3 h-3" />
                           </Link>
                         </td>

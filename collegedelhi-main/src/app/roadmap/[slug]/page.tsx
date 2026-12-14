@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/pageMeta"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
@@ -6,7 +7,6 @@ import {
   CheckCircle2, XCircle, AlertTriangle, PhoneCall, ArrowLeft, ArrowRight, Clock,
 } from "lucide-react"
 import {
-  generateMetadata as genMeta,
   generateBreadcrumbSchema,
   generateFAQSchema,
 } from "@/lib/seo"
@@ -24,9 +24,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const r = getRoadmap(slug)
-  if (!r) return genMeta({ title: "Roadmap not found", description: "", path: `/roadmap/${slug}` })
+  if (!r) return pageMeta({ title: "Roadmap not found", description: "", path: `/roadmap/${slug}` })
 
-  return genMeta({
+  return pageMeta({
     title: `${r.title} 2026 — Subjects, Timeline, Exams & Careers`,
     description: r.tagline,
     path: `/roadmap/${r.slug}`,

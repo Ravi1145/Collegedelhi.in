@@ -1,12 +1,15 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, TrendingUp, BookOpen, IndianRupee } from "lucide-react"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Low Fees Engineering colleges in Delhi 2026",
   description:
     "List of affordable engineering colleges in Delhi 2026. DTU Delhi fees ₹80K/yr, NIET Noida ₹1.1L/yr",
@@ -40,7 +43,7 @@ const under5LColleges = [
     total4Yr: "~₹4–7L",
     naac: "A+",
     exam: "JEE Main / JEE",
-    slug: "dtu-delhi-delhi-technological-university",
+    slug: "dtu-delhi",
     note: "Best govt. — lowest fees overall",
   },
   {
@@ -163,7 +166,7 @@ export default function LowFeesEngineeringCollegesDELHIPage() {
               <span className="text-white">Low Fees Engineering Colleges Delhi</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Cheapest Engineering colleges in Delhi 2026
+              Cheapest Engineering colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Complete list of affordable B.Tech colleges in Delhi with fees under ₹5 lakh and ₹10 lakh total. Compare government vs private fee structures, scholarships, and best value options.
@@ -229,7 +232,7 @@ export default function LowFeesEngineeringCollegesDELHIPage() {
                       <td className="px-4 py-3 text-right text-xs text-gray-700">{c.feesPerYear}</td>
                       <td className="px-4 py-3 text-right text-xs font-semibold text-green-700 hidden md:table-cell">{c.total4Yr}</td>
                       <td className="px-4 py-3 text-center">
-                        <Link href={`/colleges/${c.slug}`} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
+                        <Link href={collegeHref(c.slug)} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
                           View →
                         </Link>
                       </td>
@@ -275,7 +278,7 @@ export default function LowFeesEngineeringCollegesDELHIPage() {
                       <td className="px-4 py-3 text-right text-xs text-gray-700">{c.feesPerYear}</td>
                       <td className="px-4 py-3 text-right text-xs font-semibold text-blue-700 hidden md:table-cell">{c.total4Yr}</td>
                       <td className="px-4 py-3 text-center">
-                        <Link href={`/colleges/${c.slug}`} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
+                        <Link href={collegeHref(c.slug)} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
                           View →
                         </Link>
                       </td>

@@ -1,12 +1,14 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, BookOpen } from "lucide-react"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Engineering Admission in Delhi Without JEE 2026",
   description:
     "Get B.Tech admission in Delhi without JEE Main score in 2026. 80%+ of Delhi engineering colleges accept JEE Main only",
@@ -99,7 +101,7 @@ export default function EngineeringAdmissionWithoutJEEPage() {
             </nav>
             <div className="inline-block bg-green-500/20 text-green-300 text-xs font-bold px-3 py-1 rounded-full mb-3">JEE NOT Required at 80%+ Delhi Colleges</div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Engineering Admission in Delhi Without JEE 2026
+              Engineering Admission in Delhi Without JEE {admissionYear()}
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Get B.Tech / BE admission at top Delhi engineering colleges using only JEE Main score. Complete guide to JEE Main colleges, lateral entry, and management quota routes — no JEE needed.

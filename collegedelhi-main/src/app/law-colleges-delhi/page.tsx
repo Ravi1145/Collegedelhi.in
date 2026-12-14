@@ -1,14 +1,17 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateArticleSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import ReviewedByline from "@/components/seo/ReviewedByline"
 import { SITE_URL } from "@/lib/site"
 
 const LAST_UPDATED = "June 2026"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Law Colleges in Delhi 2026",
   description: "Top law colleges in Delhi 2026 — NLU Delhi, DU Law Faculty, Campus Law Centre, Jamia Law, IP University",
   path: "/law-colleges-delhi",
@@ -113,7 +116,7 @@ export default function LawCollegesDELHI() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${BASE_URL}/colleges/${c.slug}`,
+      url: `${BASE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -146,7 +149,7 @@ export default function LawCollegesDELHI() {
             <span className="text-white">Law Colleges Delhi</span>
           </nav>
           <ReviewedByline lastUpdated={LAST_UPDATED} center />
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Law Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best Law Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Compare top LLB &amp; BA LLB colleges in Delhi — NLU Delhi, DU Law Faculty, Campus Law Centre, Jamia Law. Government fees, AILET &amp; DU Entrance cutoffs, placement data.
           </p>

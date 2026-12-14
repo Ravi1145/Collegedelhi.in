@@ -1,7 +1,7 @@
-﻿import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
+import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College ROI Calculator 2026 — Is Your College Worth the Fees?",
   description: "Calculate the return on investment for any Delhi college. Enter fees, expected salary and loan details to see break-even time, net ROI and 10-year earning potential. Compare DTU Delhi, FMS Delhi, IIIT Delhi and more.",
   path: "/roi-calculator",

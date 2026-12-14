@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Janakpuri, Delhi 2026 | IGDTUW, IP Colleges & DU",
   description: "Best colleges in Janakpuri, Delhi 2026 — IGDTUW (women's engineering), Vivekananda College DU, VIPS, and IP University affiliated colleges",
   path: "/colleges-janakpuri-delhi",
@@ -34,7 +37,7 @@ const faqs = [
 export default function CollegesJanakpuriDelhiPage() {
   const faqSchema = generateFAQSchema(faqs)
   const breadcrumbSchema = generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Colleges", url: "/colleges" }, { name: "Colleges in Janakpuri Delhi", url: "/colleges-janakpuri-delhi" }])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -49,7 +52,7 @@ export default function CollegesJanakpuriDelhiPage() {
             <Link href="/colleges" className="hover:text-white">Colleges</Link><span>/</span>
             <span className="text-white">Janakpuri Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Colleges in Janakpuri, Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Colleges in Janakpuri, Delhi {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">Janakpuri and West Delhi area has IGDTUW (India's best women's engineering college), several DU colleges, and IP University institutions — all Blue Line metro-accessible.</p>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[{ value: "IGDTUW", label: "Best Engg. College" }, { value: "₹14 LPA", label: "IGDTUW Avg Pkg" }, { value: "Blue Line", label: "Metro Access" }, { value: "₹10K/yr", label: "DU Min. Fees" }].map(s => (
@@ -69,7 +72,7 @@ export default function CollegesJanakpuriDelhiPage() {
         <div className="space-y-3 mb-10">
           {colleges.map((c) => (
             <div key={c.slug} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm">
-              <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
+              <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
               <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>
               <p className="text-xs text-gray-500 mt-1">{c.location}</p>
               <div className="flex flex-wrap gap-2 mt-2">

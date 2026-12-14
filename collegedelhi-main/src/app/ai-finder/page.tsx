@@ -1,10 +1,10 @@
 ﻿import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
+import { staticMetadata } from "@/lib/pageMeta"
 import AIRecommender from "@/components/ai/AIRecommender"
 import AIChatWidget from "@/components/ai/AIChatWidget"
 import { Sparkles, Brain, MessageCircle, Users } from "lucide-react"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "AI College Finder Delhi — Find Your Perfect College",
   description: "Use our AI-powered college finder to discover the best matching college in Delhi",
   path: "/ai-finder",

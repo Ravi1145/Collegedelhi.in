@@ -1,10 +1,13 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, TrendingUp, BookOpen, CheckCircle } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Colleges in Delhi 2026 | Rankings, Fees & Placements",
   description:
     "Top colleges in Delhi 2026 across all streams. IIT Delhi (Engineering #2), AIIMS (Medical #1), FMS Delhi (MBA #13), Miranda House, SRCC, DTU, NSUT — NIRF ranks",
@@ -290,7 +293,7 @@ export default function TopCollegesInDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -321,7 +324,7 @@ export default function TopCollegesInDelhiPage() {
                 Updated for 2026 Admissions
               </div>
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-                Top Colleges in Delhi 2026
+                Top Colleges in Delhi {admissionYear()}
               </h1>
               <p className="text-gray-300 text-lg leading-relaxed mb-6">
                 Complete ranking of top 15 colleges in Delhi NCR across all streams — Engineering, MBA, Medical, Law, Arts, Commerce. Compare NIRF ranks, NAAC grades, fees, and 2026 placement data.
@@ -394,7 +397,7 @@ export default function TopCollegesInDelhiPage() {
                   <tr key={c.slug} className={`border-t border-gray-100 ${i % 2 === 0 ? "bg-white" : "bg-gray-50"} hover:bg-red-50 transition-colors`}>
                     <td className="px-4 py-3 font-bold text-red-700">{c.rank}</td>
                     <td className="px-4 py-3">
-                      <Link href={`/colleges/${c.slug}`} className="font-semibold text-gray-900 hover:text-red-700 transition-colors block">
+                      <Link href={collegeHref(c.slug)} className="font-semibold text-gray-900 hover:text-red-700 transition-colors block">
                         {c.name}
                       </Link>
                       <span className="text-xs text-gray-500 block mt-0.5">{c.badge}</span>

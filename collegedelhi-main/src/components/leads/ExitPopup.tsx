@@ -1,5 +1,6 @@
 ﻿"use client"
 
+import { admissionYear } from "@/lib/text"
 import { useState, useEffect, useCallback } from "react"
 import { X, Phone, CheckCircle, Loader2, GraduationCap } from "lucide-react"
 
@@ -155,7 +156,7 @@ export default function ExitPopup() {
               <ul className="space-y-2 mb-6">
                 {[
                   "Personalised college shortlist based on your score",
-                  "Fees, cutoffs & placement data for 2026",
+                  `Fees, cutoffs & placement data for ${admissionYear()}`,
                   "Expert guidance — completely free",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2 text-sm text-gray-700">

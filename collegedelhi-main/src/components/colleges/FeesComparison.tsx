@@ -1,5 +1,6 @@
 "use client"
 
+import { collegeHref } from "@/lib/collegeLink"
 import { useEffect, useState } from "react"
 import Link from "next/link"
 import type { College } from "@/types"
@@ -52,7 +53,7 @@ export default function FeesComparison({ current }: { current: College }) {
                   {isCurrent ? (
                     <span className="flex items-center gap-1.5">{c.shortName} <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-orange-500 text-white">THIS</span></span>
                   ) : (
-                    <Link href={`/colleges/${c.slug}`} className="hover:text-orange-600 transition-colors">{c.shortName}</Link>
+                    <Link href={collegeHref(c.slug)} className="hover:text-orange-600 transition-colors">{c.shortName}</Link>
                   )}
                 </td>
                 <td className="py-2.5 px-3 text-gray-700">{fmt(c.feesRange.min, c.feesRange.max)}</td>

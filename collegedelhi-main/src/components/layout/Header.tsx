@@ -1,4 +1,6 @@
 "use client"
+import { admissionYear } from "@/lib/text"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState, useEffect, useLayoutEffect, useRef } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
@@ -79,7 +81,7 @@ const tools = [
 
 const explore = [
   { label: "News & Updates",  href: "/news",         icon: Newspaper },
-  { label: "Cutoffs 2026",    href: "/cutoffs",      icon: LineChart },
+  { label: `Cutoffs ${admissionYear()}`,    href: "/cutoffs",      icon: LineChart },
   { label: "Scholarships",    href: "/scholarships", icon: Gift },
   { label: "Community Q&A",   href: "/qa",           icon: MessageCircle },
   { label: "Blog & Guides",   href: "/blog",         icon: BookOpen },
@@ -167,7 +169,7 @@ export default function Header({ menu = EMPTY_NAV_MENU }: { menu?: NavMenuData }
     const items = backendColleges
       .filter(c => filterByKeywords(c.stream || "", kw))
       .slice(0, 5)
-      .map(c => ({ name: c.name.length > 34 ? c.name.slice(0, 34) + "..." : c.name, href: `/colleges/${c.slug}` }))
+      .map(c => ({ name: c.name.length > 34 ? c.name.slice(0, 34) + "..." : c.name, href: collegeHref(c.slug) }))
     items.push({ name: `All ${label} Colleges`, href: `/colleges?stream=${encodeURIComponent(label)}` })
     return items
   }
@@ -206,7 +208,7 @@ export default function Header({ menu = EMPTY_NAV_MENU }: { menu?: NavMenuData }
             {/* Logo */}
             <Link href="/" className="flex items-center flex-shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo-dark.png" alt="CollegeDelhi.in - Best colleges in Delhi" width={177} height={44} className="h-10 sm:h-11 w-auto object-contain" />
+              <img src="/logo-dark.png" alt="CollegeDelhi.in - Best colleges in Delhi" width={177} height={44} className="h-8 sm:h-9 w-auto object-contain" />
             </Link>
 
             {/* Search bar - desktop */}

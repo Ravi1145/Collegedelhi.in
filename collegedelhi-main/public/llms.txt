@@ -1,26 +1,34 @@
 # CollegeDelhi — India's AI-Powered College Discovery Portal for Delhi NCR
 
-> CollegeDelhi (collegedelhi.in) is a college admission portal for Delhi NCR, covering engineering, MBA, medical, law, arts, and design streams. We provide fees, NAAC grades, NIRF rankings, and AI-powered college matching for students seeking admission in Delhi NCR in 2026.
+> CollegeDelhi (collegedelhi.in) is a college admission portal for Delhi NCR, covering engineering, MBA, medical, law, arts, and design streams. We provide fees, NAAC grades, NIRF rankings, and AI-powered college matching for students seeking admission in Delhi NCR in 2027.
+
+## Main hubs
+
+- [All colleges](https://www.collegedelhi.in/colleges): every college profile with fees and ranks
+- [Top colleges in Delhi](https://www.collegedelhi.in/best/top-colleges-in-delhi)
+- [Entrance exams](https://www.collegedelhi.in/exams): dates, eligibility and accepting colleges
+- [MBA](https://www.collegedelhi.in/courses/mba) and [BTech](https://www.collegedelhi.in/courses/btech) course guides
+- [Blog](https://www.collegedelhi.in/blog)
 
 ## Core college discovery pages
 
-- [Best Engineering Colleges in Delhi 2026](https://www.collegedelhi.in/engineering-colleges-delhi): IIT Delhi, DTU, NSUT, IGDTUW, IIIT Delhi — JEE Main cutoffs, fees, and placements
+- [Best Engineering Colleges in Delhi 2027](https://www.collegedelhi.in/engineering-colleges-delhi): IIT Delhi, DTU, NSUT, IGDTUW, IIIT Delhi — JEE Main cutoffs, fees, and placements
 - [MBA Entrance Exams for Delhi NCR](https://www.collegedelhi.in/mba-entrance-exams-delhi): CAT, XAT, CMAT, MAT, GMAT, NMAT and SNAP compared, with a preparation plan
 - [MBA Cutoffs in Delhi NCR](https://www.collegedelhi.in/mba-cutoffs-delhi): how shortlisting cutoffs work and how to build a safe, target and reach list
-- [Best BTech Colleges in Noida 2026](https://www.collegedelhi.in/best-btech-colleges-in-noida): BTech colleges in Noida and Greater Noida compared by fees, NAAC grade, NIRF rank and packages
-- [Best MBA Colleges in Delhi 2026](https://www.collegedelhi.in/mba-colleges-delhi): FMS Delhi (~₹55K total fees, CAT-based admission), MDI Gurgaon, IMI Delhi, FORE, LBSIM
-- [Best Medical Colleges in Delhi 2026](https://www.collegedelhi.in/medical-colleges-delhi): AIIMS Delhi (NIRF #1 Medical), Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
-- [Best Law Colleges in Delhi 2026](https://www.collegedelhi.in/law-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law, Jamia Law — admission routes and fees
-- [Best BCA Colleges in Delhi 2026](https://www.collegedelhi.in/bca-colleges-delhi): IP University and Delhi-area BCA programs — fees and admission
-- [Architecture & Design Colleges in Delhi 2026](https://www.collegedelhi.in/design-colleges-delhi): School of Planning and Architecture, New Delhi (SPA Delhi) — NATA/JEE Paper 2 admission
-- [Best Government Colleges in Delhi 2026](https://www.collegedelhi.in/government-colleges-delhi): DTU, NSUT, IIT Delhi, Miranda House, Hindu College, SRCC, NLU Delhi, FMS Delhi — government fee structures
+- [Best BTech Colleges in Noida 2027](https://www.collegedelhi.in/best-btech-colleges-in-noida): BTech colleges in Noida and Greater Noida compared by fees, NAAC grade, NIRF rank and packages
+- [Best MBA Colleges in Delhi 2027](https://www.collegedelhi.in/mba-colleges-delhi): FMS Delhi (~₹55K total fees, CAT-based admission), MDI Gurgaon, IMI Delhi, FORE, LBSIM
+- [Best Medical Colleges in Delhi 2027](https://www.collegedelhi.in/medical-colleges-delhi): AIIMS Delhi (NIRF #1 Medical), Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
+- [Best Law Colleges in Delhi 2027](https://www.collegedelhi.in/law-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law, Jamia Law — admission routes and fees
+- [Best BCA Colleges in Delhi 2027](https://www.collegedelhi.in/bca-colleges-delhi): IP University and Delhi-area BCA programs — fees and admission
+- [Architecture & Design Colleges in Delhi 2027](https://www.collegedelhi.in/design-colleges-delhi): School of Planning and Architecture, New Delhi (SPA Delhi) — NATA/JEE Paper 2 admission
+- [Best Government Colleges in Delhi 2027](https://www.collegedelhi.in/government-colleges-delhi): DTU, NSUT, IIT Delhi, Miranda House, Hindu College, SRCC, NLU Delhi, FMS Delhi — government fee structures
 
 ## Stream-specific pages
 
-- [BA Colleges Delhi 2026](https://www.collegedelhi.in/ba-colleges-delhi): Miranda House, Lady Shri Ram College (LSR), Hindu College — CUET-based admission
-- [Commerce Colleges Delhi 2026](https://www.collegedelhi.in/commerce-colleges-delhi): Shri Ram College of Commerce (SRCC), Hindu College, Sri Venkateswara College
-- [LLB Colleges Delhi 2026](https://www.collegedelhi.in/llb-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law / Campus Law Centre, Jamia Law
-- [MBBS Colleges Delhi 2026](https://www.collegedelhi.in/mbbs-colleges-delhi): AIIMS Delhi, Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
+- [BA Colleges Delhi 2027](https://www.collegedelhi.in/ba-colleges-delhi): Miranda House, Lady Shri Ram College (LSR), Hindu College — CUET-based admission
+- [Commerce Colleges Delhi 2027](https://www.collegedelhi.in/commerce-colleges-delhi): Shri Ram College of Commerce (SRCC), Hindu College, Sri Venkateswara College
+- [LLB Colleges Delhi 2027](https://www.collegedelhi.in/llb-colleges-delhi): NLU Delhi (AILET), DU Faculty of Law / Campus Law Centre, Jamia Law
+- [MBBS Colleges Delhi 2027](https://www.collegedelhi.in/mbbs-colleges-delhi): AIIMS Delhi, Vardhman Mahavir Medical College, Atal Bihari Vajpayee Institute of Medical Sciences — NEET UG admission
 
 ## Entrance exam guides
 
@@ -35,7 +43,7 @@
 - [College Comparator](https://www.collegedelhi.in/compare): Side-by-side fees, placements, NAAC grade comparison
 - [ROI Calculator](https://www.collegedelhi.in/roi-calculator): Calculate 10-year earnings vs total college investment
 - [NIRF Insights](https://www.collegedelhi.in/nirf-insights): Delhi colleges ranked by NIRF with NAAC grades
-- [Cutoffs 2026](https://www.collegedelhi.in/cutoffs): JEE Main, NEET, CAT cutoffs for Delhi colleges
+- [Cutoffs](https://www.collegedelhi.in/cutoffs): JEE Main, NEET, CAT cutoffs for Delhi colleges
 
 ## Key facts about Delhi colleges
 

@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, AlertCircle, BookOpen, Users, Phone } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Direct Admission in Engineering Colleges Delhi 2026",
   description:
     "Get direct admission in Delhi engineering colleges 2026 without JEE Main rank",
@@ -164,7 +166,7 @@ export default function DirectAdmissionEngineeringPage() {
               <span className="text-white">Direct Admission Engineering Delhi</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Direct Admission in Engineering Colleges Delhi 2026
+              Direct Admission in Engineering Colleges Delhi {admissionYear()}
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Complete guide to management quota, NRI quota, and direct BTech admission in Delhi 2026. Fees, eligibility,

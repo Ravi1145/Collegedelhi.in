@@ -1,10 +1,12 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BBA Colleges in Delhi 2026",
   description: "Top BBA colleges in Delhi 2026: SSCBS DU (₹18K/yr), Amity Noida, JIMS, BPIT. CUET & IPU CET cutoffs, fees ₹18K–₹2.5L/yr, placements ₹3.5–15 LPA.",
   path: "/bba-colleges-delhi",
@@ -64,7 +66,7 @@ export default function BBACollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

@@ -1,5 +1,6 @@
 ﻿"use client"
 
+import { collegeHref } from "@/lib/collegeLink"
 import { useEffect, useRef, useState, useCallback, useMemo } from "react"
 import { useRouter } from "next/navigation"
 import Fuse from "fuse.js"
@@ -61,7 +62,7 @@ export default function SearchModal() {
 
   const navigate = useCallback((slug: string) => {
     closeModal()
-    router.push(`/colleges/${slug}`)
+    router.push(collegeHref(slug))
   }, [closeModal, router])
 
   useEffect(() => {

@@ -1,5 +1,9 @@
-﻿import { Metadata } from "next"
-import { notFound } from "next/navigation"
+﻿import { redirectOrNotFound } from "@/lib/redirect"
+import { realCollegeSlug } from "@/lib/collegeLink"
+import { admissionYear, lpa } from "@/lib/text"
+import { Metadata } from "next"
+import { pageMeta } from "@/lib/pageMeta"
+import { permanentRedirect } from "next/navigation"
 import { colleges, getCollegeBySlug } from "@/data/colleges"
 
 export const revalidate = 300 // ISR — re-render every 5 min; on-demand revalidation via admin also busts this
@@ -8,7 +12,7 @@ import CollegeProfile from "@/components/colleges/CollegeProfile"
 import Admission2026Block from "@/components/colleges/Admission2026Block"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 import { getAdmission2026 } from "@/data/admission2026"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateCollegeSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateCollegeSchema, generateFAQSchema } from "@/lib/seo"
 import type { College } from "@/types"
 
 function ncrLocation(city?: string | null): string {
@@ -55,6 +59,8 @@ function mapDBToCollege(db: DBCollege): College {
   }
 }
 
+const inLakh = (rupees: number) => rupees >= 100000 ? `${(rupees / 100000).toFixed(1).replace(/\.0$/, "")}L` : rupees.toLocaleString("en-IN")
+
 interface Props {
   params: Promise<{ slug: string }>
 }
@@ -80,9 +86,9 @@ export async function generateStaticParams() {
 }
 
 // Resolve college + details: Supabase published first, then local, then external API
-async function resolveCollege(slug: string): Promise<{ college: College; details?: CollegeDetails } | null> {
+async function resolveCollege(slug: string): Promise<{ college: College; details?: CollegeDetails; seo?: { title?: string; description?: string; city?: string } } | null> {
   // 1. Try Supabase published colleges
-  try {
+  {
     const dbCollege = await getDBCollege(slug)
     if (dbCollege && dbCollege.status === 'published') {
       // Merge top-level faqs into details so CollegeProfile and FAQ schema can find them
@@ -91,10 +97,8 @@ async function resolveCollege(slug: string): Promise<{ college: College; details
         : dbCollege.faqs?.length
           ? { faqs: dbCollege.faqs }
           : undefined
-      return { college: mapDBToCollege(dbCollege), details }
+      return { college: mapDBToCollege(dbCollege), details, seo: { title: dbCollege.meta_title, description: dbCollege.meta_desc, city: dbCollege.city } }
     }
-  } catch {
-    // ignore DB errors, fall through
   }
 
   // 2. Try local static data
@@ -110,21 +114,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!resolved) return {}
   const { college } = resolved
 
-  const nirfText  = college.nirfRank ? `, NIRF #${college.nirfRank}` : ""
-  const feesMin   = college.feesRange.min > 0 ? `₹${(college.feesRange.min / 100000).toFixed(1)}L` : ""
-  const feesMax   = college.feesRange.max > 0 ? `₹${(college.feesRange.max / 100000).toFixed(1)}L/yr` : ""
-  const feesText  = feesMin && feesMax ? ` | Fees ${feesMin}–${feesMax}` : ""
-  const placText  = college.avgPlacement > 0
-    ? ` | ₹${(college.avgPlacement / 100000).toFixed(1)}L avg pkg`
-    : ""
+  const { seo } = resolved
 
-  // Use the short name in the title when the full name is long, so the
-  // rendered title stays under the ~580px SERP truncation threshold.
+  // Only what the record really has; an empty value leaves its whole phrase out.
+  const { min, max } = college.feesRange
+  const fees = !min && !max ? "" : !max || min === max ? `₹${inLakh(min || max)}` : `₹${inLakh(min)}–₹${inLakh(max)}`
+  const ranks = [college.naac && `NAAC ${college.naac}`, college.nirfRank && `NIRF #${college.nirfRank}`].filter(Boolean).join(", ")
+  const facts = [ranks, fees && `fees ${fees} a year`, college.avgPlacement > 0 && `average package ${lpa(college.avgPlacement)}`].filter(Boolean).join("; ")
+  const city = seo?.city || "Delhi NCR"
+  const year = admissionYear()
   const titleName = college.name.length > 30 && college.shortName ? college.shortName : college.name
 
-  return genMeta({
-    title: `${titleName} Admission 2026${college.naac ? ` | NAAC ${college.naac}` : ""}${nirfText} | Fees & Cutoff`,
-    description: `${college.name} (${college.shortName}) admission 2026 — ${college.type} college in ${college.location || "Delhi NCR"}.${college.naac ? ` NAAC ${college.naac}` : ""}${nirfText}${feesText}${placText}. Entrance: ${college.entranceExams.slice(0, 2).join(", ") || "check the institute website"}. Compare fees, cutoffs & reviews — free.`,
+  return pageMeta({
+    exact: { title: !!seo?.title, description: !!seo?.description },
+    title: seo?.title || `${titleName} Admission ${year}: Fees, Cutoff & Placements`,
+    description: seo?.description || `${college.name}, ${city}: admission ${year}.${facts ? ` ${facts}.` : ""} Courses, eligibility and how to apply.`,
     path: `/colleges/${slug}`,
     keywords: [
       college.name.toLowerCase(),
@@ -144,7 +148,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CollegePage({ params }: Props) {
   const { slug } = await params
   const resolved = await resolveCollege(slug)
-  if (!resolved) notFound()
+  if (!resolved) {
+    const real = realCollegeSlug(slug)
+    if (real && real !== slug) permanentRedirect(`/colleges/${real}`)
+    return redirectOrNotFound(`/colleges/${slug}`)
+  }
   const { college, details } = resolved
   const admissionData = getAdmission2026(slug)
 

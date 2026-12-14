@@ -1,6 +1,5 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import Script from "next/script"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import CollegePredictorTool from "@/components/tools/CollegePredictorTool"
 import ToolPageSections, { toolFaqSchema } from "@/components/tools/ToolPageSections"
 import { TOOL_CONTENT, TOOL_NAMES } from "@/components/tools/toolPageContent"
@@ -8,7 +7,7 @@ import { Target } from "lucide-react"
 
 const KEY = "admission-predictor"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "College Predictor — Predict Your Colleges in Delhi by Percentile",
   description: "Enter your entrance exam, percentile and category to predict the best colleges in Delhi you can get into, with recommended picks from CollegeDelhi.",
   path: "/admission-predictor",
@@ -36,8 +35,7 @@ export default function AdmissionPredictorPage() {
           section, a CAP-tier reference table, tips and related-tool links, and
           it emits FAQPage JSON-LD, which the hand-rolled FAQ did not. */}
       <ToolPageSections toolName={TOOL_NAMES[KEY]} content={TOOL_CONTENT[KEY]} />
-      <Script
-        id="tool-faq-schema"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toolFaqSchema(TOOL_CONTENT[KEY].faqs)) }}
       />

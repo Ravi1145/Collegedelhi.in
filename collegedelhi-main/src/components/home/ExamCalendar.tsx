@@ -1,4 +1,5 @@
 ﻿import Link from "next/link"
+import { admissionYear } from "@/lib/text"
 import { Calendar, ArrowRight, ExternalLink } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
@@ -48,7 +49,7 @@ export default async function ExamCalendar() {
               Upcoming Exams
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">
-              Entrance Exam Calendar 2026
+              Entrance Exam Calendar {admissionYear()}
             </h2>
             <p className="text-gray-500 mt-1">Key dates for engineering, MBA, and medical entrance exams</p>
           </div>

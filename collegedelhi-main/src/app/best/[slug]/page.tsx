@@ -1,8 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { pageMeta } from "@/lib/pageMeta"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { notFound } from "next/navigation"
+import { redirectOrNotFound } from "@/lib/redirect"
+import { lpa } from "@/lib/text"
 import LeadCTASection from "@/components/leads/LeadCTASection"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { getListingPage, getListingPageSlugs } from "@/lib/cms"
 
 // Pages built in the admin panel (Content > Listing pages). Colleges are picked by the admin's filters and pins.
@@ -22,7 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = await getListingPage(slug)
   if (!page) return { title: "Page not found", robots: { index: false, follow: false } }
-  const base = genMeta({
+  const base = await pageMeta({
+    exact: { title: !!page.metaTitle, description: !!page.metaDesc },
     title: page.metaTitle || page.title,
     description: page.metaDesc || page.intro.slice(0, 155) || page.title,
     path: `/best/${page.slug}`,
@@ -35,7 +39,7 @@ const rupees = (n?: number | null) => (n ? `₹${Number(n).toLocaleString("en-IN
 export default async function BestListingPage({ params }: Props) {
   const { slug } = await params
   const page = await getListingPage(slug)
-  if (!page) notFound()
+  if (!page) return redirectOrNotFound(`/best/${slug}`)
 
   const paragraphs = page.body.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
   const schemas = [
@@ -68,13 +72,13 @@ export default async function BestListingPage({ params }: Props) {
                 <span className="text-xl font-extrabold text-blue-700 w-8 shrink-0">{i + 1}</span>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-lg font-bold text-gray-900">
-                    <Link href={`/colleges/${c.slug}`} className="hover:underline">{c.name}</Link>
+                    <Link href={collegeHref(c.slug)} className="hover:underline">{c.name}</Link>
                   </h2>
                   <p className="text-sm text-gray-600">{[c.city, c.type, c.nirf_rank ? `NIRF ${c.nirf_rank}` : null].filter(Boolean).join(" · ")}</p>
                   <dl className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm text-gray-700">
                     {c.rating ? <div><dt className="inline text-gray-500">Rating </dt><dd className="inline font-medium">{c.rating}/5</dd></div> : null}
                     {c.fees_min ? <div><dt className="inline text-gray-500">Fees from </dt><dd className="inline font-medium">{rupees(c.fees_min)}</dd></div> : null}
-                    {c.avg_placement ? <div><dt className="inline text-gray-500">Average package </dt><dd className="inline font-medium">{c.avg_placement} LPA</dd></div> : null}
+                    {c.avg_placement ? <div><dt className="inline text-gray-500">Average package </dt><dd className="inline font-medium">{lpa(c.avg_placement)}</dd></div> : null}
                   </dl>
                 </div>
               </div>

@@ -1,10 +1,11 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi Admission Deadline Tracker 2026",
   description:
     "All Delhi college admission deadlines for 2026 in one place. JEE Main, JAC Delhi Rounds, SNAP, CMAT, NEET, CAT — never miss a deadline for engineering or MBA",

@@ -113,7 +113,7 @@ export function mountCms(app) {
 
   // ───────── admin: generic CRUD for the CMS tables ─────────
   const validate = (name, body, isNew) => {
-    if (name === "blocks") { if (isNew && !/^[a-z][a-z0-9_]{1,39}$/.test(body.type || "")) return "Block type is required (lowercase letters, numbers, underscore)" }
+    if (name === "blocks") { if (isNew && !/^[a-z][a-z0-9_-]{1,39}$/.test(body.type || "")) return "Block type is required (lowercase letters, numbers, underscore, hyphen)" }
     if (name === "listing_pages") { if (isNew && !String(body.title || "").trim()) return "Title is required" }
     if (name === "redirects") {
       for (const k of ["fromPath", "toPath"]) if (k in body || isNew) {

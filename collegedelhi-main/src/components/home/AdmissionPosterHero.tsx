@@ -1,4 +1,5 @@
 ﻿"use client"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import { PhoneCall, CheckCircle2, GraduationCap, Users, TrendingUp, Building2 } from "lucide-react"
 
@@ -67,7 +68,7 @@ export default function AdmissionPosterHero() {
           <h2 className="text-5xl md:text-6xl font-black mb-4">
             <span className="text-[#0A1628]">ADMISSION</span>
             <br />
-            <span className="text-red-600">OPEN 2026</span>
+            <span className="text-red-600">OPEN {admissionYear()}</span>
           </h2>
           <p className="text-gray-600 text-xl font-bold">ALL IN DELHI</p>
         </div>

@@ -1,11 +1,13 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best LLB Colleges in Delhi 2026",
   description: "Top LLB colleges in Delhi 2026 — NLU Delhi, DU Law Faculty, Jamia Law, IP University Law. Compare BA LLB / LLB (3yr) fees ₹15K–₹2.5L/yr, CLAT & CUET cutoffs.",
   path: "/llb-colleges-delhi",
@@ -64,7 +66,7 @@ export default function LLBCollegesDelhi() {
             <span>›</span>
             <span className="text-white">LLB Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best LLB Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Best LLB Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             Top BA LLB & LLB (3yr) colleges in Delhi — NLU Delhi, DU Law Faculty, Jamia, IP University. Fees ₹12K–₹2.5L/yr, CLAT cutoffs, law career placements.
           </p>

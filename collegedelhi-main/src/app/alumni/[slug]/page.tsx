@@ -1,9 +1,9 @@
 ﻿import { Metadata } from "next"
+import { pageMeta } from "@/lib/pageMeta"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { CheckCircle, ArrowLeft, Briefcase, GraduationCap, Star } from "lucide-react"
 import {
-  generateMetadata as genMeta,
   generateBreadcrumbSchema,
 } from "@/lib/seo"
 import { allAlumni } from "@/data/alumni"
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!alumni) return {}
 
   const { name, course, college } = alumni
-  return genMeta({
+  return pageMeta({
     title: `${name} — ${course} at ${college} | CollegeDelhi Alumni`,
     description: `${name} graduated from ${college} with ${course} (${alumni.year}). Now at ${alumni.company}. Read highlights and connect with verified Delhi alumni.`,
     path: `/alumni/${slug}`,

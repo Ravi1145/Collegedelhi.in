@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 Part-Time & Weekend MBA Colleges in Delhi 2026: ₹2.4L+",
   absoluteTitle: true,
   description: "6 part-time and weekend MBA options in Delhi NCR: FMS Evening, IMT, MDI, LBSIM, IIM Lucknow, Amity. Fees ₹2.4L–₹19.5L total, schedules, eligibility.",
@@ -62,7 +64,7 @@ export default function PartTimeMBADelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

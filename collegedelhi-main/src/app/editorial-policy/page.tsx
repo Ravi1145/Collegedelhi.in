@@ -1,8 +1,8 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Editorial Policy",
   description: "CollegeDelhi's editorial standards, data verification process, update schedule, and independence policy for Delhi college rankings, fees, and placement data.",
   path: "/editorial-policy",

@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "8 Delhi MBA Colleges Accepting CAT 2026: Cutoff 70–99%ile",
   absoluteTitle: true,
   description: "8 Delhi NCR B-schools accepting CAT: FMS, MDI, IIFT, IMI, FORE, BIMTECH, LBSIM, DSM-DTU. Cutoffs 70–99 percentile, fees ₹2.4L–₹22.5L. Check your options.",
@@ -47,7 +49,7 @@ export default function CatCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

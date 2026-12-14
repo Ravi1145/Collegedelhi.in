@@ -1,10 +1,11 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
 import Link from "next/link"
 import { BookOpen, ChevronRight } from "lucide-react"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema } from "@/lib/seo"
 import { GUIDE_INDEX, type GuideCategory } from "@/data/guideIndex"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "All College Guides Delhi 2026 — Fees, Cutoffs & Admissions",
   description:
     "Every CollegeDelhi guide in one place: engineering, MBA, medical, law, design, arts and commerce. Fees, cutoffs, placements and admissions for Delhi NCR.",

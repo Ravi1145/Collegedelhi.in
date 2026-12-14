@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, Award, BookOpen, TrendingUp } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "7 MBA Scholarships in Delhi 2026: Up to Full Tuition Waiver",
   absoluteTitle: true,
   description:
@@ -149,7 +151,7 @@ export default function MBACollegesDELHIScholarshipPage() {
               <span className="text-white">Scholarships 2026</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              MBA colleges in Delhi with Scholarship 2026
+              MBA colleges in Delhi with Scholarship {admissionYear()}
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Complete guide to MBA scholarships at Delhi colleges — government fee waivers, institutional merit awards, and national fellowships. Reduce your MBA cost from ₹22L to under ₹5L.

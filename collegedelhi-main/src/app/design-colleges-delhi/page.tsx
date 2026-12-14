@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
 import StreamCollegesTable from "@/components/colleges/StreamCollegesTable"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateCourseSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Design & Architecture Colleges in Delhi 2026",
   description: "Top design and architecture colleges in Delhi 2026. School of Planning and Architecture (SPA Delhi) and NIFT/NID entrance guidance",
   path: "/design-colleges-delhi",
@@ -65,7 +67,7 @@ return (
             <span>›</span>
             <span className="text-white">Design Colleges Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Design &amp; Architecture Colleges in Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Design &amp; Architecture Colleges in Delhi {admissionYear()}</h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             School of Planning and Architecture, New Delhi (SPA Delhi) — India's premier government B.Arch institute. NATA/JEE Paper 2 admission and NID/NIFT design entrance guidance.
           </p>

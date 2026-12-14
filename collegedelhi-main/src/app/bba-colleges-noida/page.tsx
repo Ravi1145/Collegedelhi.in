@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BBA Colleges in Noida 2026",
   description: "Top BBA colleges in Noida NCR 2026 — Amity University, Galgotias, Sharda, IILM, GL Bajaj. CUET/direct admission, fees ₹60K–3L/yr, average placements ₹4–7 LPA",
   path: "/bba-colleges-noida",
@@ -34,7 +37,7 @@ const faqs = [
 export default function BBACollegesNoidaPage() {
   const faqSchema = generateFAQSchema(faqs)
   const breadcrumbSchema = generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "BBA Colleges Delhi", url: "/bba-colleges-delhi" }, { name: "BBA Colleges Noida", url: "/bba-colleges-noida" }])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -49,7 +52,7 @@ export default function BBACollegesNoidaPage() {
             <Link href="/bba-colleges-delhi" className="hover:text-white">BBA Colleges</Link><span>/</span>
             <span className="text-white">Noida</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best BBA Colleges in Noida 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Best BBA Colleges in Noida {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">Noida has 6+ BBA colleges — Amity (NAAC A+, ₹7 LPA avg), Galgotias (NAAC A+, ₹70K/yr), IILM, GL Bajaj, Sharda, Jaipuria. Admission via CUET, IPU CET, or direct merit.</p>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[{ value: "6+", label: "BBA Colleges" }, { value: "NAAC A+", label: "Top Colleges" }, { value: "₹60K", label: "Min. Fees/yr" }, { value: "3 Years", label: "Duration" }].map(s => (
@@ -71,7 +74,7 @@ export default function BBACollegesNoidaPage() {
             <div key={c.slug} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center gap-4">
               <div className="w-10 h-10 bg-[#0A1628] rounded-xl flex items-center justify-center text-white font-bold text-sm shrink-0">{c.rank}</div>
               <div className="flex-1">
-                <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
+                <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
                 <div className="text-[10px] text-red-600 mt-0.5">{c.highlight}</div>
                 <div className="flex flex-wrap gap-2 mt-1">
                   <span className="text-xs bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full">NAAC {c.naac}</span>

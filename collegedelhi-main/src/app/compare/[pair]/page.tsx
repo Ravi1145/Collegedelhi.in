@@ -1,4 +1,6 @@
-﻿import { Metadata } from "next"
+﻿import { pageMeta } from "@/lib/pageMeta"
+import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
@@ -81,10 +83,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!a || !b) return {}
   const aShort = a.name.split("—")[0].trim()
   const bShort = b.name.split("—")[0].trim()
-  return {
+  return pageMeta({
     title: `${aShort} vs ${bShort} 2026 — Fees, Placements, Cutoff Compared`,
     description: `${aShort} vs ${bShort} 2026: NAAC grade, NIRF rank, fees, placement data, cutoff and admission process compared side-by-side. Which is better for you?`,
-    alternates: { canonical: `/compare/${pair}` },
+    path: `/compare/${pair}`,
     keywords: [
       `${aShort} vs ${bShort}`,
       `${aShort} vs ${bShort} which is better`,
@@ -92,7 +94,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${aShort} vs ${bShort} fees`,
       `${aShort} vs ${bShort} cutoff 2026`,
     ],
-  }
+  })
 }
 
 const COMPARE_ROWS: { label: string; key: keyof CollegeEntry | "placement" }[] = [
@@ -226,7 +228,7 @@ export default async function ComparePage({ params }: Props) {
                   <h3 className="font-bold text-gray-900 mb-2">{col.name.split("—")[0].trim()}</h3>
                   <p className="text-3xl font-extrabold text-red-600 mb-1">{col.fees}</p>
                   <p className="text-sm text-gray-500">{col.type} · {col.city}</p>
-                  <Link href={`/colleges/${toRealProfileSlug(col.slug)}`} className="mt-3 inline-block text-sm text-red-700 font-semibold hover:underline">
+                  <Link href={collegeHref(toRealProfileSlug(col.slug))} className="mt-3 inline-block text-sm text-red-700 font-semibold hover:underline">
                     Full fee structure →
                   </Link>
                 </div>

@@ -1,7 +1,8 @@
+import PageContent from "@/components/seo/PageContent"
 ﻿import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
+import { staticMetadata } from "@/lib/pageMeta"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Predictor 2026 — JEE Main, JEE, NEET, CAT",
   description: "Free Delhi college predictor 2026. Enter your JEE Main percentile, JEE Main rank, NEET score or CAT percentile and instantly see which engineering, MBA and medical colleges in Delhi you can get — based on 2020–2026 cutoff data.",
   path: "/predictor",
@@ -18,5 +19,10 @@ export const metadata: Metadata = genMeta({
 })
 
 export default function PredictorLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>
+  return (
+    <>
+      {children}
+      <PageContent path="/predictor" />
+    </>
+  )
 }

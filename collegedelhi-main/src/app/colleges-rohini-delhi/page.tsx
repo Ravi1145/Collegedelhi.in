@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Rohini, Delhi 2026",
   description: "Best colleges in Rohini, Delhi 2026 — DTU (Sector 22/Rohini), MAIT (Sector 22), BPIT, GTBIT, JIMS Rohini",
   path: "/colleges-rohini-delhi",
@@ -54,7 +57,7 @@ export default function CollegesRohiniDelhiPage() {
     numberOfItems: colleges.length,
     itemListElement: colleges.map((c, i) => ({
       "@type": "ListItem", position: i + 1, name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -73,7 +76,7 @@ export default function CollegesRohiniDelhiPage() {
             <span>/</span>
             <span className="text-white">Colleges in Rohini Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Colleges in Rohini, Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">Colleges in Rohini, Delhi {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl">
             Rohini is home to DTU — one of India's best government engineering colleges — plus MAIT, BPIT, GTBIT, and JIMS Rohini. All Red Line metro-accessible via Rohini East, West, and Rithala stations.
           </p>
@@ -92,7 +95,7 @@ export default function CollegesRohiniDelhiPage() {
             <div key={c.slug} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center gap-4">
               <div className="w-10 h-10 bg-[#0A1628] rounded-xl flex items-center justify-center text-white font-bold text-sm shrink-0">{i + 1}</div>
               <div className="flex-1">
-                <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
+                <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
                 <p className="text-xs text-gray-500 mt-0.5">{c.location}</p>
                 <div className="flex flex-wrap gap-2 mt-1">
                   <span className="text-xs bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-medium">NAAC {c.naac}</span>

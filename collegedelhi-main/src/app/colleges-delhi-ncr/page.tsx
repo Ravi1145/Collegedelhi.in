@@ -1,9 +1,12 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
 import LeadCTASection from "@/components/leads/LeadCTASection"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Colleges in Delhi NCR 2026 — Rankings, Fees & Placements",
   description: "Top colleges in Delhi NCR 2026 across Delhi, Noida, Gurgaon & Greater Noida: IIT Delhi, AIIMS, FMS, DTU, MDI Gurgaon, BIMTECH, Bennett. Compare fees from ₹1,628/yr, NIRF ranks & placements.",
   path: "/colleges-delhi-ncr",
@@ -76,7 +79,7 @@ export default function CollegesDelhiNCRPage() {
     { name: "Colleges in Delhi NCR", url: "/colleges-delhi-ncr" },
   ])
   const itemListSchema = generateItemListSchema(
-    colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `${c.city} | NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
+    colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `${c.city} | NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
   )
 
   return (
@@ -94,7 +97,7 @@ export default function CollegesDelhiNCRPage() {
             <span className="text-white">Delhi NCR</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Top Colleges in Delhi NCR 2026
+            Top Colleges in Delhi NCR {admissionYear()}
           </h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             Delhi NCR — covering Delhi, Noida, Greater Noida, Gurugram, Ghaziabad, and Faridabad — is one of India&apos;s biggest education hubs, with hundreds of colleges. It hosts the NIRF-ranked #1 medical college (AIIMS), #2 engineering institute (IIT Delhi) and #1 college (Miranda House), plus FMS, known for low fees and strong MBA placements. Compare all NCR colleges by fees, NIRF rank, and placements.
@@ -152,7 +155,7 @@ export default function CollegesDelhiNCRPage() {
                   {i + 1}
                 </div>
                 <div className="flex-1">
-                  <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">
+                  <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">
                     {c.name}
                   </Link>
                   <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>

@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Pitampura, Delhi 2026",
   description: "Best colleges in Pitampura, Delhi 2026 — MAIT, VIPS, Delhi Technical Campus, and DU colleges near Pitampura",
   path: "/colleges-pitampura-delhi",
@@ -34,7 +37,7 @@ const faqs = [
 export default function CollegesPitampuraDelhiPage() {
   const faqSchema = generateFAQSchema(faqs)
   const breadcrumbSchema = generateBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Colleges", url: "/colleges" }, { name: "Colleges in Pitampura Delhi", url: "/colleges-pitampura-delhi" }])
-  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
+  const itemListSchema = generateItemListSchema(colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.placement}` })))
 
   return (
     <>
@@ -49,7 +52,7 @@ export default function CollegesPitampuraDelhiPage() {
             <Link href="/colleges" className="hover:text-white">Colleges</Link><span>/</span>
             <span className="text-white">Pitampura Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Colleges in Pitampura, Delhi 2026</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Colleges in Pitampura, Delhi {admissionYear()}</h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">Pitampura and nearby Rohini area hosts MAIT, VIPS, Delhi Technical Campus, and MSI — offering Engineering, BCA, Law, and MBA via IP University. Red Line metro (Kohat Enclave, Pitampura stations) connects to all of Delhi.</p>
         </div>
       </div>
@@ -64,7 +67,7 @@ export default function CollegesPitampuraDelhiPage() {
         <div className="space-y-3 mb-10">
           {colleges.map((c) => (
             <div key={c.slug} className="bg-white border border-gray-100 rounded-xl p-4 shadow-sm">
-              <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
+              <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">{c.name}</Link>
               <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>
               <p className="text-xs text-gray-500 mt-1">{c.location}</p>
               <div className="flex flex-wrap gap-2 mt-2">

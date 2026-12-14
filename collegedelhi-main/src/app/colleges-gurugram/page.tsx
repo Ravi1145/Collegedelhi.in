@@ -1,8 +1,11 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Gurugram (Gurgaon) 2026",
   description: "Top colleges in Gurugram 2026 — MDI Gurgaon (NIRF #9), GD Goenka University, BML Munjal University, K.R. Mangalam, Amity Gurugram. Engineering, MBA, BBA, BCA",
   path: "/colleges-gurugram",
@@ -73,7 +76,7 @@ export default function CollegesGurugramPage() {
     { name: "Colleges in Gurugram", url: "/colleges-gurugram" },
   ])
   const itemListSchema = generateItemListSchema(
-    colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
+    colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `NAAC ${c.naac} | ${c.fees} | ${c.streams}` }))
   )
 
   return (
@@ -91,7 +94,7 @@ export default function CollegesGurugramPage() {
             <span className="text-white">Gurugram</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Colleges in Gurugram (Gurgaon) 2026
+            Colleges in Gurugram (Gurgaon) {admissionYear()}
           </h1>
           <p className="text-blue-200 text-base max-w-3xl mb-6">
             Gurugram houses MDI Gurgaon (NIRF #9 MBA), GD Goenka, BML Munjal, K.R. Mangalam, and 12+ universities. Best location for MBA & management — India's corporate capital with direct placement access to Fortune 500 companies.
@@ -149,7 +152,7 @@ export default function CollegesGurugramPage() {
                   {i + 1}
                 </div>
                 <div className="flex-1">
-                  <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 text-sm">
+                  <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 text-sm">
                     {c.name}
                   </Link>
                   <div className="text-[10px] text-red-600 font-medium mt-0.5">{c.highlight}</div>

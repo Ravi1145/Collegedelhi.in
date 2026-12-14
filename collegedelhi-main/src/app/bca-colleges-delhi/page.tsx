@@ -1,9 +1,12 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BCA Colleges in Delhi 2026",
   description: "Top BCA colleges in Delhi 2026. MAIT, JIMS, Amity, VIPS — fees ₹20K–₹1.8L/yr, IPU CET cutoffs, placement up to ₹12 LPA. Complete BCA admission guide.",
   path: "/bca-colleges-delhi",
@@ -149,7 +152,7 @@ export default function BCACollegesDELHI() {
   ])
   const faqSchema = generateFAQSchema(faqs)
   const itemListSchema = generateItemListSchema(
-    colleges.map(c => ({ name: c.name, url: `/colleges/${c.slug}`, description: `${c.fees} fees · ${c.placement} placement` }))
+    colleges.map(c => ({ name: c.name, url: collegeHref(c.slug), description: `${c.fees} fees · ${c.placement} placement` }))
   )
 
   return (
@@ -169,7 +172,7 @@ export default function BCACollegesDELHI() {
             <span className="text-white">BCA Colleges Delhi</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-            Best BCA Colleges in Delhi 2026
+            Best BCA Colleges in Delhi {admissionYear()}
           </h1>
           <p className="text-blue-200 max-w-2xl mx-auto text-base mb-6">
             BCA (Bachelor of Computer Applications) is a 3-year IT undergraduate degree. Compare top BCA colleges in Delhi — fees from ₹55K/year, placements up to ₹12 LPA, admission via IPU CET without JEE Main.
@@ -214,7 +217,7 @@ export default function BCACollegesDELHI() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-blue-700 transition-colors text-base">
+                      <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-blue-700 transition-colors text-base">
                         {c.name}
                       </Link>
                       <span className="text-[11px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.type}</span>
@@ -228,7 +231,7 @@ export default function BCACollegesDELHI() {
                       <div><span className="font-semibold">Cutoff:</span> {c.cutoff}</div>
                     </div>
                   </div>
-                  <Link href={`/colleges/${c.slug}`}
+                  <Link href={collegeHref(c.slug)}
                     className="shrink-0 text-xs font-semibold text-blue-700 hover:text-blue-800 border border-blue-200 hover:border-blue-400 px-3 py-1.5 rounded-lg transition-colors">
                     View →
                   </Link>

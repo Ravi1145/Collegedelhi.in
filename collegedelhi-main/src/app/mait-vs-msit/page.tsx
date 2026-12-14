@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "MAIT vs MSIT Delhi 2026 — Fees, Placements, IPU CET Cutoff",
   description: "MAIT (Maharaja Agrasen Institute of Technology) vs MSIT (Maharaja Surajmal Institute of Technology) Delhi 2026: IPU CET cutoff, fees, CSE placements, hostel",
   path: "/mait-vs-msit",
@@ -119,7 +121,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">MAIT Delhi vs MSIT Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">MAIT Delhi vs MSIT Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">MAIT Delhi vs MSIT Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">MAIT (Maharaja Agrasen Institute of Technology) vs MSIT (Maharaja Surajmal Institute of Technology) Delhi 2026: IPU CET cutoff, fees, CSE placements, hostel, NAAC grade. Detailed comparison.</p>
         </div>
       </div>
@@ -243,7 +245,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"DTU vs NSUT Comparison","href":"/dtu-vs-nsut"},{"label":"NSUT vs IIIT Delhi","href":"/nsut-vs-iiit-delhi"},{"label":"Engineering Colleges Delhi 2026","href":"/engineering-colleges-delhi"},{"label":"IPU CET Counselling 2026","href":"/ipu-colleges-delhi"},{"label":"MAIT Admission 2026","href":"/colleges/mait-delhi"},{"label":"MSIT Admission 2026","href":"/colleges/msit-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"DTU vs NSUT Comparison","href":"/dtu-vs-nsut"},{"label":"NSUT vs IIIT Delhi","href":"/nsut-vs-iiit-delhi"},{"label":"Engineering Colleges Delhi 2026","href":"/engineering-colleges-delhi"},{"label":"IPU CET Counselling 2026","href":"/ipu-colleges-delhi"},{"label":"MAIT Admission 2026","href":"/colleges/maharaja-agrasen-institute-of-technology"},{"label":"MSIT Admission 2026","href":"/colleges/maharaja-surajmal-institute-of-technology"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

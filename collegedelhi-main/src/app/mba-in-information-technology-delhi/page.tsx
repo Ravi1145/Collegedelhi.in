@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "6 MBA IT Colleges in Delhi NCR 2026: Fees from ₹1.8L/yr",
   absoluteTitle: true,
   description: "6 MBA/PGDM IT management programmes in Delhi NCR: LBSIM, IMI, MDI, Amity, FORE, IPU USMS. Fees from ₹1.8L/yr, avg packages ₹6–26 LPA. Compare now.",
@@ -62,7 +64,7 @@ export default function MBAITDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

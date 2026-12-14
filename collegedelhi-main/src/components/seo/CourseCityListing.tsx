@@ -1,3 +1,4 @@
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
 import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
@@ -76,7 +77,7 @@ export default async function CourseCityListing({ cfg }: { cfg: ListingConfig })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema(crumbs)) }} />
       {colleges.length > 0 && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateItemListSchema(colleges.map((c) => ({
-          name: c.name, url: `/colleges/${c.slug}`, description: [c.type, c.location].filter(Boolean).join(" | "),
+          name: c.name, url: collegeHref(c.slug), description: [c.type, c.location].filter(Boolean).join(" | "),
         })))) }} />
       )}
 
@@ -122,7 +123,7 @@ export default async function CourseCityListing({ cfg }: { cfg: ListingConfig })
                     <tr key={c.slug} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                       <td className="px-3 py-3 text-gray-500 font-bold text-xs">{i + 1}</td>
                       <td className="px-3 py-3">
-                        <Link href={`/colleges/${c.slug}`} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
+                        <Link href={collegeHref(c.slug)} className="font-semibold text-gray-900 hover:text-red-700 text-xs">{c.name}</Link>
                         {c.location && <div className="text-[10px] text-gray-500 mt-0.5">{c.location}</div>}
                       </td>
                       <td className="px-3 py-3 text-gray-600 text-xs whitespace-nowrap">{c.type || "—"}</td>

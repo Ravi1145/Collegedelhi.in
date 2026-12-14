@@ -1,10 +1,13 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Home, Shield, Star, Users } from "lucide-react"import LeadCTASection from "@/components/leads/LeadCTASection"
 
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Colleges in Delhi With Hostel 2026 — Fees & How to Apply",
   description: "Which Delhi colleges give hostels? DTU, NSUT, IIIT Delhi, AIIMS, Miranda House & more — hostel fees, room types, mess, seats for outstation students & application steps.",
   path: "/colleges-in-delhi-with-hostel",
@@ -146,7 +149,7 @@ export default function CollegesWithHostelDELHIPage() {
               <span className="text-white">colleges in Delhi with Hostel</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Colleges in Delhi with Hostel Facility 2026
+              Colleges in Delhi with Hostel Facility {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl mb-6">
               Real, verified Delhi colleges with hostel facilities — availability, food, boys/girls hostel access, and how to apply.
@@ -177,7 +180,7 @@ export default function CollegesWithHostelDELHIPage() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
+                      <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
                         {c.name}
                       </Link>
                       <span className="text-[11px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.stream}</span>
@@ -194,7 +197,7 @@ export default function CollegesWithHostelDELHIPage() {
                     </div>
                     <p className="text-[11px] text-amber-700 bg-amber-50 px-2 py-1 rounded-lg inline-block">{c.note}</p>
                   </div>
-                  <Link href={`/colleges/${c.slug}`}
+                  <Link href={collegeHref(c.slug)}
                     className="shrink-0 text-xs font-semibold text-red-700 hover:text-red-800 border border-red-200 hover:border-red-400 px-3 py-1.5 rounded-lg transition-colors">
                     View →
                   </Link>

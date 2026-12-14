@@ -1,4 +1,6 @@
 ﻿"use client"
+import { admissionYear } from "@/lib/text"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState } from "react"
 import Link from "next/link"
 import { CheckCircle, ThumbsUp, MessageCircle, ChevronDown, ChevronUp, ChevronRight, Send, Loader2, Search, Filter, X } from "lucide-react"
@@ -73,7 +75,7 @@ function QACard({ qa }: { qa: any }) {
           <span className="flex items-center gap-1.5 text-xs text-gray-400"><MessageCircle className="w-3.5 h-3.5" />{qa.replies || 0} replies</span>
         </div>
         {qa.collegeSlug && (
-          <Link href={`/${qa.collegeSlug}`} className="text-xs font-semibold text-red-700 hover:opacity-80 flex items-center gap-1">
+          <Link href={collegeHref(qa.collegeSlug)} className="text-xs font-semibold text-red-700 hover:opacity-80 flex items-center gap-1">
             View college <ChevronRight className="w-3.5 h-3.5" />
           </Link>
         )}
@@ -243,7 +245,7 @@ export default function QAPageClient({ initialQnas }: { initialQnas: any[] }) {
                 {[
                   { label: "All colleges in Delhi", href: "/colleges" },
                   { label: "College Predictor", href: "/predictor" },
-                  { label: "Entrance Exams 2026", href: "/exams" },
+                  { label: `Entrance Exams ${admissionYear()}`, href: "/exams" },
                   { label: "Free Counselling", href: "/counselling" },
                 ].map(l => (
                   <Link key={l.href} href={l.href} className="flex items-center justify-between text-sm text-gray-600 hover:text-red-700 transition-colors py-1">

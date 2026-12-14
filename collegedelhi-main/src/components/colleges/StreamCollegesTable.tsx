@@ -1,3 +1,4 @@
+import { collegeHref } from "@/lib/collegeLink"
 import Link from "next/link"
 import { ExternalLink } from "lucide-react"
 import { onlyNcr } from "@/lib/ncr"
@@ -118,7 +119,7 @@ export default async function StreamCollegesTable({ stream, keywords = [] }: Pro
                   {formatPlacement(c.avg_placement)}
                 </td>
                 <td className="px-3 sm:px-4 py-3 text-center">
-                  <Link href={`/colleges/${c.slug}`}
+                  <Link href={collegeHref(c.slug)}
                     className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg transition-colors">
                     View <ExternalLink className="w-3 h-3" />
                   </Link>

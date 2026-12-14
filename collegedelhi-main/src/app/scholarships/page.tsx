@@ -1,10 +1,12 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import InlineLeadForm from "@/components/leads/InlineLeadForm"
 import ScholarshipSubscribe from "@/components/leads/ScholarshipSubscribe"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Scholarships for Delhi College Students 2026",
   description: "Complete guide to scholarships for Delhi college students 2026. NSP Delhi Scholarship, NSP, EBC, OBC, Merit scholarships — eligibility, amount, deadline",
   path: "/scholarships",
@@ -206,7 +208,7 @@ export default function ScholarshipsPage() {
               <span className="text-white">Scholarships 2026</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Scholarships for Delhi College Students 2026
+              Scholarships for Delhi College Students {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl mb-5">
               10 verified scholarships — government & private — for engineering, MBA, medical, and arts students in Delhi. Updated deadlines and direct application links.

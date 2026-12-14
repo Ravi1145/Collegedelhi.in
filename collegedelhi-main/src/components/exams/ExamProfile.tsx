@@ -7,6 +7,8 @@
  *   - Tab-switched content (one tab per topic)
  *   - Right sidebar (sticky) with lead form, featured colleges, blogs
  */
+import { admissionYear } from "@/lib/text"
+import { collegeHref } from "@/lib/collegeLink"
 import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
@@ -44,6 +46,23 @@ const TABS = [
   { id: "faqs",         label: "FAQs",           icon: AlertCircle },
 ]
 
+// A tab exists only when the record has something to show in it
+const HAS: Record<string, (e: any) => unknown> = {
+  overview:    () => true,
+  dates:       e => e.importantDates?.length || e.applicationFees?.length || e.documentsRequired?.length,
+  eligibility: e => e.eligibility,
+  pattern:     e => e.patternDescription || e.duration || e.totalMarks || e.totalQuestions || e.patternSections?.length,
+  syllabus:    e => e.syllabusTopics?.length,
+  result:      e => e.resultInfo || e.previousCutoffs?.length,
+  counselling: e => e.counsellingAuthority || e.counsellingWebsite || e.counsellingProcess?.length,
+  colleges:    e => e.acceptingColleges?.length,
+  preparation: e => e.preparationTimeline?.length || e.preparationTips?.length || e.bestBooks?.length || e.topCoachings?.length,
+  career:      e => e.careerProspects,
+  centers:     e => e.examCenters?.length,
+  news:        e => e.newsUpdates?.length,
+  faqs:        e => e.faqs?.length,
+}
+
 interface ExamProfileProps {
   exam: any
   featuredColleges: { name: string; slug: string; type?: string; naac_grade?: string }[]
@@ -52,6 +71,7 @@ interface ExamProfileProps {
 
 export default function ExamProfile({ exam, featuredColleges, latestBlogs }: ExamProfileProps) {
   const [activeTab, setActiveTab] = useState("overview")
+  const tabs = TABS.filter(t => HAS[t.id](exam))
   const [websiteGateOpen, setWebsiteGateOpen] = useState(false)
   const [enquiryOpen, setEnquiryOpen] = useState(false)
 
@@ -113,7 +133,7 @@ export default function ExamProfile({ exam, featuredColleges, latestBlogs }: Exa
               </div>
 
               <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1 leading-tight">
-                {exam.name} 2026
+                {exam.name} {exam.cycleYear || admissionYear()}
               </h1>
               {exam.fullName && <p className="text-blue-200 text-sm sm:text-base mb-2">{exam.fullName}</p>}
               {exam.conductedBy && (
@@ -170,7 +190,7 @@ export default function ExamProfile({ exam, featuredColleges, latestBlogs }: Exa
             <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-[#1E3A5F] to-transparent z-10 lg:hidden" />
 
             <div className="flex gap-1 overflow-x-auto scrollbar-hide px-4 sm:px-0 py-2 snap-x snap-mandatory lg:snap-none">
-              {TABS.map(tab => {
+              {tabs.map(tab => {
                 const active = activeTab === tab.id
                 return (
                   <button
@@ -203,19 +223,15 @@ export default function ExamProfile({ exam, featuredColleges, latestBlogs }: Exa
             {/* MAIN */}
             <div className="lg:col-span-2 space-y-6">
 
-              {activeTab === "overview"    && <OverviewTab    exam={exam} setActiveTab={setActiveTab} />}
-              {activeTab === "dates"       && <DatesTab       exam={exam} />}
-              {activeTab === "eligibility" && <EligibilityTab exam={exam} />}
-              {activeTab === "pattern"     && <PatternTab     exam={exam} />}
-              {activeTab === "syllabus"    && <SyllabusTab    exam={exam} />}
-              {activeTab === "result"      && <ResultTab      exam={exam} />}
-              {activeTab === "counselling" && <CounsellingTab exam={exam} />}
-              {activeTab === "colleges"    && <CollegesTab    exam={exam} />}
-              {activeTab === "preparation" && <PreparationTab exam={exam} />}
-              {activeTab === "career"      && <CareerTab      exam={exam} />}
-              {activeTab === "centers"     && <CentersTab     exam={exam} />}
-              {activeTab === "news"        && <NewsTab        exam={exam} />}
-              {activeTab === "faqs"        && <FaqsTab        exam={exam} />}
+              {/* Every panel is in the HTML (search engines read it); only the chosen one is shown */}
+              {tabs.map(({ id }) => {
+                const Panel = PANELS[id]
+                return (
+                  <div key={id} hidden={activeTab !== id} className={activeTab === id ? "space-y-6" : undefined}>
+                    <Panel exam={exam} setActiveTab={setActiveTab} />
+                  </div>
+                )
+              })}
             </div>
 
             {/* SIDEBAR */}
@@ -237,7 +253,7 @@ export default function ExamProfile({ exam, featuredColleges, latestBlogs }: Exa
                   </div>
                   <div className="divide-y divide-gray-50">
                     {featuredColleges.map((c, i) => (
-                      <Link key={c.slug} href={`/colleges/${c.slug}`}
+                      <Link key={c.slug} href={collegeHref(c.slug)}
                         className="flex items-center gap-3 px-4 py-3 hover:bg-orange-50/50 transition-colors group">
                         <span className="text-xs font-extrabold text-gray-400 w-5 shrink-0">{i + 1}</span>
                         <div className="flex-1 min-w-0">
@@ -363,6 +379,13 @@ function Empty({ msg }: { msg: string }) {
 // TABS
 // ════════════════════════════════════════════════════════════════
 
+const PANELS: Record<string, React.ComponentType<{ exam: any; setActiveTab: (t: string) => void }>> = {
+  overview: OverviewTab, dates: DatesTab, eligibility: EligibilityTab, pattern: PatternTab, syllabus: SyllabusTab,
+  result: ResultTab, counselling: CounsellingTab, colleges: CollegesTab, preparation: PreparationTab,
+  career: CareerTab, centers: CentersTab, news: NewsTab, faqs: FaqsTab,
+}
+// ════════════════════════════════════════════════════════════════
+
 function OverviewTab({ exam, setActiveTab }: { exam: any; setActiveTab: (t: string) => void }) {
   return (
     <>
@@ -370,7 +393,7 @@ function OverviewTab({ exam, setActiveTab }: { exam: any; setActiveTab: (t: stri
         {exam.about ? (
           <p className="text-gray-600 text-sm leading-relaxed whitespace-pre-line mb-4">{exam.about}</p>
         ) : (
-          <p className="text-gray-600 text-sm leading-relaxed mb-4">{exam.description || exam.overview}</p>
+          <p className="text-gray-600 text-sm leading-relaxed whitespace-pre-line mb-4">{exam.description || exam.overview}</p>
         )}
 
         {exam.highlights?.length > 0 && (
@@ -405,9 +428,9 @@ function OverviewTab({ exam, setActiveTab }: { exam: any; setActiveTab: (t: stri
           </tbody>
         </table>
 
-        <button onClick={() => setActiveTab("dates")} className="text-xs text-orange-600 font-semibold mt-4 hover:underline flex items-center gap-1">
+        {exam.importantDates?.length > 0 && <button onClick={() => setActiveTab("dates")} className="text-xs text-orange-600 font-semibold mt-4 hover:underline flex items-center gap-1">
           View All Important Dates <ChevronRight className="w-3 h-3" />
-        </button>
+        </button>}
       </SectionCard>
 
       {exam.yearWiseStats?.length > 0 && (
@@ -435,27 +458,28 @@ function OverviewTab({ exam, setActiveTab }: { exam: any; setActiveTab: (t: stri
 }
 
 function DatesTab({ exam }: { exam: any }) {
-  if (!exam.importantDates?.length) return <Empty msg="Date schedule will be updated soon." />
   return (
     <>
-      <SectionCard title={`${exam.name} 2026 — Important Dates`} icon={Calendar}>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <thead className="bg-gray-50 border-y border-gray-200">
-              <tr><Th>Event</Th><Th>Date</Th><Th className="hidden sm:table-cell">Note</Th></tr>
-            </thead>
-            <tbody>
-              {exam.importantDates.map((d: any, i: number) => (
-                <tr key={i} className={i % 2 === 0 ? "" : "bg-gray-50/50"}>
-                  <Td bold>{d.event}</Td>
-                  <Td>{d.date}</Td>
-                  <Td className="text-gray-500 text-xs hidden sm:table-cell">{d.note}</Td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </SectionCard>
+      {exam.importantDates?.length > 0 && (
+        <SectionCard title={`${exam.name} ${exam.cycleYear || admissionYear()} — Important Dates`} icon={Calendar}>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead className="bg-gray-50 border-y border-gray-200">
+                <tr><Th>Event</Th><Th>Date</Th><Th className="hidden sm:table-cell">Note</Th></tr>
+              </thead>
+              <tbody>
+                {exam.importantDates.map((d: any, i: number) => (
+                  <tr key={i} className={i % 2 === 0 ? "" : "bg-gray-50/50"}>
+                    <Td bold>{d.event}</Td>
+                    <Td>{d.date}</Td>
+                    <Td className="text-gray-500 text-xs hidden sm:table-cell">{d.note}</Td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </SectionCard>
+      )}
 
       {exam.applicationFees?.length > 0 && (
         <SectionCard title="Application Fee" icon={IndianRupee}>
@@ -722,7 +746,7 @@ function CounsellingTab({ exam }: { exam: any }) {
         </SectionCard>
       )}
 
-      {exam.counsellingProcess?.length > 0 ? (
+      {exam.counsellingProcess?.length > 0 && (
         <SectionCard title="Counselling Process" icon={ListChecks}>
           <div className="space-y-3">
             {exam.counsellingProcess.map((s: any, i: number) => (
@@ -739,8 +763,6 @@ function CounsellingTab({ exam }: { exam: any }) {
             ))}
           </div>
         </SectionCard>
-      ) : (
-        <Empty msg="Counselling process details will be updated soon." />
       )}
     </>
   )
@@ -755,7 +777,7 @@ function CollegesTab({ exam }: { exam: any }) {
       )}>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {exam.acceptingColleges.map((c: any, i: number) => (
-          <Link key={i} href={c.slug ? `/colleges/${c.slug}` : "/colleges"}
+          <Link key={i} href={c.slug ? collegeHref(c.slug) : "/colleges"}
             className="flex items-start gap-3 bg-gray-50 hover:bg-orange-50 border border-gray-100 hover:border-orange-200 rounded-xl p-3 transition-colors group">
             <div className="w-9 h-9 rounded-lg bg-white border border-gray-200 flex items-center justify-center text-orange-500 font-bold text-sm shrink-0">{i + 1}</div>
             <div className="flex-1 min-w-0">

@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, AlertCircle, BookOpen, Users, Phone } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "₹3L–11L/yr: Direct MBA Admission in Delhi 2026 Without CAT",
   absoluteTitle: true,
   description:
@@ -163,7 +165,7 @@ export default function DirectAdmissionMBAPage() {
               Management Quota Available at 5+ MBA Colleges
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Direct Admission in MBA Colleges Delhi 2026
+              Direct Admission in MBA Colleges Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 text-base sm:text-lg max-w-2xl mb-6">
               Management quota and direct MBA admission at top Delhi NCR colleges without CAT. Fees, eligibility, and step-by-step process.

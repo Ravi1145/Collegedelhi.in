@@ -1,8 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import { Metadata } from "next"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "JIMS vs NDIM Delhi 2026 — Fees, Placements, Admission",
   description: "JIMS (Jagannath International Management School) vs NDIM (New Delhi Institute of Management) 2026: fees (₹10L vs ₹8L), CAT/MAT cutoff, placements, campus, AICTE",
   path: "/jims-vs-ndim",
@@ -115,7 +117,7 @@ export default function CompPage() {
             <span>/</span>
             <span className="text-white">JIMS Delhi vs NDIM Delhi</span>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">JIMS Delhi vs NDIM Delhi 2026 — Which is Better?</h1>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">JIMS Delhi vs NDIM Delhi {admissionYear()} — Which is Better?</h1>
           <p className="text-blue-200 text-base max-w-3xl">JIMS (Jagannath International Management School) vs NDIM (New Delhi Institute of Management) 2026: fees (₹10L vs ₹8L), CAT/MAT cutoff, placements, campus, AICTE approval. Honest comparison.</p>
         </div>
       </div>
@@ -239,7 +241,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"IMT vs BIMTECH","href":"/imt-vs-bimtech"},{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"PGDM vs MBA Delhi","href":"/pgdm-vs-mba-delhi"},{"label":"JIMS Admission 2026","href":"/colleges/jims-delhi"},{"label":"NDIM Delhi Admission 2026","href":"/colleges/ndim-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"IMT vs BIMTECH","href":"/imt-vs-bimtech"},{"label":"IMI Delhi vs FORE School","href":"/imi-delhi-vs-fore"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"PGDM vs MBA Delhi","href":"/pgdm-vs-mba-delhi"},{"label":"JIMS Admission 2026","href":"/colleges/jims-rohini"},{"label":"NDIM Delhi Admission 2026","href":"/colleges"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

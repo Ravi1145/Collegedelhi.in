@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "FMS Delhi vs IIFT Delhi 2026",
   description: "FMS Delhi vs IIFT Delhi comparison 2026: FMS ₹2.4L vs IIFT ₹18.5L fees, FMS 99%ile vs IIFT exam cutoff, FMS ₹32 LPA vs IIFT ₹22 LPA avg placement",
   path: "/fms-delhi-vs-iift-delhi",
@@ -57,7 +59,7 @@ export default function FMSvsIIFTPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "NAAC A+ colleges in Delhi 2026 | Top Accredited Institutions",
   description: "NAAC A+ and A++ colleges in Delhi 2026. DTU Delhi, IIIT Delhi, IGDTUW, Miranda House, SRCC — compare fees, programs, and NAAC accreditation grades.",
   path: "/naac-a-plus-colleges-delhi",
@@ -13,7 +15,7 @@ export const metadata: Metadata = genMeta({
 export const revalidate = 300
 
 const colleges = [
-  { name: "Delhi Technological University (DTU)", location: "Bawana Road, Rohini", naac: "A++", fees: "₹80K-1.8L", placement: "₹12 LPA avg", slug: "dtu-delhi-delhi-technological-university" },
+  { name: "Delhi Technological University (DTU)", location: "Bawana Road, Rohini", naac: "A++", fees: "₹80K-1.8L", placement: "₹12 LPA avg", slug: "dtu-delhi" },
   { name: "Jamia Millia Islamia", location: "Jamia Nagar, Okhla", naac: "A++", fees: "₹15K-1.2L", placement: "₹6.5 LPA avg", slug: "jamia-millia-islamia-delhi" },
   { name: "Miranda House (University of Delhi)", location: "North Campus, Delhi", naac: "A++", fees: "₹20K-55K", placement: "Govt. College", slug: "miranda-house-college-delhi" },
   { name: "SRCC (Shri Ram College of Commerce)", location: "North Campus, Delhi", naac: "A+", fees: "₹25K-60K", placement: "₹8 LPA avg", slug: "srcc-shri-ram-college-of-commerce-delhi" },
@@ -46,7 +48,7 @@ export default function NaacAPlusCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

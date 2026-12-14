@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import PageContent from "@/components/seo/PageContent"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema } from "@/lib/seo"
 import AIComparison from "@/components/ai/AIComparison"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Compare Colleges in Delhi 2026 — Side-by-Side Comparison",
   description: "Compare any two Delhi NCR colleges side-by-side: fees, NIRF rank, placements, NAAC grade, cutoff and campus life",
   path: "/compare",
@@ -17,7 +20,7 @@ const FEATURED_COMPARISONS = [
   { label: "FMS Delhi vs MDI Gurgaon", href: "/fms-delhi-vs-mdi-gurgaon", tag: "MBA" },
   { label: "Miranda House vs LSR", href: "/miranda-house-vs-lsr", tag: "Arts" },
   { label: "SRCC vs Hindu College", href: "/srcc-vs-hindu-college", tag: "Commerce" },
-  { label: "IIT Delhi vs DTU", href: "/compare/iit-delhi-vs-dtu-delhi-technological-university", tag: "Engineering" },
+  { label: "IIT Delhi vs DTU", href: "/compare/iit-delhi-vs-dtu-delhi", tag: "Engineering" },
   { label: "AIIMS vs Maulana Azad Medical", href: "/compare/aiims-delhi-vs-maulana-azad-medical-college-delhi", tag: "Medical" },
   { label: "IMI Delhi vs FORE School", href: "/compare/imi-delhi-international-management-institute-vs-fore-school-management-delhi", tag: "MBA" },
   { label: "IGDTUW vs NSUT", href: "/compare/igdtuw-delhi-vs-nsut-delhi", tag: "Engineering" },
@@ -51,7 +54,7 @@ export default function ComparePage() {
               <span className="text-white">Compare Colleges</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Compare Colleges in Delhi 2026
+              Compare Colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 max-w-2xl">
               Side-by-side comparisons of fees, NIRF rank, placements, NAAC grade, and cutoff for 100+ Delhi NCR colleges. Updated for 2026 admissions.
@@ -116,6 +119,7 @@ export default function ComparePage() {
           ))}
 
         </div>
+        <PageContent path="/compare" />
       </main>
     </>
   )

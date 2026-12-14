@@ -1,10 +1,10 @@
+import { staticMetadata } from "@/lib/pageMeta"
 import { Metadata } from "next"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import CourseCityListing from "@/components/seo/CourseCityListing"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best BTech Colleges in Noida 2026: Fees, NAAC, Packages",
   description: "Best BTech colleges in Noida and Greater Noida 2026. Compare fees, NAAC grades, NIRF ranks and average packages, then get free admission guidance.",
   path: "/best-btech-colleges-in-noida",

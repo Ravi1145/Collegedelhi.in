@@ -23,6 +23,7 @@ interface Block {
   body?: string
   imageUrl?: string
   linkUrl?: string
+  linkLabel?: string
   extra?: { youtubeId?: string; pills?: unknown }
 }
 
@@ -47,10 +48,12 @@ function toVideo(b: Block): ExperienceVideo[] {
 
 /**
  * Server wrapper: videos come from "video" blocks and the text from the first
- * "video-section" block. Anything left empty keeps the built-in default.
+ * "video_section" block. Anything left empty keeps the built-in default.
  */
 export default async function ExperienceVideos() {
-  const [videoBlocks, [section]] = await Promise.all([blocks("video"), blocks("video-section")])
+  // "video-section" is the older spelling of the same block
+  const [videoBlocks, sections, older] = await Promise.all([blocks("video"), blocks("video_section"), blocks("video-section")])
+  const section = sections[0] ?? older[0]
   const videos = videoBlocks.flatMap(toVideo)
   const pills = Array.isArray(section?.extra?.pills)
     ? section.extra.pills.filter((p): p is string => typeof p === "string" && !!p.trim())
@@ -60,6 +63,7 @@ export default async function ExperienceVideos() {
     heading: section?.title || undefined,
     text: section?.body || undefined,
     pills: pills.length ? pills : undefined,
+    cta: section?.linkUrl && section.linkLabel ? { href: section.linkUrl, label: section.linkLabel } : undefined,
   }
 
   return <ExperienceVideoSection videos={videos.length ? videos : DEFAULT_VIDEOS} copy={copy} />

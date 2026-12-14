@@ -1,9 +1,11 @@
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
 import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "IPU Colleges List 2026 — Top GGSIPU Colleges, Fees & Cutoffs",
   description:
     "Top IP University (GGSIPU) affiliated colleges in Delhi 2026: MAIT, MSIT, BPIT, VIPS & more. JEE Main cutoffs for B.Tech, CAT/CMAT for MBA, fees from ₹95K/yr.",
@@ -49,7 +51,7 @@ export default function IPUCollegesDelhiPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      ...(c.slug ? { url: `${SITE_URL}/colleges/${c.slug}` } : {}),
+      ...(c.slug ? { url: `${SITE_URL}${collegeHref(c.slug)}` } : {}),
     })),
   }
 

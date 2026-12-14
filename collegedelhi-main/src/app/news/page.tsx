@@ -1,6 +1,8 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
+import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { getAllBlogs } from "@/lib/db"
 import { blogs as staticBlogs } from "@/data/blogs"
 import type { BlogPost } from "@/types"
@@ -9,7 +11,7 @@ import NewsAlert from "@/components/leads/NewsAlert"
 
 export const revalidate = 3600 // ISR — re-render every hour
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College News & Admission Updates 2026",
   description: "Latest Delhi college news, JEE Main 2026 results, NEET merit list, MBA admission updates, scholarship alerts, and education news from Delhi. Updated daily.",
   path: "/news",
@@ -52,7 +54,7 @@ const latestNews = [
     date: "2026-01-10",
     category: "Exams",
     source: "NTA",
-    link: "/exams/JEE Main",
+    link: "/exams/jee-main",
     urgent: true,
   },
   {
@@ -62,7 +64,7 @@ const latestNews = [
     date: "2026-01-05",
     category: "Engineering",
     source: "NIRF India",
-    link: "/dtu-delhi-delhi-technological-university",
+    link: "/dtu-delhi",
     urgent: false,
   },
   {
@@ -142,7 +144,7 @@ export default async function NewsPage() {
               <span>›</span>
               <span className="text-white">News & Updates</span>
             </nav>
-            <h1 className="text-3xl font-extrabold text-white mb-2">Delhi College News 2026</h1>
+            <h1 className="text-3xl font-extrabold text-white mb-2">Delhi College News {admissionYear()}</h1>
             <p className="text-gray-300 max-w-xl mb-4">JEE Main results, admission dates, scholarship alerts, and exam news — updated daily.</p>
             {/* Alert subscribe */}
             <div className="flex items-center gap-3 bg-white/10 rounded-xl px-4 py-3 max-w-md">

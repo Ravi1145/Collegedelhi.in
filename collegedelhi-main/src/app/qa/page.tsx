@@ -1,12 +1,12 @@
 ﻿import { Metadata } from "next"
+import { staticMetadata } from "@/lib/pageMeta"
 import Link from "next/link"
-import { generateMetadata as genMeta } from "@/lib/seo"
 import QAPageClient from "@/components/home/QAPageClient"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
 
 export const revalidate = 60
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Delhi College Q&A 2026 — Real Questions Answered by Alumni",
   description: "Browse answered questions about Delhi college admissions, cutoffs, fees, hostels, and placements. Ask your question and get answers from CollegeDelhi alumni.",
   path: "/qa",

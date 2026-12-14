@@ -1,12 +1,15 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { TrendingUp, ExternalLink } from "lucide-react"
 import { SITE_URL } from "@/lib/site"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Best Engineering colleges in Delhi for Placements 2026",
   description:
     "Compare average & highest placement packages of top Delhi engineering colleges 2026. DTU Delhi ₹12 LPA avg, IIIT Delhi ₹8.5 LPA",
@@ -91,7 +94,7 @@ export default function EngineeringCollegesDELHIPlacementPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
@@ -113,7 +116,7 @@ export default function EngineeringCollegesDELHIPlacementPage() {
               <span className="text-white">Best for Placements</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Best Engineering colleges in Delhi for Placements 2026
+              Best Engineering colleges in Delhi for Placements {admissionYear()}
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
               Ranked by average placement package, highest package, placement rate, and top recruiters. Data from 2024–25 placement season.
@@ -181,7 +184,7 @@ export default function EngineeringCollegesDELHIPlacementPage() {
                         <span className="text-xs bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.rate}</span>
                       </td>
                       <td className="px-4 py-3 text-center">
-                        <Link href={`/colleges/${c.slug}`} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
+                        <Link href={collegeHref(c.slug)} className="inline-flex items-center gap-1 text-xs bg-red-600 hover:bg-red-700 text-white px-2.5 py-1.5 rounded-lg">
                           View <ExternalLink className="w-3 h-3" />
                         </Link>
                       </td>

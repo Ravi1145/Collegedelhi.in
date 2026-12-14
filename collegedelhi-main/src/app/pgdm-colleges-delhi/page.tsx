@@ -1,9 +1,11 @@
 ﻿import type { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "8 Best PGDM Colleges in Delhi NCR 2026: Fees ₹4.5L–22.5L",
   absoluteTitle: true,
   description: "8 AICTE-approved PGDM colleges in Delhi NCR: MDI, IMI, FORE, BIMTECH, LBSIM, IMT and more. Fees ₹4.5L–₹22.5L, avg packages ₹6.8–26 LPA. Compare cutoffs.",
@@ -47,7 +49,7 @@ export default function PgdmCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 

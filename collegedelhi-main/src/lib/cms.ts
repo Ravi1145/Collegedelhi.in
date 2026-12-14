@@ -1,6 +1,6 @@
 // Read-only helpers for content the admin controls (listing pages, site settings).
 // Every call fails soft: if the API is down the site keeps working and these return empty values.
-import { BACKEND_URL, backendFetch } from "@/lib/backend"
+import { BACKEND_URL, backendFetch, fetchRecord } from "@/lib/backend"
 
 export interface ListingCollege {
   slug: string
@@ -43,7 +43,7 @@ async function get<T>(path: string): Promise<T | null> {
 }
 
 export async function getListingPage(slug: string): Promise<ListingPage | null> {
-  const p = await get<Record<string, unknown>>(`/listing-pages/${encodeURIComponent(slug)}`)
+  const p = await fetchRecord(`/listing-pages/${encodeURIComponent(slug)}`, 120)
   if (!p) return null
   const faqs = Array.isArray(p.faqs) ? (p.faqs as Record<string, unknown>[]) : []
   return {

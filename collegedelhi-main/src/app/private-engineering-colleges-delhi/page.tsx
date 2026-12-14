@@ -1,11 +1,14 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { CheckCircle, BookOpen, ExternalLink, MapPin } from "lucide-react"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Private Engineering colleges in Delhi 2026",
   description:
     "Top private engineering colleges in Delhi 2026. Compare IIIT Delhi, Amity University Delhi, Bennett University, NSUT by fees (₹95K–₹5L/yr), NAAC grade",
@@ -195,7 +198,7 @@ export default function PrivateEngineeringCollegesDELHIPage() {
               <span className="text-white">Private Engineering Colleges</span>
             </nav>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white mb-4 leading-tight">
-              Private Engineering Colleges in Delhi 2026
+              Private Engineering Colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 text-base sm:text-lg max-w-2xl mb-6">
               Top 10 private and autonomous engineering colleges in Delhi NCR — IIIT Delhi, NSUT, Amity, Bennett. Compare fees, NAAC grade, placements, and admission process.
@@ -228,7 +231,7 @@ export default function PrivateEngineeringCollegesDELHIPage() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1">
-                        <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-blue-700 text-base transition-colors">
+                        <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-blue-700 text-base transition-colors">
                           {c.name}
                         </Link>
                         <span className="text-[11px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.type}</span>
@@ -241,7 +244,7 @@ export default function PrivateEngineeringCollegesDELHIPage() {
                         <div><span className="font-semibold">Exam:</span> {c.exam}</div>
                       </div>
                     </div>
-                    <Link href={`/colleges/${c.slug}`} className="shrink-0 text-xs font-semibold text-blue-700 hover:text-blue-800 border border-blue-200 hover:border-blue-400 px-3 py-1.5 rounded-lg transition-colors">
+                    <Link href={collegeHref(c.slug)} className="shrink-0 text-xs font-semibold text-blue-700 hover:text-blue-800 border border-blue-200 hover:border-blue-400 px-3 py-1.5 rounded-lg transition-colors">
                       View →
                     </Link>
                   </div>

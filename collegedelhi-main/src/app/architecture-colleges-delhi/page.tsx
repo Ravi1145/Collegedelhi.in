@@ -1,9 +1,12 @@
 ﻿import { Metadata } from "next"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { admissionYear } from "@/lib/text"
 import Link from "next/link"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
+import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import { Award, BookOpen, TrendingUp, Users } from "lucide-react"
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Architecture Colleges in Delhi 2026 | B.Arch at SPA Delhi",
   description: "B.Arch in Delhi 2026: School of Planning and Architecture (SPA Delhi), India's top government architecture college",
   path: "/architecture-colleges-delhi",
@@ -77,7 +80,7 @@ export default function ArchitectureCollegesDELHIPage() {
               <span className="text-white">Architecture Colleges Delhi</span>
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Best Architecture colleges in Delhi 2026
+              Best Architecture colleges in Delhi {admissionYear()}
             </h1>
             <p className="text-gray-300 text-lg max-w-2xl mb-6">
               School of Planning and Architecture, New Delhi (SPA Delhi) — India's premier government B.Arch institute, with NATA / JEE Paper 2 admission and government fee structure.
@@ -110,7 +113,7 @@ export default function ArchitectureCollegesDELHIPage() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <Link href={`/colleges/${c.slug}`} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
+                      <Link href={collegeHref(c.slug)} className="font-bold text-gray-900 hover:text-red-700 transition-colors text-base">
                         {c.name}
                       </Link>
                       <span className="text-[11px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full font-semibold">{c.type}</span>
@@ -124,7 +127,7 @@ export default function ArchitectureCollegesDELHIPage() {
                       <div><span className="font-semibold">Cutoff:</span> {c.cutoff}</div>
                     </div>
                   </div>
-                  <Link href={`/colleges/${c.slug}`}
+                  <Link href={collegeHref(c.slug)}
                     className="shrink-0 text-xs font-semibold text-red-700 hover:text-red-800 border border-red-200 hover:border-red-400 px-3 py-1.5 rounded-lg transition-colors">
                     View →
                   </Link>

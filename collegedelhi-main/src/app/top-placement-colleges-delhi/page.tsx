@@ -1,11 +1,13 @@
 ﻿import { Metadata } from "next"
-import { generateMetadata as genMeta, generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
+import { collegeHref } from "@/lib/collegeLink"
+import { staticMetadata } from "@/lib/pageMeta"
+import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
 export const revalidate = 300
 
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Placement Colleges in Delhi 2026",
   description: "Delhi's highest placement colleges ranked by average LPA: FMS (₹32 LPA), IIT Delhi DMS (₹26 LPA), DTU (₹18 LPA), IIIT Delhi (₹20 LPA). Real 2025 placement data.",
   path: "/top-placement-colleges-delhi",
@@ -99,7 +101,7 @@ export const metadata = ...
 export const revalidate = ...
 export default function TopPlacementCollegesDELHIPage ...
 --- BEGIN REMOVED ---
-export const metadata: Metadata = genMeta({
+export const generateMetadata = staticMetadata({
   title: "Top Placement colleges in Delhi 2026 | Highest LPA & Best Recruiters",
   description: "colleges in Delhi with best placements 2026. FMS Delhi (₹32 LPA avg), DTU Delhi (₹12 LPA) -- compare average packages, highest packages, and top recruiters.",
   path: "/top-placement-colleges-delhi",
@@ -140,7 +142,7 @@ export default function TopPlacementCollegesDELHIPage() {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `${SITE_URL}/colleges/${c.slug}`,
+      url: `${SITE_URL}${collegeHref(c.slug)}`,
     })),
   }
 
