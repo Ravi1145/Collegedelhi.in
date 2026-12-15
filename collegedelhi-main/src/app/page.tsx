@@ -112,7 +112,6 @@ export default async function HomePage() {
         {/* Cutoff Predictor Teaser moved below FeaturedColleges */}
 
         <FeaturedColleges />
-        <BestByCourseCity />
 
         {/* Lead capture — free counselling CTA */}
         {/* <section className="py-10 bg-white">
@@ -128,6 +127,8 @@ export default async function HomePage() {
         </section> */}
 
         <FeaturedCourses />
+
+        <BestByCourseCity />
 
         <RankingTables />
         <section className="py-16 bg-[#0A1628]">
