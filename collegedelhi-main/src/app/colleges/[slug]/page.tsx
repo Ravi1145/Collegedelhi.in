@@ -1,5 +1,5 @@
 ﻿import { redirectOrNotFound } from "@/lib/redirect"
-import { realCollegeSlug } from "@/lib/collegeLink"
+import { isDuplicateCollege, realCollegeSlug } from "@/lib/collegeLink"
 import { admissionYear, lpa } from "@/lib/text"
 import { Metadata } from "next"
 import { pageMeta } from "@/lib/pageMeta"
@@ -9,6 +9,9 @@ import { colleges, getCollegeBySlug } from "@/data/colleges"
 export const revalidate = 300 // ISR — re-render every 5 min; on-demand revalidation via admin also busts this
 import { getCollegeBySlug as getDBCollege, DBCollege, CollegeDetails } from "@/lib/db"
 import CollegeProfile from "@/components/colleges/CollegeProfile"
+import ContentTrust, { type Source } from "@/components/seo/ContentTrust"
+import EditorialGuide from "@/components/seo/EditorialGuide"
+import { fillDetails, getGuide, type Guide } from "@/lib/editorial"
 import Admission2026Block from "@/components/colleges/Admission2026Block"
 import LeadCTASection from "@/components/leads/LeadCTASection"
 import { getAdmission2026 } from "@/data/admission2026"
@@ -61,6 +64,16 @@ function mapDBToCollege(db: DBCollege): College {
 
 const inLakh = (rupees: number) => rupees >= 100000 ? `${(rupees / 100000).toFixed(1).replace(/\.0$/, "")}L` : rupees.toLocaleString("en-IN")
 
+// Repo guide (src/content/colleges) fills empty tabs, adds its FAQs and replaces a shorter About text.
+function mergeGuideIntoCollege(college: College, admin: CollegeDetails | undefined, guide: Guide | null): CollegeDetails | undefined {
+  if (!guide) return admin
+  if (guide.about && guide.about.length > (college.description ?? "").length) college.description = guide.about
+  const details = fillDetails(admin, guide) ?? {}
+  const have = new Set((details.faqs ?? []).map((f) => f.q.trim().toLowerCase()))
+  const extra = (guide.faqs ?? []).filter((f) => !have.has(f.q.trim().toLowerCase()))
+  return { ...details, faqs: [...(details.faqs ?? []), ...extra] }
+}
+
 interface Props {
   params: Promise<{ slug: string }>
 }
@@ -71,7 +84,7 @@ export async function generateStaticParams() {
 }
 
 // Resolve college + details: Supabase published first, then local, then external API
-async function resolveCollege(slug: string): Promise<{ college: College; details?: CollegeDetails; seo?: { title?: string; description?: string; city?: string } } | null> {
+async function resolveCollege(slug: string): Promise<{ college: College; details?: CollegeDetails; seo?: { title?: string; description?: string; city?: string }; updated?: string } | null> {
   // 1. Try Supabase published colleges
   {
     const dbCollege = await getDBCollege(slug)
@@ -82,7 +95,7 @@ async function resolveCollege(slug: string): Promise<{ college: College; details
         : dbCollege.faqs?.length
           ? { faqs: dbCollege.faqs }
           : undefined
-      return { college: mapDBToCollege(dbCollege), details, seo: { title: dbCollege.meta_title, description: dbCollege.meta_desc, city: dbCollege.city } }
+      return { college: mapDBToCollege(dbCollege), details, seo: { title: dbCollege.meta_title, description: dbCollege.meta_desc, city: dbCollege.city }, updated: dbCollege.updated_at }
     }
   }
 
@@ -132,13 +145,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CollegePage({ params }: Props) {
   const { slug } = await params
+  if (isDuplicateCollege(slug)) permanentRedirect(`/colleges/${realCollegeSlug(slug)}`)
   const resolved = await resolveCollege(slug)
   if (!resolved) {
     const real = realCollegeSlug(slug)
     if (real && real !== slug) permanentRedirect(`/colleges/${real}`)
     return redirectOrNotFound(`/colleges/${slug}`)
   }
-  const { college, details } = resolved
+  const { college, details: adminDetails, updated: adminUpdated } = resolved
+  const guide = await getGuide("colleges", slug)
+  const details = mergeGuideIntoCollege(college, adminDetails, guide)
+  const updated = guide?.lastChecked ?? adminUpdated
+  const sources: Source[] = [
+    ...(guide?.sources ?? []),
+    ...(college.website ? [{ label: `${college.shortName || college.name} official website`, url: college.website }] : []),
+    ...(college.nirfRank ? [{ label: "NIRF rankings", url: "https://www.nirfindia.org" }] : []),
+    ...(college.naac ? [{ label: "NAAC", url: "https://naac.gov.in" }] : []),
+  ]
   const admissionData = getAdmission2026(slug)
 
   const breadcrumb = generateBreadcrumbSchema([
@@ -184,11 +207,18 @@ export default async function CollegePage({ params }: Props) {
           <Admission2026Block collegeName={college.shortName || college.name} data={admissionData} />
         )}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          {guide && guide.sections.length > 0 && (
+            <div className="mb-6">
+              <h2 className="mb-4 text-xl font-extrabold text-gray-900 sm:text-2xl">{college.shortName || college.name}: complete guide {admissionYear()}</h2>
+              <EditorialGuide guide={{ ...guide, faqs: [] }} faqSchema={false} />
+            </div>
+          )}
+          <ContentTrust updated={updated} author={guide?.author} sources={sources} className="mb-6" />
           <LeadCTASection
             source="college_page"
             collegeName={college.name}
             heading={`Want Admission in ${college.shortName || college.name}?`}
-            subtext="Get the real 2026 cutoff, fee breakdown, and your admission chances — a Delhi expert will call you back with a step-by-step plan. 100% free."
+            subtext={`Get the real ${admissionYear()} cutoff, fee breakdown, and your admission chances — a Delhi expert will call you back with a step-by-step plan. 100% free.`}
           />
         </div>
       </div>

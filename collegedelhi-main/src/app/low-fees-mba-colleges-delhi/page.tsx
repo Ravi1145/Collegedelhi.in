@@ -13,7 +13,7 @@ export const generateMetadata = staticMetadata({
   title: "8 Cheapest MBA Colleges in Delhi Under ₹5 Lakh (2026)",
   absoluteTitle: true,
   description:
-    "8 low-fee MBA options in Delhi under ₹5 lakh: FMS (₹2.43L total, ₹32 LPA avg), Jamia, DSM-DTU, IPU USMS and more. Fees, exams and ROI compared.",
+    "8 low-fee MBA options in Delhi under ₹5 lakh: FMS (₹2.8L total, ₹32 LPA avg), Jamia, DSM-DTU, IPU USMS and more. Fees, exams and ROI compared.",
   path: "/low-fees-mba-colleges-delhi",
   keywords: [
     "low fees mba colleges in Delhi",
@@ -34,10 +34,10 @@ const govtLowFeeMBAColleges = [
   {
     name: "FMS Delhi (Faculty of Management Studies, DU)",
     type: "Government (DU)",
-    feesTotal: "₹2.43L (2 years)",
+    feesTotal: "₹2.8L (2 years)",
     exam: "CAT",
     slug: null,
-    href: "/fms-delhi",
+    href: "/colleges/faculty-of-management-studies-delhi",
     note: "India's best-ROI MBA — ₹32 LPA avg placement",
   },
   {
@@ -114,17 +114,17 @@ const faqs = [
   {
     question: "Which is the cheapest MBA college in Delhi?",
     answer:
-      "Among quality institutions, the cheapest MBA in Delhi is at Delhi University: the MBA (IB/HRD) at Delhi School of Economics costs under ₹1 lakh total, and FMS Delhi costs about ₹2.43 lakh for the full 2-year MBA. Jamia Millia Islamia's MBA is roughly ₹1–1.5 lakh total. These government options are far cheaper than private colleges and also place better — FMS averages ₹32 LPA. Admission is through CAT (FMS, DSE, DTU) or CMAT (Jamia).",
+      "Among quality institutions, the cheapest MBA in Delhi is at Delhi University: the MBA (IB/HRD) at Delhi School of Economics costs under ₹1 lakh total, and FMS Delhi costs about ₹2.8 lakh for the full 2-year MBA. Jamia Millia Islamia's MBA is roughly ₹1–1.5 lakh total. These government options are far cheaper than private colleges and also place better — FMS averages ₹32 LPA. Admission is through CAT (FMS, DSE, DTU) or CMAT (Jamia).",
   },
   {
     question: "Can I do an MBA in Delhi under ₹5 lakh total fees?",
     answer:
-      "Yes. Government options under ₹5 lakh include FMS Delhi (₹2.43L), DSE Delhi (under ₹1L), Jamia Millia Islamia (~₹1–1.5L), Delhi School of Management DTU (~₹4L), and USMS IP University (~₹3–4L) — all via CAT/CMAT. Private NCR options under ₹5L include GL Bajaj (~₹3.5–4L), IMS Ghaziabad (~₹3–4.5L), and NIET Greater Noida (~₹3–3.5L). Always verify the current-year fee structure on the college's official site.",
+      "Yes. Government options under ₹5 lakh include FMS Delhi (₹2.8L), DSE Delhi (under ₹1L), Jamia Millia Islamia (~₹1–1.5L), Delhi School of Management DTU (~₹4L), and USMS IP University (~₹3–4L) — all via CAT/CMAT. Private NCR options under ₹5L include GL Bajaj (~₹3.5–4L), IMS Ghaziabad (~₹3–4.5L), and NIET Greater Noida (~₹3–3.5L). Always verify the current-year fee structure on the college's official site.",
   },
   {
-    question: "Is FMS Delhi's MBA really only about ₹2.43 lakh?",
+    question: "Is FMS Delhi's MBA really only about ₹2.8 lakh?",
     answer:
-      "Yes — FMS Delhi (Faculty of Management Studies, University of Delhi) charges approximately ₹2.43 lakh for the entire 2-year MBA because it is funded by Delhi University. With average placements of ₹32 LPA reported in recent official placement seasons, FMS is widely considered India's best-ROI MBA. The trade-off: admission needs a very high CAT percentile (typically 98+).",
+      "Yes — FMS Delhi (Faculty of Management Studies, University of Delhi) charges approximately ₹2.8 lakh for the entire 2-year MBA because it is funded by Delhi University. With average placements of ₹32 LPA reported in recent official placement seasons, FMS is widely considered India's best-ROI MBA. The trade-off: admission needs a very high CAT percentile (typically 98+).",
   },
   {
     question: "What is the fee for MBA at IMI Delhi?",
@@ -134,12 +134,12 @@ const faqs = [
   {
     question: "What is the ROI of an affordable MBA from Delhi?",
     answer:
-      "Government MBAs in Delhi have exceptional ROI. FMS Delhi: ₹2.43L fees against ₹32 LPA average placement — fees recovered in the first month of work. DSM-DTU and USMS-IPU: ₹3–4L fees against roughly ₹8–12 LPA averages (per recent placement reports). Budget private colleges (₹3–4L fees, ₹4–6 LPA typical averages) recover the investment in under a year. Verify each college's latest official placement report before deciding.",
+      "Government MBAs in Delhi have exceptional ROI. FMS Delhi: ₹2.8L fees against ₹32 LPA average placement — fees recovered in the first month of work. DSM-DTU and USMS-IPU: ₹3–4L fees against roughly ₹8–12 LPA averages (per recent placement reports). Budget private colleges (₹3–4L fees, ₹4–6 LPA typical averages) recover the investment in under a year. Verify each college's latest official placement report before deciding.",
   },
   {
     question: "Should I take an education loan for an MBA in Delhi?",
     answer:
-      "For government MBA colleges in Delhi charging ₹1–4L total (FMS, DSE, Jamia, DTU, IPU), a loan is usually unnecessary if you have modest savings. Loans make sense for premium private programs like IMI Delhi, FORE, or MDI Gurgaon (₹16.5–22.5L total). Banks like SBI, HDFC Credila, and Axis offer MBA education loans at roughly 8.5–13% interest with repayment starting after course completion plus 6–12 months.",
+      "For government MBA colleges in Delhi charging ₹1–4L total (FMS, DSE, Jamia, DTU, IPU), a loan is usually unnecessary if you have modest savings. Loans make sense for premium private programs like IMI Delhi, FORE, or MDI Gurgaon (₹16.5–26.55L total). Banks like SBI, HDFC Credila, and Axis offer MBA education loans at roughly 8.5–13% interest with repayment starting after course completion plus 6–12 months.",
   },
   {
     question: "Are MBA colleges in Delhi under ₹5 lakh worth it?",
@@ -220,12 +220,12 @@ export default function LowFeesMBACollegesDELHIPage() {
               Cheapest MBA Colleges in Delhi {admissionYear()} — Government & Private Under ₹5 Lakh
             </h1>
             <p className="text-blue-200 text-base max-w-3xl mb-6">
-              The cheapest good MBAs in Delhi are government ones: FMS Delhi costs about ₹2.43 lakh total with among India&apos;s best placements. Compare all government and private MBA options under ₹5 lakh by fees, entrance exam, and ROI.
+              The cheapest good MBAs in Delhi are government ones: FMS Delhi costs about ₹2.8 lakh total with among India&apos;s best placements. Compare all government and private MBA options under ₹5 lakh by fees, entrance exam, and ROI.
             </p>
             <div className="bg-white/10 border border-white/20 rounded-2xl p-5 max-w-3xl">
               <p className="text-green-300 text-xs font-bold uppercase tracking-wider mb-2">Quick Answer — Cheapest MBA colleges in Delhi</p>
               <p className="text-white text-sm leading-relaxed">
-                <strong>FMS Delhi</strong> is the best value: ₹2.43L total (2 years) with ₹32 LPA average placements, via <strong>CAT</strong>. <strong>DSE (DU)</strong> is under ₹1L and <strong>Jamia Millia</strong> ~₹1–1.5L. <strong>DSM-DTU</strong> (~₹4L) and <strong>USMS IP University</strong> (~₹3–4L) follow. Cheapest private NCR options: <strong>GL Bajaj</strong>, <strong>NIET</strong>, and <strong>IMS Ghaziabad</strong> at roughly ₹3–4.5L.
+                <strong>FMS Delhi</strong> is the best value: ₹2.8L total (2 years) with ₹32 LPA average placements, via <strong>CAT</strong>. <strong>DSE (DU)</strong> is under ₹1L and <strong>Jamia Millia</strong> ~₹1–1.5L. <strong>DSM-DTU</strong> (~₹4L) and <strong>USMS IP University</strong> (~₹3–4L) follow. Cheapest private NCR options: <strong>GL Bajaj</strong>, <strong>NIET</strong>, and <strong>IMS Ghaziabad</strong> at roughly ₹3–4.5L.
               </p>
             </div>
           </div>
@@ -237,7 +237,7 @@ export default function LowFeesMBACollegesDELHIPage() {
             {[
               { label: "Cheapest Govt MBA", value: "Under ₹1L" },
               { label: "Under ₹5L Options", value: "8+ Colleges" },
-              { label: "Best ROI (FMS)", value: "₹2.43L → ₹32 LPA" },
+              { label: "Best ROI (FMS)", value: "₹2.8L → ₹32 LPA" },
               { label: "Main Exams", value: "CAT / CMAT" },
             ].map(({ label, value }) => (
               <div key={label} className="bg-white rounded-xl border border-gray-100 shadow-sm p-4 text-center">
@@ -295,7 +295,7 @@ export default function LowFeesMBACollegesDELHIPage() {
                 <h3 className="font-semibold text-gray-900 mb-3 text-sm">ROI Comparison — MBA Fees vs Salary</h3>
                 <div className="space-y-3">
                   {[
-                    { college: "FMS Delhi (Government)", fees: "₹2.43L", placement: "₹32 LPA avg (official reports)", recovery: "First month" },
+                    { college: "FMS Delhi (Government)", fees: "₹2.8L", placement: "₹32 LPA avg (official reports)", recovery: "First month" },
                     { college: "DSM-DTU / USMS-IPU (Government)", fees: "₹3–4L", placement: "See official placement report", recovery: "< 6 months" },
                     { college: "GL Bajaj / NIET / IMS (Private)", fees: "₹3–4.5L", placement: "See official placement report", recovery: "~1 year" },
                   ].map(({ college, fees, placement, recovery }) => (
@@ -324,7 +324,7 @@ export default function LowFeesMBACollegesDELHIPage() {
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="space-y-3">
                 {[
-                  { title: "Pick a government college first", desc: "The single biggest fee saving is the college choice itself: FMS (₹2.43L), DSE (under ₹1L), Jamia (~₹1.5L), DSM-DTU and USMS-IPU (₹3–4L) cost a fraction of private PGDMs with equal or better outcomes." },
+                  { title: "Pick a government college first", desc: "The single biggest fee saving is the college choice itself: FMS (₹2.8L), DSE (under ₹1L), Jamia (~₹1.5L), DSM-DTU and USMS-IPU (₹3–4L) cost a fraction of private PGDMs with equal or better outcomes." },
                   { title: "Post-Matric Scholarship (SC/ST)", desc: "SC/ST students can get substantial fee support through Post-Matric Scholarship schemes. Apply on the National Scholarship Portal (scholarships.gov.in) before or during admission." },
                   { title: "Fee concessions at government institutions", desc: "DU, Jamia, DTU, and GGSIPU offer category-based fee concessions and merit-cum-means support — check each university's fee concession rules in the admission brochure." },
                   { title: "Corporate sponsorship", desc: "Some employers sponsor part-time or executive MBA fees. If you have work experience, check your HR's educational assistance policy before self-funding." },
@@ -377,7 +377,7 @@ export default function LowFeesMBACollegesDELHIPage() {
               {[
               { label: "Best MBA colleges in Delhi 2026", href: "/mba-colleges-delhi" },
               { label: "Government MBA Colleges in Delhi", href: "/government-mba-colleges-delhi" },
-              { label: "FMS Delhi — Fees, Cutoff, Placements", href: "/fms-delhi" },
+              { label: "FMS Delhi — Fees, Cutoff, Placements", href: "/colleges/faculty-of-management-studies-delhi" },
               { label: "Top 10 MBA Colleges — Ranked", href: "/mba-colleges-delhi" },
               { label: "MBA Placement Guide — LPA Stats", href: "/mba-colleges-delhi-placement" },
               { label: "MBA Scholarships in Delhi", href: "/mba-colleges-delhi-scholarship" },

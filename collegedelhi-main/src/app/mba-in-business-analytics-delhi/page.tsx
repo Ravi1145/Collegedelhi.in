@@ -33,7 +33,7 @@ export const revalidate = 300
 
 const colleges = [
   { name: "FORE School of Management — PGDM (Big Data Analytics)", location: "B-18, Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹16.5L total", placement: "₹13 LPA avg", slug: "fore-school-of-management-pgdm-bda-delhi" },
-  { name: "MDI Gurgaon — PGDM with Business Analytics Electives", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹22.5L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "MDI Gurgaon — PGDM with Business Analytics Electives", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹26.55L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "IMI Delhi — PGDM with Analytics Electives", location: "Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "Amity University Noida — MBA Business Analytics", location: "Sector 125, Noida (Delhi NCR)", naac: "A+", fees: "₹5.5L per year", placement: "₹8 LPA avg", slug: "amity-university-noida-mba-business-analytics" },
   { name: "LBSIM Delhi — PGDM Information Management (Analytics Focus)", location: "Dwarka, New Delhi", naac: "A", fees: "₹12.5L total", placement: "₹11 LPA avg", slug: "lbsim-pgdm-information-management-delhi" },
@@ -115,10 +115,10 @@ export default function MBABusinessAnalyticsDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and current domain (IT / BFSI / e-commerce / consulting) — our counsellors will match you with the best MBA analytics programme in Delhi NCR."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FORE School of Management Delhi", href: "/fore-school-management-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
-          { label: "IMT Ghaziabad — PGDM", href: "/imt-ghaziabad", icon: "" },
-          { label: "LBSIM Delhi — PGDM", href: "/lbsim-delhi", icon: "" },
+          { label: "FORE School of Management Delhi", href: "/colleges/fore-school-of-management-new-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
+          { label: "IMT Ghaziabad — PGDM", href: "/colleges/institute-of-management-technology-ghaziabad", icon: "" },
+          { label: "LBSIM Delhi — PGDM", href: "/colleges/lal-bahadur-shastri-institute-of-management-delhi", icon: "" },
           { label: "MBA in IT Delhi", href: "/mba-in-information-technology-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },
           { label: "PGDM Colleges Delhi", href: "/pgdm-colleges-delhi", icon: "" },

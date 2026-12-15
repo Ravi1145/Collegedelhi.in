@@ -1,4 +1,5 @@
 import { collegeHref } from "@/lib/collegeLink"
+import { isDuplicateCollege } from "@/lib/collegeLink"
 import Link from "next/link"
 import { BACKEND_URL, backendFetch } from "@/lib/backend"
 import { generateFAQSchema, generateBreadcrumbSchema, generateItemListSchema } from "@/lib/seo"
@@ -31,7 +32,7 @@ async function load(queries: string[]): Promise<College[]> {
       const r = await backendFetch(`${BACKEND_URL}/colleges?status=published&limit=100&${q}`, { next: { revalidate: 300 } })
       if (!r.ok) continue
       const j = await r.json()
-      for (const c of j.data ?? []) seen.set(c.slug, c)
+      for (const c of j.data ?? []) if (!isDuplicateCollege(c.slug)) seen.set(c.slug, c)
     } catch { /* an unreachable API shows the empty state below instead of failing the page */ }
   }
   // NIRF-ranked first, then rating, then name

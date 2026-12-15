@@ -1,0 +1,129 @@
+{
+  "lastChecked": "2026-12-15",
+  "author": "CollegeDelhi Editorial Team",
+  "cycleYear": 2027,
+  "summary": "CMAT 2027 is on 11 February 2027. It is a three-hour computer-based test with 100 questions (400 marks), conducted by the National Testing Agency (NTA) for admission to AICTE-approved management programmes in 2027-28. Applications are open from 23 November to 20 December 2026; the fee is ₹2,500 for General male candidates and ₹1,250 for women and reserved categories. In Delhi NCR, Jaipuria Noida, BIMTECH and JIMS Rohini accept CMAT.",
+  "sections": [
+    {
+      "heading": "What is CMAT 2027?",
+      "answer": "The Common Management Admission Test (CMAT) is a national-level MBA and PGDM entrance exam for AICTE-approved institutions. The National Testing Agency (NTA) conducts it on behalf of AICTE, and has done so since 2019. CMAT 2027 is for admissions in the 2027-28 academic year.",
+      "paragraphs": [
+        "NTA conducts the test, publishes answer keys and declares results, but it does not run admissions. You must apply separately to each participating institution with your CMAT score."
+      ]
+    },
+    {
+      "heading": "What are the important dates for CMAT 2027?",
+      "answer": "CMAT 2027 applications are open from 23 November to 20 December 2026, with a late window from 22 to 25 December 2026 (₹500 late fee). Admit cards come out on 4 February 2027 and the exam is on 11 February 2027. All dates in the NTA bulletin are tentative.",
+      "table": {
+        "caption": "CMAT 2027 important dates (NTA Information Bulletin, tentative)",
+        "head": ["Event", "Date"],
+        "rows": [
+          ["Online application", "23 November to 20 December 2026 (11:50 pm)"],
+          ["Last date for fee payment", "21 December 2026"],
+          ["Late application (₹500 late fee)", "22 to 25 December 2026"],
+          ["Correction window", "26 to 28 December 2026"],
+          ["Exam city intimation", "21 January 2027"],
+          ["Admit card download", "4 February 2027"],
+          ["CMAT 2027 exam", "11 February 2027"],
+          ["Recorded responses and provisional answer keys", "19 to 21 February 2027"],
+          ["Result (as listed in the bulletin)", "25 February 2027"]
+        ]
+      }
+    },
+    {
+      "heading": "What is the CMAT 2027 exam pattern?",
+      "answer": "CMAT 2027 has 100 multiple-choice questions in five sections of 20 questions each, for a total of 400 marks. Each correct answer earns 4 marks and each wrong answer loses 1 mark; unanswered questions score zero. The exam lasts 180 minutes and is in English only.",
+      "table": {
+        "caption": "CMAT 2027 sections (NTA Information Bulletin)",
+        "head": ["Section", "Questions", "Marks"],
+        "rows": [
+          ["Quantitative Techniques and Data Interpretation", "20", "80"],
+          ["Logical Reasoning", "20", "80"],
+          ["Language Comprehension", "20", "80"],
+          ["General Awareness", "20", "80"],
+          ["Innovation and Entrepreneurship", "20", "80"],
+          ["Total", "100", "400"]
+        ]
+      },
+      "bullets": [
+        "+4 for a correct answer, -1 for a wrong answer, 0 for an unanswered question.",
+        "If a question is dropped, every candidate gets full marks for it.",
+        "Ties are broken by total score and then by age (older candidate first)."
+      ]
+    },
+    {
+      "heading": "What is the CMAT 2027 application fee?",
+      "answer": "The CMAT 2027 fee is ₹2,500 for General (UR) male candidates and ₹1,250 for General female candidates, Gen-EWS, OBC-NCL, SC, ST and PwD candidates and third-gender candidates. Bank and GST charges are extra.",
+      "table": {
+        "caption": "CMAT 2027 application fee (NTA Information Bulletin)",
+        "head": ["Category", "Male", "Female"],
+        "rows": [
+          ["General (UR)", "₹2,500", "₹1,250"],
+          ["Gen-EWS, OBC-NCL, SC, ST, PwD/PwBD", "₹1,250", "₹1,250"],
+          ["Third gender", "₹1,250", "₹1,250"]
+        ]
+      }
+    },
+    {
+      "heading": "What is the eligibility for CMAT 2027?",
+      "answer": "You need a bachelor's degree in any discipline. Final-year students can apply if their result will be declared before admissions for 2027-28 begin. There is no age limit, and the candidate must be an Indian citizen.",
+      "paragraphs": [
+        "Passing CMAT does not by itself make you eligible for a college. Each institution sets its own minimum marks; Jaipuria Noida and JIMS Rohini, for example, ask for 50% in graduation."
+      ]
+    },
+    {
+      "heading": "Which colleges in Delhi NCR accept CMAT?",
+      "answer": "Among Delhi NCR schools we have checked, Jaipuria Institute of Management Noida, BIMTECH Greater Noida and JIMS Rohini accept CMAT for their PGDM. FMS Delhi, MDI Gurgaon, IIFT, IMI, FORE, LBSIM and Great Lakes Gurgaon do not. IMT accepts CMAT only for its Nagpur campus, not IMT Ghaziabad.",
+      "table": {
+        "caption": "CMAT acceptance at Delhi NCR B-schools (each college's official 2027 admission pages)",
+        "head": ["College", "Accepts CMAT?", "NIRF 2025 Management"],
+        "rows": [
+          ["Jaipuria Institute of Management, Noida", "Yes", "41"],
+          ["BIMTECH, Greater Noida", "Yes", "61"],
+          ["JIMS Rohini", "Yes", "90"],
+          ["IMT Ghaziabad", "No (CMAT only for IMT Nagpur)", "30"],
+          ["IMI New Delhi", "No", "40"],
+          ["FORE School of Management", "No", "59"],
+          ["LBSIM Delhi", "No", "101–125 band"]
+        ]
+      },
+      "paragraphs": [
+        "Many other AICTE-approved PGDM institutes in Delhi NCR accept CMAT. Check each college's admission page, because acceptance can change from year to year."
+      ]
+    },
+    {
+      "heading": "How should I prepare for CMAT?",
+      "answer": "CMAT is easier on quantitative and reasoning questions than CAT, but it has two sections CAT does not test: General Awareness and Innovation and Entrepreneurship. These two make up 40% of the marks, so give them regular time alongside quant, reasoning and reading.",
+      "steps": [
+        "Take one full 100-question mock to find your weakest section.",
+        "Read the news daily and revise static GK for General Awareness.",
+        "Study start-up basics, government schemes for entrepreneurs and the innovation ecosystem for the Innovation and Entrepreneurship section.",
+        "Practise accuracy: with -1 for each wrong answer, guessing blindly costs marks.",
+        "Take timed three-hour mocks in the last month before 11 February 2027."
+      ]
+    }
+  ],
+  "faqs": [
+    { "q": "When is CMAT 2027?", "a": "11 February 2027, according to the NTA Information Bulletin (tentative)." },
+    { "q": "What is the last date to apply for CMAT 2027?", "a": "20 December 2026 without late fee; 25 December 2026 with a ₹500 late fee." },
+    { "q": "Who conducts CMAT?", "a": "The National Testing Agency (NTA), on behalf of AICTE." },
+    { "q": "How many questions are there in CMAT?", "a": "100 questions in five sections, for 400 marks." },
+    { "q": "Is there negative marking in CMAT?", "a": "Yes. One mark is deducted for each wrong answer; a correct answer earns four." },
+    { "q": "What is the CMAT 2027 fee?", "a": "₹2,500 for General male candidates and ₹1,250 for women, reserved categories and third-gender candidates." },
+    { "q": "Is there an age limit for CMAT?", "a": "No. The NTA bulletin says there is no age restriction." },
+    { "q": "Can final-year students apply for CMAT?", "a": "Yes, if their result will be declared before admissions for 2027-28 begin." },
+    { "q": "Does IMT Ghaziabad accept CMAT?", "a": "No. IMT accepts CMAT only for its Nagpur campus." },
+    { "q": "Which Delhi NCR colleges accept CMAT?", "a": "Jaipuria Noida, BIMTECH Greater Noida and JIMS Rohini are among the NIRF-ranked schools that accept CMAT." }
+  ],
+  "sources": [
+    { "label": "CMAT official website (NTA)", "url": "https://cmat.nta.nic.in" },
+    { "label": "CMAT 2027 Information Bulletin (NTA)", "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf" },
+    { "label": "NIRF 2025: Management ranking", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html" }
+  ],
+  "related": [
+    { "label": "MBA admission in Delhi without CAT", "href": "/mba-admission-delhi-without-cat" },
+    { "label": "Jaipuria Noida", "href": "/colleges/jaipuria-institute-of-management-noida" },
+    { "label": "BIMTECH Greater Noida", "href": "/colleges/bimtech-greater-noida" },
+    { "label": "JIMS Rohini", "href": "/colleges/jims-rohini" }
+  ]
+}

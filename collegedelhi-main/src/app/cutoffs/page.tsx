@@ -46,7 +46,7 @@ const faqs = [
   },
   {
     question: "What is the CAT cutoff for FMS Delhi MBA?",
-    answer: "FMS Delhi admits through CAT, typically requiring 98+ percentile for a shortlist, followed by Written Ability Test (WAT) and Personal Interview (PI). FMS Delhi's total MBA fees are approximately ₹2.43 lakh — among the best ROI MBA programs in India.",
+    answer: "FMS Delhi admits through CAT, typically requiring 98+ percentile for a shortlist, followed by Written Ability Test (WAT) and Personal Interview (PI). FMS Delhi's total MBA fees are approximately ₹2.8 lakh — among the best ROI MBA programs in India.",
   },
   {
     question: "Are 2026 cutoffs available or just estimates?",

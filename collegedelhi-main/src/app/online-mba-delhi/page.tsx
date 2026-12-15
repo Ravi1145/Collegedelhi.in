@@ -119,7 +119,7 @@ export default function OnlineMBADelhiPage() {
           { label: "Government MBA Colleges Delhi", href: "/government-mba-colleges-delhi", icon: "" },
           { label: "Low Fees MBA Colleges Delhi", href: "/low-fees-mba-colleges-delhi", icon: "" },
           { label: "MBA Admission Without CAT Delhi", href: "/mba-admission-delhi-without-cat", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
           { label: "IP University MBA Colleges", href: "/ip-university-mba-delhi", icon: "" },
           { label: "PGDM Colleges Delhi", href: "/pgdm-colleges-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },

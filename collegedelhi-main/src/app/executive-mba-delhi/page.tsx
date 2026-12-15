@@ -115,9 +115,9 @@ export default function ExecutiveMBADelhiPage() {
         ctaSubtext="Tell us your years of experience and current CTC — our counsellors will match you with the best Executive MBA programme in Delhi NCR that fits your goals and budget."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi MBA Admission", href: "/fms-delhi", icon: "" },
-          { label: "IIFT Delhi — MBA IB", href: "/iift-delhi", icon: "" },
-          { label: "MDI Gurgaon PGPM Admission", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi MBA Admission", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "IIFT Delhi — MBA IB", href: "/colleges/indian-institute-of-foreign-trade-delhi", icon: "" },
+          { label: "MDI Gurgaon PGPM Admission", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },

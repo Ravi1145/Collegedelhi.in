@@ -113,8 +113,8 @@ export default function MBADigitalMarketingDelhiPage() {
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
           { label: "MBA in Marketing Delhi", href: "/mba-in-marketing-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },

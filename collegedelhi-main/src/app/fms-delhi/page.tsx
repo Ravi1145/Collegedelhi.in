@@ -5,9 +5,9 @@ import Link from "next/link"
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
 export const generateMetadata = staticMetadata({
-  title: "FMS Delhi MBA 2026: ₹2.43L Fees, ₹32 LPA Avg, CAT 99+%ile",
+  title: "FMS Delhi MBA 2026: ₹2.8L Fees, ₹32 LPA Avg, CAT 99+%ile",
   absoluteTitle: true,
-  description: "FMS Delhi MBA 2026: ₹2.43L total fees, ₹32 LPA average and ₹75 LPA highest package, CAT cutoff 99+ percentile. Admission process, WAT-PI and deadlines.",
+  description: "FMS Delhi MBA 2026: ₹2.8L total fees, ₹32 LPA average and ₹75 LPA highest package, CAT cutoff 99+ percentile. Admission process, WAT-PI and deadlines.",
   path: "/fms-delhi",
   keywords: [
     "fms delhi mba admission",
@@ -32,7 +32,7 @@ export const revalidate = 300
 
 const stats = [
   { label: "NIRF Rank 2024", value: "#13", sub: "Management" },
-  { label: "Total MBA Fees", value: "₹2.43L", sub: "2-year programme" },
+  { label: "Total MBA Fees", value: "₹2.8L", sub: "2-year programme" },
   { label: "Avg Placement 2024", value: "₹32 LPA", sub: "100% placed" },
   { label: "Highest Package", value: "₹75 LPA", sub: "2024 batch" },
   { label: "CAT Cutoff", value: "99+ %ile", sub: "General category" },
@@ -49,10 +49,10 @@ const placements = [
 
 const faqs = [
   { q: "What is FMS Delhi CAT cutoff 2026?", a: "FMS Delhi CAT 2026 cutoff (estimated): General/UR — 99+ percentile for shortlisting, final admission typically requires 99.5+ percentile after GDPI. OBC-NCL — 97+ percentile. SC — 90+ percentile. ST — 85+ percentile. PWD — 85+ percentile. FMS also considers Class 10, Class 12, and graduation marks (composite score). Work experience is valued but not mandatory. In 2024, the lowest CAT score admitted in General category was 99.1 percentile." },
-  { q: "What are the total MBA fees at FMS Delhi?", a: "FMS Delhi MBA total fees (2-year programme, 2026 batch): ₹2.43L total for the entire 2-year MBA — making it India's most affordable top-ranked MBA. Breakdown: Tuition ₹10,000/year, Development fee ₹5,000/year, Examination fee ₹2,500/year, Other charges ₹15,000/year approximately. Hostel fee (optional): ₹40,000–60,000/year on campus. This compares with MDI Gurgaon at ₹22.5L and IIM-A at ₹25L for the same 2-year MBA." },
+  { q: "What are the total MBA fees at FMS Delhi?", a: "FMS Delhi MBA total fees (2-year programme, 2026 batch): ₹2.8L total for the entire 2-year MBA — making it India's most affordable top-ranked MBA. Breakdown: Tuition ₹10,000/year, Development fee ₹5,000/year, Examination fee ₹2,500/year, Other charges ₹15,000/year approximately. Hostel fee (optional): ₹40,000–60,000/year on campus. This compares with MDI Gurgaon at ₹26.55L and IIM-A at ₹25L for the same 2-year MBA." },
   { q: "What is the FMS Delhi placement average 2024?", a: "FMS Delhi Placement 2024: Average CTC ₹32.14 LPA, Median CTC ₹28 LPA, Highest CTC ₹75 LPA. 100% placement with 222 students placed. Top sectors: Consulting (McKinsey, BCG, Bain hired 35+ students), Finance (Goldman Sachs, JP Morgan), FMCG (HUL, ITC, P&G). Dream offers (₹40+ LPA) extended to 28% of the batch. FMS placement is consistently #1 among Delhi MBA colleges and Top 5 nationally." },
   { q: "What is the FMS Delhi MBA admission process 2026?", a: "FMS Delhi MBA 2026 admission steps: (1) Appear for CAT 2025 (November 2025) — target 99+ percentile. (2) Apply via DU MBA admission portal admission.uod.ac.in in January 2026 — application fee ₹2,000. (3) Shortlisting based on composite score (CAT 55% + 10th 10% + 12th 10% + Graduation 25%). (4) Group Discussion (GD) + Personal Interview (PI) at FMS Delhi campus — February-March 2026. (5) Final merit list in April 2026. Classes begin July 2026." },
-  { q: "Is FMS Delhi better than IIM Calcutta?", a: "FMS Delhi vs IIM Calcutta comparison: IIM-C has a higher average package (₹34 LPA vs FMS ₹32 LPA). IIM-C fees: ₹27L total (vs FMS ₹2.43L). CAT cutoff: Both require 99+ percentile. IIM-C has a longer, more established alumni network globally. However, FMS delivers comparable placement at roughly a tenth of the cost — most Finance/Consulting professionals who get both offers choose IIM-C for IB, but FMS for those optimizing ROI. FMS has a slight edge in government/PSU finance roles." },
+  { q: "Is FMS Delhi better than IIM Calcutta?", a: "FMS Delhi vs IIM Calcutta comparison: IIM-C has a higher average package (₹34 LPA vs FMS ₹32 LPA). IIM-C fees: ₹27L total (vs FMS ₹2.8L). CAT cutoff: Both require 99+ percentile. IIM-C has a longer, more established alumni network globally. However, FMS delivers comparable placement at roughly a tenth of the cost — most Finance/Consulting professionals who get both offers choose IIM-C for IB, but FMS for those optimizing ROI. FMS has a slight edge in government/PSU finance roles." },
   { q: "Does FMS Delhi offer MBA in Finance or Marketing?", a: "FMS Delhi does not have fixed specializations like IIMs. Instead, FMS offers an integrated MBA with electives chosen in Year 2. Popular elective tracks: Finance (50+ students choose Finance electives — Capital Markets, Investment Banking, Derivatives), Marketing (Brand Management, Digital Marketing, Consumer Behaviour), Consulting (Strategy, Operations, Analytics). The programme is generalist in Year 1 and specialization-driven in Year 2. FMS also offers MBA (Management of Services) — MS track with 54 seats." },
 ]
 
@@ -106,7 +106,7 @@ export default function FMSDelhiPage() {
               FMS Delhi — Faculty of Management Studies {admissionYear()}
             </h1>
             <p className="text-white/80 text-lg max-w-3xl mb-6">
-              India's best MBA value: ₹2.43L total fees, ₹32 LPA average placement, CAT 99+ percentile cutoff. FMS Delhi is ranked #13 nationally (NIRF) and consistently places in India's top MBA colleges for ROI.
+              India's best MBA value: ₹2.8L total fees, ₹32 LPA average placement, CAT 99+ percentile cutoff. FMS Delhi is ranked #13 nationally (NIRF) and consistently places in India's top MBA colleges for ROI.
             </p>
 
             {/* Quick stats grid */}
@@ -128,7 +128,7 @@ export default function FMSDelhiPage() {
           <section className="bg-blue-50 border border-blue-100 rounded-2xl p-6">
             <h2 className="text-lg font-bold text-gray-900 mb-2">What is FMS Delhi?</h2>
             <p className="text-gray-700 leading-relaxed text-sm">
-              FMS Delhi (Faculty of Management Studies) is a premier business school within the University of Delhi, established in 1954. It offers a 2-year MBA programme at ₹2.43L total fees — making it India's most affordable top-10 MBA. FMS Delhi requires CAT 99+ percentile for admission and delivers ₹32 LPA average placement with recruiters including Goldman Sachs, McKinsey, BCG, HUL, and Google.
+              FMS Delhi (Faculty of Management Studies) is a premier business school within the University of Delhi, established in 1954. It offers a 2-year MBA programme at ₹2.8L total fees — making it India's most affordable top-10 MBA. FMS Delhi requires CAT 99+ percentile for admission and delivers ₹32 LPA average placement with recruiters including Goldman Sachs, McKinsey, BCG, HUL, and Google.
             </p>
           </section>
 
@@ -176,7 +176,7 @@ export default function FMSDelhiPage() {
                 <div className="space-y-2 text-sm">
                   {[
                     ["Item-wise breakdown", "", "See official FMS fee notice"],
-                    ["Total Programme (2 years)", "", "~₹2.43L"],
+                    ["Total Programme (2 years)", "", "~₹2.8L"],
                   ].map(([item, per, total]) => (
                     <div key={item} className="flex justify-between py-1 border-b border-green-100 last:border-0 last:font-bold last:text-green-700 last:text-base">
                       <span className="text-gray-700">{item}</span>
@@ -205,7 +205,7 @@ export default function FMSDelhiPage() {
               </div>
             </div>
             <div className="mt-3 bg-yellow-50 border border-yellow-100 rounded-xl p-4 text-sm text-gray-700">
-              <strong>ROI Comparison:</strong> FMS Delhi MBA at ₹2.43L total fees vs MDI Gurgaon at ₹22.5L — FMS ROI is roughly 10× better (₹32 LPA avg vs ₹26 LPA avg). FMS is one of the only top B-schools anywhere with total fees under ₹2.5 lakh.
+              <strong>ROI Comparison:</strong> FMS Delhi MBA at ₹2.8L total fees vs MDI Gurgaon at ₹26.55L — FMS ROI is roughly 10× better (₹32 LPA avg vs ₹26 LPA avg). FMS is one of the only top B-schools anywhere with total fees under ₹2.5 lakh.
             </div>
           </section>
 

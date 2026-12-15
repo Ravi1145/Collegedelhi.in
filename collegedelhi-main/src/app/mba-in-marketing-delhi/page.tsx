@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site"
 export const generateMetadata = staticMetadata({
   title: "6 Best MBA Marketing Colleges in Delhi 2026: ₹10–32 LPA",
   absoluteTitle: true,
-  description: "6 MBA Marketing colleges in Delhi NCR: FMS, MDI, IMI, FORE, LBSIM, BIMTECH. Fees ₹2.4L–₹22.5L total, avg packages ₹10–32 LPA, CAT cutoffs. Compare now.",
+  description: "6 MBA Marketing colleges in Delhi NCR: FMS, MDI, IMI, FORE, LBSIM, BIMTECH. Fees ₹2.8L–₹26.55L total, avg packages ₹10–32 LPA, CAT cutoffs. Compare now.",
   path: "/mba-in-marketing-delhi",
   keywords: [
     "mba in marketing colleges in delhi",
@@ -30,8 +30,8 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi — Faculty of Management Studies", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.43L total (2 yr)", placement: "₹32 LPA avg", slug: "fms-delhi" },
-  { name: "MDI Gurgaon — PGDM Marketing", location: "MG Road, Gurgaon (NCR)", naac: "A+", fees: "₹22.5L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "FMS Delhi — Faculty of Management Studies", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.8L total (2 yr)", placement: "₹32 LPA avg", slug: "fms-delhi" },
+  { name: "MDI Gurgaon — PGDM Marketing", location: "MG Road, Gurgaon (NCR)", naac: "A+", fees: "₹26.55L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "IMI Delhi — PGDM Marketing", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "FORE School of Management — PGDM Marketing", location: "Qutab Institutional Area, Delhi", naac: "A", fees: "₹16.5L total", placement: "₹12 LPA avg", slug: "fore-school-management-delhi" },
   { name: "LBSIM Delhi — PGDM Marketing", location: "Rohini, North Delhi", naac: "A", fees: "₹12.5L total", placement: "₹10.5 LPA avg", slug: "lbsim-lal-bahadur-shastri-institute-management" },
@@ -39,7 +39,7 @@ const colleges = [
 ]
 
 const faqs = [
-  { q: "Which is the best college for MBA Marketing in Delhi?", a: "FMS Delhi is the best MBA Marketing college in Delhi with ₹32 LPA average placement (Marketing sector places at ₹12–28 LPA) at just ₹2.43L total fees. MDI Gurgaon is second (₹22.5L fees, ₹26 LPA avg — top FMCG and tech marketing roles). IMI Delhi is strong for Brand Management placements (HUL, ITC, P&G). CAT cutoff: FMS 99+ %ile, MDI 97+ %ile, IMI 85–90 %ile." },
+  { q: "Which is the best college for MBA Marketing in Delhi?", a: "FMS Delhi is the best MBA Marketing college in Delhi with ₹32 LPA average placement (Marketing sector places at ₹12–28 LPA) at just ₹2.8L total fees. MDI Gurgaon is second (₹26.55L fees, ₹26 LPA avg — top FMCG and tech marketing roles). IMI Delhi is strong for Brand Management placements (HUL, ITC, P&G). CAT cutoff: FMS 99+ %ile, MDI 97+ %ile, IMI 85–90 %ile." },
   { q: "What is the CAT cutoff for MBA Marketing in Delhi 2026?", a: "CAT 2026 cutoffs for MBA Marketing colleges in Delhi NCR: FMS Delhi — 99+ percentile. MDI Gurgaon — 95–97 percentile (Marketing specialization). IMI Delhi — 85–90 percentile. FORE Delhi — 80–85 percentile. LBSIM Delhi — 75–80 percentile. BIMTECH Greater Noida — 75–80 percentile. Marketing is Delhi's most oversubscribed specialization — apply early and prepare strong GD-PI answers about brand strategy and consumer behaviour." },
   { q: "What is the salary after MBA Marketing from Delhi?", a: "Average salary after MBA Marketing from Delhi colleges 2024: FMS Delhi ₹32 LPA (Marketing sector ₹12–28 LPA), MDI Gurgaon ₹26 LPA (Brand/FMCG roles ₹15–35 LPA), IMI Delhi ₹17 LPA, FORE Delhi ₹12 LPA, LBSIM Delhi ₹10.5 LPA. Top Marketing roles: Brand Manager (HUL, P&G, Nestle) ₹12–22 LPA. Digital Marketing (Google, Meta) ₹10–18 LPA. Sales Manager (FMCG) ₹8–14 LPA." },
   { q: "Which sectors hire MBA Marketing graduates from Delhi?", a: "Top sectors hiring MBA Marketing graduates from Delhi 2026: FMCG (HUL, ITC, Nestle, P&G, Colgate) — Brand Management roles ₹12–22 LPA. Tech/E-commerce (Amazon, Flipkart, Meesho) — Growth Marketing ₹10–18 LPA. Digital Marketing (Google, Meta, LinkedIn) ₹10–16 LPA. Retail (Reliance, DMart, Tata Trent) ₹8–12 LPA. Advertising & Media (GroupM, Ogilvy) ₹8–12 LPA. FMCG consistently offers the highest Marketing packages from Delhi MBA colleges." },
@@ -80,14 +80,14 @@ export default function MBAMarketingDelhiPage() {
         subtitle="MBA Marketing is Delhi's most popular MBA specialization — covering Brand Management, Digital Marketing, FMCG, and E-commerce. Compare top MBA Marketing colleges in Delhi NCR by CAT cutoff, fees, and marketing sector placements up to ₹35 LPA."
         heroStats={[
           { value: "25+", label: "MBA Marketing Colleges Delhi NCR" },
-          { value: "₹2.4L–₹22.5L", label: "Total Fee Range" },
+          { value: "₹2.8L–₹26.55L", label: "Total Fee Range" },
           { value: "₹32 LPA", label: "FMS Delhi Avg Placement" },
           { value: "HUL, P&G, Amazon", label: "Top Marketing Recruiters" },
         ]}
         introHeading="MBA Marketing Colleges in Delhi 2026 — FMS, MDI & Admission Guide"
         introParagraphs={[
           "MBA in Marketing is the most popular specialization across Delhi's MBA colleges, offering pathways into Brand Management, Digital Marketing, Sales Leadership, and E-commerce roles. Delhi NCR's status as India's FMCG and retail capital — with HUL, P&G, Nestle, ITC, Unilever, and Amazon India having major operations — makes it the ideal city for Marketing MBA graduates.",
-          "Top MBA Marketing colleges in Delhi 2026: FMS Delhi (₹32 LPA avg, CAT 99+ %ile, ₹2.43L total fees), MDI Gurgaon (₹26 LPA avg, CAT 97+ %ile, ₹22.5L), and IMI Delhi (₹17 LPA avg, CAT 85–90 %ile, ₹22L). Marketing specialization is chosen at end of Year 1 at most colleges. FORE Delhi and LBSIM Delhi offer Marketing PGDM at ₹12–16.5L with strong FMCG placements.",
+          "Top MBA Marketing colleges in Delhi 2026: FMS Delhi (₹32 LPA avg, CAT 99+ %ile, ₹2.8L total fees), MDI Gurgaon (₹26 LPA avg, CAT 97+ %ile, ₹26.55L), and IMI Delhi (₹17 LPA avg, CAT 85–90 %ile, ₹22L). Marketing specialization is chosen at end of Year 1 at most colleges. FORE Delhi and LBSIM Delhi offer Marketing PGDM at ₹12–16.5L with strong FMCG placements.",
           "In 2026, Digital Marketing and E-commerce have emerged as the fastest-growing Marketing MBA sub-tracks. Companies like Google, Meta, LinkedIn, Amazon Advertising, and 50+ D2C brands (Mamaearth, boAt, Sugar Cosmetics) actively recruit MBA Marketing graduates from Delhi colleges for Growth, Performance Marketing, and Brand roles.",
         ]}
         colleges={colleges}
@@ -113,8 +113,8 @@ export default function MBAMarketingDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and target sector (FMCG / Digital / E-commerce) — our counsellors will shortlist the best MBA Marketing colleges in Delhi NCR for your profile."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA in Digital Marketing Delhi", href: "/mba-in-digital-marketing-delhi", icon: "" },

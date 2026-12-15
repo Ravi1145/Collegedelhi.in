@@ -23,7 +23,7 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "MDI Gurgaon — Management Development Institute", location: "Mehrauli Road, Gurugram", naac: "A", nirf: 9, fees: "₹22.5L (total)", streams: "PGPM (MBA), NMP, PGP-HRM", slug: "mdi-gurgaon-management-development-institute", highlight: "NIRF #9 MBA | India Top 10 | CAT 97%ile", type: "Autonomous" },
+  { name: "MDI Gurgaon — Management Development Institute", location: "Mehrauli Road, Gurugram", naac: "A", nirf: 9, fees: "₹26.55L (total)", streams: "PGPM (MBA), NMP, PGP-HRM", slug: "mdi-gurgaon-management-development-institute", highlight: "NIRF #9 MBA | India Top 10 | CAT 97%ile", type: "Autonomous" },
   { name: "IMT Gurgaon — Institute of Management Technology", location: "Sector 53, Gurugram", naac: "A", nirf: null, fees: "₹16L–20L (total)", streams: "PGDM, Executive PGDM", slug: "imt-gurgaon", highlight: "Top MBA Gurgaon | Corporate Belt", type: "Private" },
   { name: "GD Goenka University", location: "Sohna Road, Gurugram", naac: "A", nirf: null, fees: "₹1.5L–4L/yr", streams: "B.Tech, MBA, BBA, B.Des, LLB, B.Pharm", slug: "gd-goenka-university-gurugram", highlight: "Sohna Road | Multi-stream | Strong Infrastructure", type: "Private" },
   { name: "BML Munjal University", location: "NH-48, Sidhrawali, Gurugram", naac: "A", nirf: null, fees: "₹2L–4.5L/yr", streams: "B.Tech, MBA, BBA, B.Des (Fashion)", slug: "bml-munjal-university-gurugram", highlight: "Hero Group | Industry-Integrated Curriculum", type: "Private" },
@@ -56,11 +56,11 @@ const faqs = [
   },
   {
     question: "Is MDI Gurgaon worth it for MBA?",
-    answer: "MDI Gurgaon absolutely worth it — it's consistently ranked NIRF #9 and competes with IIM Indore and IIM Kozhikode. Average placement is ₹26 LPA (2025 batch) with McKinsey, BCG, Goldman Sachs, and P&G recruiting. Fees are ₹22.5L total. ROI is excellent — typical MDI grad recoups fees within 12–18 months. Entry requires CAT 99+ percentile or GMAT 700+. MDI is the only top-tier B-school physically located in Gurgaon's corporate hub (Mehrauli Road), giving students unparalleled industry networking advantages."
+    answer: "MDI Gurgaon absolutely worth it — it's consistently ranked NIRF #9 and competes with IIM Indore and IIM Kozhikode. Average placement is ₹26 LPA (2025 batch) with McKinsey, BCG, Goldman Sachs, and P&G recruiting. Fees are ₹26.55L total. ROI is excellent — typical MDI grad recoups fees within 12–18 months. Entry requires CAT 99+ percentile or GMAT 700+. MDI is the only top-tier B-school physically located in Gurgaon's corporate hub (Mehrauli Road), giving students unparalleled industry networking advantages."
   },
   {
     question: "What is the fee range for colleges in Gurugram?",
-    answer: "Gurugram college fees 2026: MDI MBA — ₹22.5L (total). IMT Gurgaon MBA — ₹16L–20L (total). GD Goenka B.Tech — ₹2L–3.5L/yr. BML Munjal B.Tech — ₹2.5L–4L/yr. K.R. Mangalam B.Tech — ₹1.2L–2.5L/yr. SGT University B.Tech — ₹1.5L/yr. World College (budget) B.Tech — ₹90K/yr. SGT MBBS — ₹7L–10L/yr. BBA: ₹1.5L–3L/yr across all colleges. Gurugram colleges are generally more expensive than Greater Noida but offer better corporate proximity for placements."
+    answer: "Gurugram college fees 2026: MDI MBA — ₹26.55L (total). IMT Gurgaon MBA — ₹16L–20L (total). GD Goenka B.Tech — ₹2L–3.5L/yr. BML Munjal B.Tech — ₹2.5L–4L/yr. K.R. Mangalam B.Tech — ₹1.2L–2.5L/yr. SGT University B.Tech — ₹1.5L/yr. World College (budget) B.Tech — ₹90K/yr. SGT MBBS — ₹7L–10L/yr. BBA: ₹1.5L–3L/yr across all colleges. Gurugram colleges are generally more expensive than Greater Noida but offer better corporate proximity for placements."
   },
   {
     question: "Which Gurugram colleges offer placement assistance?",

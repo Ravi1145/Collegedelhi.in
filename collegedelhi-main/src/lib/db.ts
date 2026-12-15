@@ -187,6 +187,7 @@ export interface DBCollege {
 
 function mapCollege(c: Record<string, unknown>): DBCollege {
   return {
+    updated_at:      (c.updatedAt as string) || (c.updated_at as string),
     id: undefined,
     slug:            c.slug as string,
     name:            c.name as string,

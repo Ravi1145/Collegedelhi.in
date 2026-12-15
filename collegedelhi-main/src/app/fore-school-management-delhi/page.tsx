@@ -113,7 +113,7 @@ export default function FORESchoolManagementDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and target specialization (Analytics / Finance / IB / General) — our counsellors will assess your FORE shortlist probability and prepare you for GD-PI."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/fms-delhi", icon: "" },
           { label: "IIFT Delhi — MBA IB", href: "/iift-delhi", icon: "" },
           { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
           { label: "IMT Ghaziabad — PGDM", href: "/imt-ghaziabad", icon: "" },

@@ -115,7 +115,7 @@ export default function MBAHealthcareManagementDelhiPage() {
         ctaSubtext="Tell us your background (medicine / pharma / IT / general) and target role (hospital / pharma / health-tech / consulting) — our counsellors will recommend the best healthcare MBA in Delhi for you."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FORE School of Management Delhi", href: "/fore-school-management-delhi", icon: "" },
+          { label: "FORE School of Management Delhi", href: "/colleges/fore-school-of-management-new-delhi", icon: "" },
           { label: "Government MBA Colleges Delhi", href: "/government-mba-colleges-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },

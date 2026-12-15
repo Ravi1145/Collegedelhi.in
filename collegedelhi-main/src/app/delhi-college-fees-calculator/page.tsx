@@ -10,7 +10,7 @@ export const revalidate = 300
 export const generateMetadata = staticMetadata({
   title: "Delhi College Fees Calculator 2026",
   description:
-    "Calculate total 4-year engineering or 2-year MBA fees at Delhi colleges. Compare DTU Delhi (₹80K/yr), IIIT Delhi, FMS Delhi (₹2.43L total), IMI Delhi",
+    "Calculate total 4-year engineering or 2-year MBA fees at Delhi colleges. Compare DTU Delhi (₹80K/yr), IIIT Delhi, FMS Delhi (₹2.8L total), IMI Delhi",
   path: "/delhi-college-fees-calculator",
   keywords: [
     "engineering colleges in Delhi list with fees",
@@ -35,8 +35,8 @@ const engineeringFees = [
 ]
 
 const mbaFees = [
-  { name: "FMS Delhi", type: "Central University", annual: "₹1.2L", total2yr: "₹2.43L", naac: "A+", nirf: "#13" },
-  { name: "MDI Gurgaon", type: "Autonomous", annual: "₹11.25L", total2yr: "₹22.5L", naac: "A+", nirf: "—" },
+  { name: "FMS Delhi", type: "Central University", annual: "₹1.2L", total2yr: "₹2.8L", naac: "A+", nirf: "#13" },
+  { name: "MDI Gurgaon", type: "Autonomous", annual: "₹13.3L (avg)", total2yr: "₹26.55L", naac: "A+", nirf: "—" },
   { name: "BIMTECH Delhi", type: "Deemed", annual: "₹7L–₹9L", total2yr: "₹14L–₹18L", naac: "A+", nirf: "—" },
   { name: "IMI Delhi", type: "Autonomous", annual: "₹11L", total2yr: "₹22L", naac: "A+", nirf: "—" },
   { name: "Fore School Delhi", type: "Autonomous", annual: "₹8.25L", total2yr: "₹16.5L", naac: "A", nirf: "—" },
@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     question: "What is the total MBA fee at FMS Delhi?",
-    answer: "The total 2-year MBA fee at FMS Delhi is about ₹2.43L for the complete program (tuition; hostel is extra). Admission is through CAT with a 99+ percentile typically needed. FMS Delhi's ROI is exceptional — average placement is ₹32 LPA.",
+    answer: "The total 2-year MBA fee at FMS Delhi is about ₹2.8L for the complete program (tuition; hostel is extra). Admission is through CAT with a 99+ percentile typically needed. FMS Delhi's ROI is exceptional — average placement is ₹32 LPA.",
   },
   {
     question: "Which is the cheapest engineering college in Delhi with good placements?",

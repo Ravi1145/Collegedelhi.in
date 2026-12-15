@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: `What is the best MBA college in Delhi for ${admissionYear()} admissions?`,
-    a: "FMS Delhi (Faculty of Management Studies, Delhi University) is the top MBA college in Delhi - very low fees (₹2.43L total), average placements ₹32 LPA, requires CAT 99+ percentile. MDI Gurgaon (near Delhi, NIRF top 10, CAT-based, avg ₹26 LPA, fees ₹22.5L total) is another premium option. IMI Delhi, Fore School of Management, and BIMTECH are strong mid-tier options (CAT 85-95 percentile required, fees ₹10-18L). IIFT Delhi is best for international trade MBA."
+    a: "FMS Delhi (Faculty of Management Studies, Delhi University) is the top MBA college in Delhi - very low fees (₹2.8L total), average placements ₹32 LPA, requires CAT 99+ percentile. MDI Gurgaon (near Delhi, NIRF top 10, CAT-based, avg ₹26 LPA, fees ₹26.55L total) is another premium option. IMI Delhi, Fore School of Management, and BIMTECH are strong mid-tier options (CAT 85-95 percentile required, fees ₹10-18L). IIFT Delhi is best for international trade MBA."
   },
   {
     q: "Which medical college in Delhi has the best NEET cutoff and facilities?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: `What are the best low-budget colleges in Delhi for ${admissionYear()}?`,
-    a: "Best low-budget options in Delhi 2026 - Engineering: DTU (₹1.5L/yr, govt), NSUT (₹1.5L/yr, govt), IGDTUW (₹1.2L/yr, govt women's). Arts & Science: Delhi University colleges (Miranda House, LSR, St. Stephen's, Kirori Mal) - ₹10K-50K/year. MBA: FMS Delhi (₹2.43L total - best value MBA in India). For SC/ST/OBC/EWS students, central and state government scholarships (NSP portal) can cover partial or full tuition fees at most government colleges."
+    a: "Best low-budget options in Delhi 2026 - Engineering: DTU (₹1.5L/yr, govt), NSUT (₹1.5L/yr, govt), IGDTUW (₹1.2L/yr, govt women's). Arts & Science: Delhi University colleges (Miranda House, LSR, St. Stephen's, Kirori Mal) - ₹10K-50K/year. MBA: FMS Delhi (₹2.8L total - best value MBA in India). For SC/ST/OBC/EWS students, central and state government scholarships (NSP portal) can cover partial or full tuition fees at most government colleges."
   },
   {
     q: `Which is the No. 1 college in Delhi in ${admissionYear()}?`,

@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site"
 export const generateMetadata = staticMetadata({
   title: "6 Best MBA Finance Colleges in Delhi 2026: ₹10–32 LPA Avg",
   absoluteTitle: true,
-  description: "6 MBA Finance colleges in Delhi NCR: FMS, MDI, IIFT, IMI, FORE, BIMTECH. Fees ₹2.4L–₹22.5L total, avg packages ₹10–32 LPA, CAT cutoffs. Compare now.",
+  description: "6 MBA Finance colleges in Delhi NCR: FMS, MDI, IIFT, IMI, FORE, BIMTECH. Fees ₹2.8L–₹26.55L total, avg packages ₹10–32 LPA, CAT cutoffs. Compare now.",
   path: "/mba-in-finance-delhi",
   keywords: [
     "mba in finance colleges in delhi",
@@ -29,8 +29,8 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi — Faculty of Management Studies", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.43L total (2 yr)", placement: "₹32 LPA avg", slug: "fms-delhi" },
-  { name: "MDI Gurgaon — PGDM Finance", location: "MG Road, Gurgaon (NCR)", naac: "A+", fees: "₹22.5L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "FMS Delhi — Faculty of Management Studies", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.8L total (2 yr)", placement: "₹32 LPA avg", slug: "fms-delhi" },
+  { name: "MDI Gurgaon — PGDM Finance", location: "MG Road, Gurgaon (NCR)", naac: "A+", fees: "₹26.55L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "IIFT Delhi — MBA International Business (Finance)", location: "Qutab Institutional Area, Delhi", naac: "A++", fees: "₹18.5L total", placement: "₹22 LPA avg", slug: "iift-delhi-indian-institute-foreign-trade" },
   { name: "IMI Delhi — International Management Institute", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "FORE School of Management — PGDM Finance", location: "Qutab Institutional Area, Delhi", naac: "A", fees: "₹16.5L total", placement: "₹12 LPA avg", slug: "fore-school-management-delhi" },
@@ -38,7 +38,7 @@ const colleges = [
 ]
 
 const faqs = [
-  { q: "Which is the best college for MBA in Finance in Delhi?", a: "FMS Delhi (Faculty of Management Studies, DU) is the best MBA Finance college in Delhi — India's most affordable top-ranked B-school at just ₹2.43L total fees with ₹32 LPA average placement. CAT cutoff: 99+ percentile. MDI Gurgaon is second best at ₹26 LPA average (CAT 97+ %ile). IIFT Delhi is best specifically for Finance + International Trade combination at ₹22 LPA (dedicated IIFT exam required)." },
+  { q: "Which is the best college for MBA in Finance in Delhi?", a: "FMS Delhi (Faculty of Management Studies, DU) is the best MBA Finance college in Delhi — India's most affordable top-ranked B-school at just ₹2.8L total fees with ₹32 LPA average placement. CAT cutoff: 99+ percentile. MDI Gurgaon is second best at ₹26 LPA average (CAT 97+ %ile). IIFT Delhi is best specifically for Finance + International Trade combination at ₹22 LPA (dedicated IIFT exam required)." },
   { q: "What is the CAT cutoff for MBA Finance in Delhi colleges?", a: "CAT 2026 cutoffs for MBA Finance colleges in Delhi NCR: FMS Delhi — 99+ percentile. MDI Gurgaon — 97+ percentile. IIFT Delhi — uses separate IIFT exam (not CAT). IMI Delhi — 85–90 percentile. FORE Delhi — 80–85 percentile. BIMTECH Greater Noida — 75–80 percentile. Finance specialization cutoffs are usually 2–3 percentile higher than general management at the same college." },
   { q: "What is the salary after MBA Finance from Delhi?", a: "Average salary after MBA Finance from Delhi colleges 2024: FMS Delhi ₹32 LPA, MDI Gurgaon ₹26 LPA (Finance roles avg ₹30+ LPA), IIFT Delhi ₹22 LPA, IMI Delhi ₹17 LPA, FORE Delhi ₹12 LPA. Top Finance roles: Investment Banking (₹30–50 LPA), Equity Research (₹12–20 LPA), Corporate Finance (₹10–18 LPA), Financial Consulting (₹15–28 LPA). Goldman Sachs, Morgan Stanley, KPMG, EY are top Finance recruiters." },
   { q: "Is MBA Finance better than MBA Marketing in Delhi?", a: "MBA Finance vs MBA Marketing in Delhi: Finance offers higher peak packages (₹30–50 LPA for IB roles) but is more technical — requires strong Quantitative Aptitude and accounting foundation. Marketing offers more diverse roles (Brand Manager, Digital Marketing, Sales) at ₹8–22 LPA. For students with Commerce/Economics background: Finance is a natural choice. For students from any stream wanting client-facing roles: Marketing is broader. At FMS Delhi and MDI Gurgaon, Finance placements consistently lead in package." },
@@ -77,24 +77,24 @@ export default function MBAFinanceDelhiPage() {
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi" },
         ]}
         h1="Best MBA in Finance Colleges in Delhi 2026"
-        subtitle="MBA Finance is the highest-paying MBA specialization in Delhi. FMS Delhi offers MBA Finance at ₹2.43L total fees with ₹32 LPA average. Compare top MBA Finance colleges in Delhi NCR — CAT cutoffs, fees, and finance sector placements up to ₹50 LPA."
+        subtitle="MBA Finance is the highest-paying MBA specialization in Delhi. FMS Delhi offers MBA Finance at ₹2.8L total fees with ₹32 LPA average. Compare top MBA Finance colleges in Delhi NCR — CAT cutoffs, fees, and finance sector placements up to ₹50 LPA."
         heroStats={[
           { value: "20+", label: "MBA Finance Colleges Delhi NCR" },
-          { value: "₹2.4L–₹22.5L", label: "Total Fee Range" },
+          { value: "₹2.8L–₹26.55L", label: "Total Fee Range" },
           { value: "₹32 LPA", label: "FMS Delhi Avg Placement" },
           { value: "₹50 LPA", label: "Highest Finance Package" },
         ]}
         introHeading="MBA Finance Colleges in Delhi 2026 — FMS, MDI, IIFT Admission Guide"
         introParagraphs={[
           "MBA in Finance is the most sought-after specialization in Delhi, offering access to Investment Banking, Equity Research, Corporate Finance, and Financial Consulting careers. Delhi NCR's financial ecosystem — with NSE, BSE offices, 40+ global banks, and 200+ PE/VC firms — makes it India's best location for Finance MBA placement.",
-          "The top MBA Finance colleges in Delhi 2026 are FMS Delhi (₹2.43L total, ₹32 LPA avg), MDI Gurgaon (₹22.5L, ₹26 LPA avg), IIFT Delhi (₹18.5L, ₹22 LPA avg — Finance + International Trade focus), and IMI Delhi (₹22L, ₹17 LPA avg). All require CAT 80–99+ percentile. Finance roles at FMS Delhi command the highest packages nationally — Goldman Sachs, Morgan Stanley, and JP Morgan are regular recruiters.",
+          "The top MBA Finance colleges in Delhi 2026 are FMS Delhi (₹2.8L total, ₹32 LPA avg), MDI Gurgaon (₹26.55L, ₹26 LPA avg), IIFT Delhi (₹18.5L, ₹22 LPA avg — Finance + International Trade focus), and IMI Delhi (₹22L, ₹17 LPA avg). All require CAT 80–99+ percentile. Finance roles at FMS Delhi command the highest packages nationally — Goldman Sachs, Morgan Stanley, and JP Morgan are regular recruiters.",
           "Choosing the right MBA Finance college in Delhi depends on your CAT percentile and target Finance sector. FMS Delhi and MDI Gurgaon are ideal for Investment Banking and Consulting. IIFT Delhi is best for Finance + International Trade (EXIM banking, international financial services). FORE Delhi and BIMTECH are strong choices for Corporate Finance roles at ₹10–14 LPA with more accessible CAT cutoffs (75–85 percentile).",
         ]}
         colleges={colleges}
         whyHeading="Why MBA Finance in Delhi?"
         whyPoints={[
           { title: "India's Financial Hub", description: "Delhi NCR hosts NSE/BSE regional offices, 40+ global investment banks (Goldman Sachs, Deutsche, JP Morgan, Citi), 200+ PE/VC funds, and India's largest NBFC ecosystem. No other city offers this density of Finance sector employers." },
-          { title: "FMS Delhi — Best ROI in India", description: "FMS Delhi (₹2.43L total fees, ₹32 LPA avg placement) delivers the best return on investment among all MBA Finance programmes in India. Finance specialization at FMS regularly places students at ₹25–45 LPA in IB and consulting roles." },
+          { title: "FMS Delhi — Best ROI in India", description: "FMS Delhi (₹2.8L total fees, ₹32 LPA avg placement) delivers the best return on investment among all MBA Finance programmes in India. Finance specialization at FMS regularly places students at ₹25–45 LPA in IB and consulting roles." },
           { title: "IIFT Delhi — Finance + Trade", description: "IIFT Delhi is unique — the only B-school combining Finance with International Business. EXIM banking, trade finance, and global treasury roles are IIFT specialties. Recruiters: Standard Chartered, DBS, Citibank, ICICI international divisions." },
           { title: "CFA/FRM Synergy", description: "Delhi's Finance MBA students routinely pursue CFA Level 1 & 2 alongside their MBA (FMS Delhi has a CFA preparation cell). CFA + MBA Finance from FMS or MDI is the most competitive combination for IB roles at ₹30+ LPA." },
           { title: "Corporate Finance Access", description: "HUL, ITC, Reliance, Tata Steel, and 500+ listed companies have Delhi NCR offices offering CFO-track Finance roles for MBA graduates. Campus placement drives include Corporate Finance, Treasury, and M&A roles alongside IB." },
@@ -113,9 +113,9 @@ export default function MBAFinanceDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and target Finance role (IB vs Corporate Finance vs Consulting) — our counsellors will shortlist the best MBA Finance colleges in Delhi NCR for your profile."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "IIFT Delhi — MBA IB", href: "/iift-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "IIFT Delhi — MBA IB", href: "/colleges/indian-institute-of-foreign-trade-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in Marketing Delhi", href: "/mba-in-marketing-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },

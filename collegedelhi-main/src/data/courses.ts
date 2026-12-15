@@ -279,7 +279,7 @@ Why B.Com (Hons) beats plain B.Com: the Honours track covers advanced accounting
     id: 17, slug: "mba-delhi-master-business-administration",
     name: "MBA", fullName: "Master of Business Administration",
     duration: "2 Years", level: "PG", stream: "Management",
-    description: "MBA from Delhi NCR opens doors to top leadership roles. FMS Delhi (₹2.43L total fees, ₹32 LPA avg) is India's best-value MBA. MDI Gurgaon (₹22.5L, ₹26 LPA avg), IIFT Delhi (₹20L, ₹22 LPA avg), and IMI Delhi (₹22L) complete the elite tier. CAT is the primary entrance exam.",
+    description: "MBA from Delhi NCR opens doors to top leadership roles. FMS Delhi (₹2.8L total fees, ₹32 LPA avg) is India's best-value MBA. MDI Gurgaon (₹26.55L, ₹26 LPA avg), IIFT Delhi (₹20L, ₹22 LPA avg), and IMI Delhi (₹22L) complete the elite tier. CAT is the primary entrance exam.",
     eligibility: "Bachelor's degree with min. 50% marks. CAT/XAT/CMAT/MAT score required.",
     entranceExams: ["CAT", "XAT", "CMAT", "MAT", "IIFT Exam", "IPU CET MBA"],
     avgFees: { min: 55000, max: 2300000 },

@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     question: "What is the fee for government colleges in Delhi?",
-    answer: "Government colleges in Delhi follow regulated, low fee structures. AIIMS Delhi's entire MBBS course costs roughly ₹1,628–₹50,000. DU constituent colleges (Miranda House, Hindu College, SRCC) charge government-regulated annual fees, among the lowest in the country for their tier. FMS Delhi's MBA is widely cited as the best ROI MBA in India at roughly ₹2.43L total. Always check the official college or DU admission portal for the current year's exact fee notification.",
+    answer: "Government colleges in Delhi follow regulated, low fee structures. AIIMS Delhi's entire MBBS course costs roughly ₹1,628–₹50,000. DU constituent colleges (Miranda House, Hindu College, SRCC) charge government-regulated annual fees, among the lowest in the country for their tier. FMS Delhi's MBA is widely cited as the best ROI MBA in India at roughly ₹2.8L total. Always check the official college or DU admission portal for the current year's exact fee notification.",
   },
   {
     question: "How to get admission in government colleges in Delhi?",

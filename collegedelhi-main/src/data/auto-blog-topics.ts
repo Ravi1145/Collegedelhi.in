@@ -96,7 +96,7 @@ export const AUTO_BLOG_TOPICS: AutoBlogTopic[] = [
     angle: "How FMS Delhi selects students: CAT cut-offs, shortlisting, WAT/PI weightage and fees",
     category: "MBA",
     stream: "MBA",
-    internalLinks: ["/fms-delhi", "/fms-delhi-vs-iift-delhi"],
+    internalLinks: ["/colleges/faculty-of-management-studies-delhi", "/fms-delhi-vs-iift-delhi"],
   },
   {
     slug: "nirf-ranking-delhi-colleges-explained",
@@ -262,7 +262,7 @@ export const AUTO_BLOG_TOPICS: AutoBlogTopic[] = [
     angle: "Practical guide to group discussion, written ability test and personal interview rounds at Delhi NCR B-schools, with common questions and mistakes",
     category: "MBA",
     stream: "MBA",
-    internalLinks: ["/cat-colleges-delhi", "/fms-delhi", "/counselling"],
+    internalLinks: ["/cat-colleges-delhi", "/colleges/faculty-of-management-studies-delhi", "/counselling"],
   },
   {
     slug: "education-loan-mba-pgdm-delhi",

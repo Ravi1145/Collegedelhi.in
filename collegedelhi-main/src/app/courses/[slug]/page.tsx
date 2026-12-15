@@ -3,6 +3,8 @@ import PageContent from "@/components/seo/PageContent"
 import { collegeHref } from "@/lib/collegeLink"
 import { Metadata } from "next"
 import { pageMeta } from "@/lib/pageMeta"
+import { isThinCourse } from "@/lib/courseDepth"
+import { admissionYear } from "@/lib/text"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { GraduationCap, Clock, IndianRupee, TrendingUp, BookOpen, Users, CheckCircle, Building2, Briefcase, Star, ChevronRight, Award, Target } from "lucide-react"
@@ -63,10 +65,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const titleSubject = subject && course.name ? `${course.name} ${subject}` : course.fullName || course.name
   return pageMeta({
     exact: { title: !!course.meta_title, description: !!course.meta_desc },
-    title: course.meta_title || `${titleSubject} in Delhi 2026 — Fees, Colleges, Scope`,
+    title: course.meta_title || `${titleSubject} in Delhi ${admissionYear()} — Fees, Colleges, Scope`,
     description: course.meta_desc || course.description,
     path: `/courses/${slug}`,
     keywords: course.seo_keywords ?? [],
+    noindex: isThinCourse(course),
   })
 }
 

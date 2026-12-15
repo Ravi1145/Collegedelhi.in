@@ -74,7 +74,7 @@ const latestNews = [
     date: "2026-01-08",
     category: "MBA",
     source: "FMS Delhi",
-    link: "/fms-delhi",
+    link: "/colleges/faculty-of-management-studies-delhi",
     urgent: true,
   },
   {

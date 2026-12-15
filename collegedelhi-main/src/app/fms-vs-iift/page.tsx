@@ -6,7 +6,7 @@ import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 
 export const generateMetadata = staticMetadata({
   title: "FMS Delhi vs IIFT Delhi 2026",
-  description: "FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.43L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus",
+  description: "FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.8L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus",
   path: "/fms-vs-iift",
   keywords: ["FMS vs IIFT","FMS Delhi vs IIFT Delhi 2026","FMS IIFT comparison","FMS Delhi fees vs IIFT","IIFT vs FMS placements","which is better FMS or IIFT for MBA"],
 })
@@ -40,7 +40,7 @@ const compData = [
   },
   {
     "param": "Annual Fees",
-    "a": "~₹61K/semester (₹2.43L for 2 yrs)",
+    "a": "~₹61K/semester (₹2.8L for 2 yrs)",
     "b": "₹15L total"
   },
   {
@@ -83,7 +83,7 @@ const compData = [
 const faqs = [
   {
     "question": "Is FMS Delhi better than IIFT?",
-    "answer": "Yes, overall FMS Delhi is better — ₹32 LPA avg vs ₹24 LPA, and legendary ROI (₹2.43L total fees). But FMS is harder to get into (99+ CAT vs 95+ IIFT). If you want International Business as a specialisation, IIFT is actually the better choice — it's Asia's #1 in International Business and no other Indian MBA college matches its depth in global trade."
+    "answer": "Yes, overall FMS Delhi is better — ₹32 LPA avg vs ₹24 LPA, and legendary ROI (₹2.8L total fees). But FMS is harder to get into (99+ CAT vs 95+ IIFT). If you want International Business as a specialisation, IIFT is actually the better choice — it's Asia's #1 in International Business and no other Indian MBA college matches its depth in global trade."
   },
   {
     "question": "What is the CAT cutoff for FMS and IIFT?",
@@ -122,7 +122,7 @@ export default function CompPage() {
             <span className="text-white">FMS Delhi vs IIFT Delhi</span>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">FMS Delhi vs IIFT Delhi {admissionYear()} — Which is Better?</h1>
-          <p className="text-blue-200 text-base max-w-3xl">FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.43L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus. Honest verdict for MBA aspirants.</p>
+          <p className="text-blue-200 text-base max-w-3xl">FMS Delhi vs IIFT Delhi 2026 MBA comparison: fees (₹2.8L vs ₹18.5L), CAT vs IIFT exam, average placement (₹32 LPA vs ₹24 LPA), specialisations, campus. Honest verdict for MBA aspirants.</p>
         </div>
       </div>
 
@@ -131,7 +131,7 @@ export default function CompPage() {
         {/* Quick Verdict */}
         <div className="bg-green-50 border-l-4 border-green-600 p-4 rounded-r-xl mb-8">
           <p className="text-sm font-bold text-green-900 mb-1">Quick Verdict (2026)</p>
-          <p className="text-sm text-green-800">FMS Delhi wins overall — higher average placement (₹32 LPA vs ₹24 LPA), and India's best ROI (total fees ₹2.4L vs ₹15L at IIFT). However, FMS requires 99+ CAT percentile — the hardest cut in India. IIFT is the right choice if your CAT score is 95–98 percentile, or if you want to specialise in International Business, Forex, and Global Trade (where IIFT is unmatched).</p>
+          <p className="text-sm text-green-800">FMS Delhi wins overall — higher average placement (₹32 LPA vs ₹24 LPA), and India's best ROI (total fees ₹2.8L vs ₹15L at IIFT). However, FMS requires 99+ CAT percentile — the hardest cut in India. IIFT is the right choice if your CAT score is 95–98 percentile, or if you want to specialise in International Business, Forex, and Global Trade (where IIFT is unmatched).</p>
         </div>
 
         {/* Comparison Table */}
@@ -170,7 +170,7 @@ export default function CompPage() {
               </tr>
             </thead>
             <tbody>
-              {([{"cat":"CAT Percentile (General)","a":"99+ percentile","b":"95+ percentile (IIFT exam) or 98+ CAT","edge":"IIFT (more accessible)"},{"cat":"GD-PI Process","a":"Group Discussion + Personal Interview","b":"Group Discussion + Essay + Interview","edge":"Similar"},{"cat":"Work Experience","a":"Preferred but not mandatory","b":"Preferred but not mandatory","edge":"Similar"},{"cat":"Total Fees","a":"₹2.43L (2 years total)","b":"₹15L (2 years total)","edge":"FMS (~6x cheaper)"},{"cat":"ROI (Salary / Fees)","a":"Highest in India","b":"Very good ROI","edge":"FMS (unbeatable ROI)"}] as { cat: string; a: string; b: string; edge: string }[]).map((r, i) => (
+              {([{"cat":"CAT Percentile (General)","a":"99+ percentile","b":"95+ percentile (IIFT exam) or 98+ CAT","edge":"IIFT (more accessible)"},{"cat":"GD-PI Process","a":"Group Discussion + Personal Interview","b":"Group Discussion + Essay + Interview","edge":"Similar"},{"cat":"Work Experience","a":"Preferred but not mandatory","b":"Preferred but not mandatory","edge":"Similar"},{"cat":"Total Fees","a":"₹2.8L (2 years total)","b":"₹15L (2 years total)","edge":"FMS (~6x cheaper)"},{"cat":"ROI (Salary / Fees)","a":"Highest in India","b":"Very good ROI","edge":"FMS (unbeatable ROI)"}] as { cat: string; a: string; b: string; edge: string }[]).map((r, i) => (
                 <tr key={r.cat} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                   <td className="px-4 py-3 font-semibold text-gray-800 text-xs">{r.cat}</td>
                   <td className="px-4 py-3 text-center text-gray-700 text-xs">{r.a}</td>
@@ -211,7 +211,7 @@ export default function CompPage() {
           <div className="bg-blue-50 border border-blue-200 rounded-2xl p-5">
             <h3 className="font-bold text-blue-900 mb-3">Choose FMS Delhi if...</h3>
             <ul className="space-y-2 text-sm text-blue-800">
-              <li className="flex items-start gap-2"><span className="text-green-600 font-bold mt-0.5">+</span> Your CAT percentile is 99+ and you want India's best MBA ROI (₹2.43L fees, ₹32 LPA avg)</li>
+              <li className="flex items-start gap-2"><span className="text-green-600 font-bold mt-0.5">+</span> Your CAT percentile is 99+ and you want India's best MBA ROI (₹2.8L fees, ₹32 LPA avg)</li>
               <li className="flex items-start gap-2"><span className="text-green-600 font-bold mt-0.5">+</span> You want general management — consulting, BFSI, FMCG, strategy roles</li>
               <li className="flex items-start gap-2"><span className="text-green-600 font-bold mt-0.5">+</span> You want the McKinsey / BCG / Bain consulting track — FMS is heavily targeted by top firms</li>
               <li className="flex items-start gap-2"><span className="text-green-600 font-bold mt-0.5">+</span> You want DU brand + central university credibility</li>
@@ -245,7 +245,7 @@ export default function CompPage() {
         {/* Related Links */}
         <h2 className="text-lg font-bold text-gray-900 mb-3">More Comparisons &amp; Guides</h2>
         <div className="flex flex-wrap gap-2 mb-8">
-          {([{"label":"FMS Delhi vs MDI Gurgaon","href":"/fms-delhi-vs-mdi-gurgaon"},{"label":"FMS Delhi vs IIFT — Full Analysis","href":"/fms-delhi-vs-iift-delhi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"CAT Score vs College Predictor","href":"/predictor"},{"label":"FMS Admission 2026","href":"/fms-delhi"},{"label":"IIFT Delhi Admission 2026","href":"/iift-delhi"}] as { label: string; href: string }[]).map(l => (
+          {([{"label":"FMS Delhi vs MDI Gurgaon","href":"/fms-delhi-vs-mdi-gurgaon"},{"label":"FMS Delhi vs IIFT — Full Analysis","href":"/fms-delhi-vs-iift-delhi"},{"label":"MBA Colleges Delhi 2026","href":"/mba-colleges-delhi"},{"label":"CAT Score vs College Predictor","href":"/predictor"},{"label":"FMS Admission 2026","href":"/colleges/faculty-of-management-studies-delhi"},{"label":"IIFT Delhi Admission 2026","href":"/colleges/indian-institute-of-foreign-trade-delhi"}] as { label: string; href: string }[]).map(l => (
             <Link key={l.href} href={l.href} className="text-xs bg-gray-100 hover:bg-red-50 hover:text-red-700 text-gray-700 px-3 py-1.5 rounded-full border border-gray-200 transition-colors">
               {l.label}
             </Link>

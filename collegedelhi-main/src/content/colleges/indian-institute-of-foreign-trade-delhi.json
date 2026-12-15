@@ -1,0 +1,168 @@
+{
+  "lastChecked": "2026-12-15",
+  "author": "CollegeDelhi Editorial Team",
+  "about": "The Indian Institute of Foreign Trade (IIFT) is a deemed-to-be university and an autonomous institute under the Ministry of Commerce and Industry, Government of India. Its main campus is in Delhi, with further campuses in Kolkata, Kakinada (Andhra Pradesh) and GIFT City (Gujarat). IIFT is best known for its two-year MBA in International Business, which focuses on trade, export-import management, international marketing and finance alongside core management subjects. It also offers a two-year MBA in Business Analytics at the Delhi campus, an MA in Economics (trade and finance), a five-year Integrated Programme in Management at Kakinada, executive programmes and short certificate courses. IIFT admits MBA students through CAT, followed by a group discussion and personal interview; for the 2027-29 batch it uses CAT 2026. IIFT Delhi is ranked 17th in the NIRF 2025 Management ranking.",
+  "summary": "IIFT is a government-run deemed university under the Ministry of Commerce, ranked 17th in NIRF 2025 Management. Its MBA (International Business) 2027-29 has 720 seats across four campuses (240 in Delhi), admits through CAT 2026, and its 2023-25 batch reported an average CTC of ₹31.30 lakh and a highest CTC of ₹1.23 crore (IIFT final placement highlights).",
+  "sections": [
+    {
+      "heading": "How do I get admission to the IIFT MBA in 2027?",
+      "answer": "IIFT selects students for its MBA (International Business) and MBA (Business Analytics) 2027-29 on the basis of CAT 2026. You apply separately on the IIFT website; the last date for the 2027-29 application was 25 November 2026, and CAT 2026 was held on 29 November 2026. Shortlisted candidates then attend a group discussion and personal interview.",
+      "steps": [
+        "Register for CAT 2026 and take the exam.",
+        "Fill in the IIFT MBA 2027-29 application on iift.ac.in, upload documents and pay the application fee before the deadline.",
+        "IIFT shortlists candidates on CAT score and percentile (with sectional cut-offs), academics, work experience and gender diversity.",
+        "Shortlisted candidates attend the group discussion (GD) and personal interview (PI).",
+        "The final merit list combines CAT, GD, PI, academic consistency, work experience and gender diversity."
+      ]
+    },
+    {
+      "heading": "What is the eligibility for the IIFT MBA (International Business)?",
+      "answer": "You need a recognised bachelor's degree of at least three years in any discipline with at least 50% marks (45% for SC, ST and PwD candidates). CA, CS, CMA and FIAI qualifications with 50% marks also qualify. Final-year students can apply if they submit proof by 31 October 2027. There is no age limit.",
+      "paragraphs": [
+        "The MBA in Business Analytics has an extra condition: you need either mathematics or statistics as a subject in graduation, a BTech/BE degree, or mathematics (not applied mathematics) in Class 12, along with at least 50% marks or 5.0 CGPA out of 10 in your degree."
+      ]
+    },
+    {
+      "heading": "How many seats does the IIFT MBA have?",
+      "answer": "The MBA (International Business) 2027-29 has 720 seats: 240 in Delhi, 240 in Kolkata, 120 in Kakinada and 120 at GIFT City. The MBA (Business Analytics) is offered only at the Delhi campus. Seats are reserved as per Government of India norms.",
+      "table": {
+        "caption": "IIFT MBA (International Business) seats, 2027-29 (from IIFT's admission page)",
+        "head": ["Campus", "Seats"],
+        "rows": [
+          ["Delhi", "240"],
+          ["Kolkata", "240"],
+          ["Kakinada", "120"],
+          ["GIFT City", "120"],
+          ["Total", "720"]
+        ]
+      }
+    },
+    {
+      "heading": "What is the IIFT selection process and weightage?",
+      "answer": "In Stage 1 (shortlisting), the CAT score is scaled to 75 marks, with 5 marks each for Class X, Class XII, graduation, work experience and gender diversity. In Stage 2 (final selection), CAT counts for 40, group discussion 20, personal interview 20, academic consistency 10, work experience 5 and gender diversity 5, out of 100.",
+      "table": {
+        "caption": "IIFT MBA (IB) and MBA (BA) 2027-29 selection criteria (IIFT official document)",
+        "head": ["Parameter", "Stage 1 (shortlisting)", "Stage 2 (final)"],
+        "rows": [
+          ["CAT 2026 score", "75 (your CAT score ÷ maximum CAT score × 75)", "40"],
+          ["Class X marks", "5", "–"],
+          ["Class XII marks", "5", "–"],
+          ["Graduation marks", "5", "–"],
+          ["Academic consistency (average of X, XII and graduation ratings)", "–", "10"],
+          ["Work experience", "5", "5"],
+          ["Gender diversity (male = 0, other genders = 5)", "5", "5"],
+          ["Group discussion", "–", "20"],
+          ["Personal interview", "–", "20"],
+          ["Total", "100", "100"]
+        ]
+      }
+    },
+    {
+      "heading": "How are academics and work experience scored at IIFT?",
+      "answer": "IIFT gives a rating score from 1 to 10 for each of Class X, Class XII and graduation, based on your percentage band. Work experience scores highest at 24 to 30 months and drops to zero above 36 months or below 12 months, so very long experience does not help at IIFT.",
+      "table": {
+        "caption": "IIFT rating scores (Appendix I of the 2027-29 selection criteria)",
+        "head": ["Marks band", "Rating", "Work experience (as on 30 Sept 2026)", "Rating"],
+        "rows": [
+          ["Above 50% up to 55%", "1", "Less than 12 months", "0"],
+          ["Above 55% up to 60%", "2", "12 to 18 months", "2"],
+          ["Above 60% up to 70%", "3", "Above 18 up to 24 months", "3.5"],
+          ["Above 70% up to 80%", "5", "Above 24 up to 30 months", "5"],
+          ["Above 80% up to 90%", "8", "Above 30 up to 36 months", "3"],
+          ["Above 90%", "10", "More than 36 months", "0"]
+        ]
+      },
+      "paragraphs": [
+        "In Stage 2, the work-experience score is the rating from this table multiplied by a panel score (0 to 10) given by the interview panel, then divided by 10. Final-year students are rated on the marks up to their last completed year or semester."
+      ]
+    },
+    {
+      "heading": "What is the IIFT application fee?",
+      "answer": "For the MBA (International Business), the application fee is ₹3,000 for General, OBC-NCL and EWS candidates and ₹1,500 for SC, ST, PwD and transgender candidates. For the MBA (Business Analytics) it is ₹2,000 and ₹1,000 respectively. The fee is not refunded.",
+      "table": {
+        "caption": "IIFT MBA 2027-29 application fee",
+        "head": ["Category", "MBA (IB)", "MBA (BA)"],
+        "rows": [
+          ["General / OBC-NCL / EWS", "₹3,000", "₹2,000"],
+          ["SC / ST / PwD / Transgender", "₹1,500", "₹1,000"]
+        ]
+      }
+    },
+    {
+      "heading": "What is the IIFT MBA fee?",
+      "answer": "IIFT does not state the MBA tuition fee on its public admission page; the fee is given in the MBA 2027 brochure, which IIFT sends after a sign-up on its website. We have not listed a figure here because we could not confirm it from an official public source.",
+      "paragraphs": [
+        "When you compare IIFT with other Delhi NCR B-schools, ask the admissions office (mba_admission@iift.edu, 011-39147213) for the full two-year fee, including hostel and other charges, and check the scholarship rules IIFT publishes on its site."
+      ]
+    },
+    {
+      "heading": "How good are IIFT placements?",
+      "answer": "For the MBA (IB) batch of 2023-25, the latest final placement figures published by IIFT, the average CTC was ₹31.30 lakh, the top 25% averaged ₹49.60 lakh and the highest CTC was ₹1.23 crore. 135 recruiters took part, up from 120 the previous year.",
+      "table": {
+        "caption": "IIFT MBA (IB) final placements: three-year trend (IIFT final placement highlights 2025)",
+        "head": ["Batch", "Average CTC", "Top 25% average", "Highest CTC", "Recruiters"],
+        "rows": [
+          ["2021-23", "₹29.10 lakh", "₹46.50 lakh", "₹85.40 lakh", "108"],
+          ["2022-24", "₹27.30 lakh", "₹40.60 lakh", "₹85.40 lakh", "120"],
+          ["2023-25", "₹31.30 lakh", "₹49.60 lakh", "₹1.23 crore", "135"]
+        ]
+      },
+      "paragraphs": [
+        "IIFT reports a 15% rise in average CTC, a 22% rise in the top-25% average and a 44% rise in the highest CTC for the 2023-25 batch over 2022-24. The first MBA (Business Analytics) batch (2023-25) had 25 recruiters.",
+        "IIFT has not yet published the 2024-26 final placement report on its industry-connect page. We will update this page when it does."
+      ]
+    },
+    {
+      "heading": "What is the NIRF rank of IIFT?",
+      "answer": "IIFT is ranked 17th in the NIRF 2025 Management ranking, with a score of 62.93. It was ranked 15th in 2024 with a score of 62.36. In NIRF 2025, IIFT ranks third among Delhi NCR management institutes, after IIT Delhi (4th) and MDI Gurugram (9th).",
+      "table": {
+        "caption": "NIRF Management rank of IIFT (nirfindia.org)",
+        "head": ["Year", "Rank", "Score"],
+        "rows": [
+          ["2025", "17", "62.93"],
+          ["2024", "15", "62.36"]
+        ]
+      }
+    },
+    {
+      "heading": "Which campus of IIFT should I choose?",
+      "answer": "All four campuses run the same MBA (International Business) programme and the same admission process. Delhi is the oldest and largest campus and the only one with the MBA in Business Analytics. Kolkata has the same number of IB seats as Delhi; Kakinada and GIFT City have 120 seats each.",
+      "paragraphs": [
+        "Placement reports from IIFT cover the MBA (IB) batch as a whole, so check with the placement office whether outcomes differ by campus before ranking your campus preferences."
+      ]
+    },
+    {
+      "heading": "Is IIFT a government institute?",
+      "answer": "Yes. IIFT is an autonomous institute under the Ministry of Commerce and Industry, Government of India, and is a deemed-to-be university. Its MBA is a university degree, not a PGDM, and seats are reserved as per Government of India norms.",
+      "paragraphs": []
+    }
+  ],
+  "faqs": [
+    { "q": "Does IIFT take admission through CAT?", "a": "Yes. IIFT uses CAT 2026 scores to shortlist and select candidates for its MBA (IB) and MBA (BA) 2027-29 programmes." },
+    { "q": "How many MBA seats does IIFT Delhi have?", "a": "240 MBA (International Business) seats at the Delhi campus, out of 720 across Delhi, Kolkata, Kakinada and GIFT City." },
+    { "q": "What is the IIFT average package?", "a": "₹31.30 lakh for the MBA (IB) batch of 2023-25, according to IIFT's final placement highlights." },
+    { "q": "What is the IIFT highest package?", "a": "₹1.23 crore for the 2023-25 batch." },
+    { "q": "What is the minimum percentage for IIFT?", "a": "50% in a three-year bachelor's degree; 45% for SC, ST and PwD candidates." },
+    { "q": "Is there an age limit for the IIFT MBA?", "a": "No. IIFT states there is no age limit." },
+    { "q": "What is the IIFT application fee?", "a": "₹3,000 for MBA (IB) and ₹2,000 for MBA (BA) for General, OBC-NCL and EWS candidates; half that for SC, ST, PwD and transgender candidates." },
+    { "q": "How much weight does CAT carry at IIFT?", "a": "75 out of 100 at shortlisting and 40 out of 100 in final selection." },
+    { "q": "Does work experience help at IIFT?", "a": "Up to a point. The work-experience rating is highest for 24 to 30 months and is zero for less than 12 months or more than 36 months." },
+    { "q": "What is the NIRF rank of IIFT?", "a": "17th in NIRF 2025 Management." },
+    { "q": "Is IIFT MBA an MBA or PGDM?", "a": "An MBA degree. IIFT is a deemed-to-be university." },
+    { "q": "Who do I contact for IIFT MBA admission queries?", "a": "IIFT lists 011-39147213 and mba_admission@iift.edu for admission queries." }
+  ],
+  "sources": [
+    { "label": "IIFT: MBA (IB) & MBA (BA) 2027-29 admissions page", "url": "https://www.iift.ac.in/admission-2027" },
+    { "label": "IIFT: Selection criteria for MBA (IB) and MBA (BA) 2027-29", "url": "https://www.iift.ac.in/uploads/manage-files/2026/12/selection_criteria_mba_2027-29-final.pdf" },
+    { "label": "IIFT: Final placement highlights 2025 (MBA batch 2023-25)", "url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf" },
+    { "label": "IIFT: Admissions FAQs", "url": "https://www.iift.ac.in/admissions" },
+    { "label": "NIRF 2025: Management ranking", "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html" },
+    { "label": "NIRF 2024: Management ranking", "url": "https://www.nirfindia.org/Rankings/2024/ManagementRanking.html" }
+  ],
+  "related": [
+    { "label": "FMS Delhi vs IIFT Delhi", "href": "/fms-delhi-vs-iift-delhi" },
+    { "label": "CAT colleges in Delhi", "href": "/cat-colleges-delhi" },
+    { "label": "Government MBA colleges in Delhi", "href": "/government-mba-colleges-delhi" },
+    { "label": "MBA colleges in Delhi", "href": "/mba-colleges-delhi" }
+  ]
+}

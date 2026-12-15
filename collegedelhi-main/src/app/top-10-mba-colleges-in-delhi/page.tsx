@@ -15,7 +15,7 @@ export const revalidate = 300
 export const generateMetadata = staticMetadata({
   title: "Top 10 MBA colleges in Delhi 2026",
   description:
-    "Top 10 MBA colleges in Delhi 2026: FMS Delhi (₹32 LPA avg, ₹2.43L fees), MDI Gurgaon (₹26 LPA), IIFT Delhi (₹22 LPA), IMI Delhi (₹17 LPA)",
+    "Top 10 MBA colleges in Delhi 2026: FMS Delhi (₹32 LPA avg, ₹2.8L fees), MDI Gurgaon (₹26 LPA), IIFT Delhi (₹22 LPA), IMI Delhi (₹17 LPA)",
   path: "/mba-colleges-delhi",
   keywords: [
     "top 10 mba colleges in Delhi",
@@ -32,13 +32,13 @@ const colleges = [
     type: "Central University",
     nirf: null,
     naac: "A++",
-    fees: "₹2.43L (2yr total)",
+    fees: "₹2.8L (2yr total)",
     avgPackage: "₹32 LPA",
     highestPackage: "₹75 LPA",
     placement: "100%",
     exam: "CAT",
     slug: "fms-delhi",
-    highlight: "India's Best MBA Value | ₹2.43L Fees",
+    highlight: "India's Best MBA Value | ₹2.8L Fees",
     location: "DU North Campus, Delhi",
   },
   {
@@ -47,7 +47,7 @@ const colleges = [
     type: "Autonomous Institute",
     nirf: 9,
     naac: "A+",
-    fees: "₹22.5L (2yr total)",
+    fees: "₹26.55L (2yr total)",
     avgPackage: "₹26 LPA",
     highestPackage: "₹73 LPA",
     placement: "100%",
@@ -190,13 +190,13 @@ const topFiveDetails = [
     naac: "A++",
     type: "Central University",
     stats: [
-      { label: "Total Fees (2yr)", value: "₹2.43L" },
+      { label: "Total Fees (2yr)", value: "₹2.8L" },
       { label: "Avg Placement", value: "₹32 LPA" },
       { label: "Highest Package", value: "₹75 LPA" },
       { label: "CAT Cutoff", value: "98+ percentile" },
     ],
     description:
-      "FMS Delhi (Faculty of Management Studies) is ranked #5 in India by NIRF Management and is India's best MBA value with just ₹2.43L total fees and ₹32 LPA average placement. It is a department of Delhi University — not a private or Symbiosis college. With 100% placement, top recruiters include McKinsey, BCG, Bain, Goldman Sachs, P&G, Hindustan Unilever, and Amazon. Admission is through CAT (98+ percentile) followed by Personal Interview and Written Ability Test.",
+      "FMS Delhi (Faculty of Management Studies) is ranked #5 in India by NIRF Management and is India's best MBA value with just ₹2.8L total fees and ₹32 LPA average placement. It is a department of Delhi University — not a private or Symbiosis college. With 100% placement, top recruiters include McKinsey, BCG, Bain, Goldman Sachs, P&G, Hindustan Unilever, and Amazon. Admission is through CAT (98+ percentile) followed by Personal Interview and Written Ability Test.",
     courses: ["MBA (2-year Full Time)", "MBA Finance", "MBA Marketing", "MBA HR", "MBA Operations"],
   },
   {
@@ -210,7 +210,7 @@ const topFiveDetails = [
     naac: "A+",
     type: "Autonomous Institute",
     stats: [
-      { label: "Total Fees (2yr)", value: "₹22.5L" },
+      { label: "Total Fees (2yr)", value: "₹26.55L" },
       { label: "Avg Placement", value: "₹26 LPA" },
       { label: "Highest Package", value: "₹73 LPA" },
       { label: "CAT Cutoff", value: "97+ percentile" },
@@ -285,7 +285,7 @@ const faqs = [
   {
     question: "Which is the No. 1 MBA college in Delhi?",
     answer:
-      "FMS Delhi (Faculty of Management Studies, Delhi University) is the No. 1 MBA college in Delhi with NAAC A++, 100% placement record, and ₹32 LPA average package. Fees are just ₹2.43L for the full 2-year programme. Admission is through CAT (98+ percentile) followed by Written Ability Test and Personal Interview.",
+      "FMS Delhi (Faculty of Management Studies, Delhi University) is the No. 1 MBA college in Delhi with NAAC A++, 100% placement record, and ₹32 LPA average package. Fees are just ₹2.8L for the full 2-year programme. Admission is through CAT (98+ percentile) followed by Written Ability Test and Personal Interview.",
   },
   {
     question: "What is the CAT cutoff for FMS Delhi and MDI Gurgaon in 2026?",
@@ -295,7 +295,7 @@ const faqs = [
   {
     question: "What is the total MBA fee at top Delhi colleges?",
     answer:
-      "FMS Delhi charges just ₹2.43L for the full 2-year MBA — India's most affordable top MBA. MDI Gurgaon: ₹22.5L (2yr). IIFT Delhi: ₹20L (2yr). IMI Delhi: ₹22L (2yr). FORE School Delhi: ₹16.5L (2yr). BIMTECH: ₹9.2L (2yr). DSM DTU (government): ₹2.5L (2yr). Government options offer exceptional value for CAT scorers.",
+      "FMS Delhi charges just ₹2.8L for the full 2-year MBA — India's most affordable top MBA. MDI Gurgaon: ₹26.55L (2yr). IIFT Delhi: ₹20L (2yr). IMI Delhi: ₹22L (2yr). FORE School Delhi: ₹16.5L (2yr). BIMTECH: ₹9.2L (2yr). DSM DTU (government): ₹2.5L (2yr). Government options offer exceptional value for CAT scorers.",
   },
   {
     question: "Is CAT score accepted at Delhi MBA colleges?",
@@ -315,7 +315,7 @@ const faqs = [
   {
     question: "Is FMS Delhi worth it despite the very high CAT cutoff?",
     answer:
-      "Absolutely. FMS Delhi (Faculty of Management Studies, DU) charges only ₹2.43L total for the 2-year MBA and delivers ₹32 LPA average placement — India's best MBA ROI by far. With alumni at McKinsey, Goldman Sachs, and global MNCs, the 98+ CAT percentile requirement is justified. Students typically recover the entire investment within the first month of working.",
+      "Absolutely. FMS Delhi (Faculty of Management Studies, DU) charges only ₹2.8L total for the 2-year MBA and delivers ₹32 LPA average placement — India's best MBA ROI by far. With alumni at McKinsey, Goldman Sachs, and global MNCs, the 98+ CAT percentile requirement is justified. Students typically recover the entire investment within the first month of working.",
   },
 ]
 
@@ -380,7 +380,7 @@ export default function Top10MBACollegesDELHIPage() {
             <div className="bg-white/10 border border-white/20 rounded-2xl p-5 max-w-3xl">
               <p className="text-green-300 text-xs font-bold uppercase tracking-wider mb-2">Quick Answer</p>
               <p className="text-white text-sm leading-relaxed">
-                <strong>FMS Delhi</strong> is Delhi&apos;s best MBA college with ₹32 LPA avg, 100% placement, and only ₹2.43L fees. Top 5: <strong>MDI Gurgaon</strong> (₹26 LPA avg), <strong>IIFT Delhi</strong> (₹22 LPA, intl business), <strong>IMI Delhi</strong> (₹17 LPA), <strong>FORE School Delhi</strong> (₹12 LPA). All Delhi MBA colleges use <strong>CAT</strong> — not SNAP.
+                <strong>FMS Delhi</strong> is Delhi&apos;s best MBA college with ₹32 LPA avg, 100% placement, and only ₹2.8L fees. Top 5: <strong>MDI Gurgaon</strong> (₹26 LPA avg), <strong>IIFT Delhi</strong> (₹22 LPA, intl business), <strong>IMI Delhi</strong> (₹17 LPA), <strong>FORE School Delhi</strong> (₹12 LPA). All Delhi MBA colleges use <strong>CAT</strong> — not SNAP.
               </p>
             </div>
           </div>

@@ -3,6 +3,7 @@ import { Metadata } from "next"
 import { generateBreadcrumbSchema } from "@/lib/seo"
 import { SITE_URL } from "@/lib/site"
 import { getAllBlogs } from "@/lib/db"
+import { guideWords, listGuides } from "@/lib/editorial"
 import BlogListing, { SLUG_TO_CATEGORY, CATEGORY_CONFIG } from "@/components/blog/BlogListing"
 
 export const revalidate = 300
@@ -70,6 +71,14 @@ export default async function BlogPage({
     posts = (result.blogs as any[]).filter(isValidPost)
     total = result.total
   } catch {}
+  // Posts written as repo guides (src/content/blog) that are not in the database yet
+  const known = new Set(posts.map((p) => p.slug))
+  const filePosts = (await listGuides("blog")).filter(({ slug }) => !known.has(slug)).map(({ slug, guide }) => ({
+    slug, title: guide.title ?? slug, excerpt: guide.description ?? guide.summary ?? "", author: guide.author ?? "CollegeDelhi Editorial Team",
+    published_at: guide.publishedAt ?? guide.lastChecked, category: guide.category ?? "General", read_time: `${Math.max(1, Math.round(guideWords(guide) / 200))} min read`, tags: [],
+  }))
+  posts = [...filePosts, ...posts].sort((a, b) => Date.parse(b.published_at ?? 0) - Date.parse(a.published_at ?? 0))
+  total += filePosts.length
 
   const breadcrumb = generateBreadcrumbSchema([
     { name: "Home", url: BASE_URL },

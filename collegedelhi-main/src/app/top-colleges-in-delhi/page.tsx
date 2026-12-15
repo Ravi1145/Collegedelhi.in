@@ -67,7 +67,7 @@ const topColleges = [
     type: "Central University (DU)",
     nirf: null,
     naac: "A+",
-    fees: "₹2.43L total (2-yr MBA)",
+    fees: "₹2.8L total (2-yr MBA)",
     placement: "₹32 LPA avg | ₹75 LPA highest",
     exam: "CAT 2025 (98+ %ile)",
     slug: "fms-delhi",
@@ -132,7 +132,7 @@ const topColleges = [
     type: "Autonomous",
     nirf: 9,
     naac: "A+",
-    fees: "₹22.5L total (PGPM)",
+    fees: "₹26.55L total (PGPM)",
     placement: "₹26 LPA avg | ₹73 LPA highest",
     exam: "CAT 2025 (97+ %ile)",
     slug: "mdi-gurgaon-management-development-institute",
@@ -246,7 +246,7 @@ const faqs = [
   {
     question: "Which is the top college in Delhi in 2026?",
     answer:
-      "The top college in Delhi in 2026 depends on the stream. Overall: IIT Delhi is #2 in India for Engineering (NIRF 2025). AIIMS Delhi is India's #1 Medical College. FMS Delhi is India's best MBA value (₹2.43L fees, ₹32 LPA avg placement). Miranda House is NIRF #1 among all autonomous colleges. SRCC is India's #1 Commerce college. NLU Delhi is India's #1 Law college.",
+      "The top college in Delhi in 2026 depends on the stream. Overall: IIT Delhi is #2 in India for Engineering (NIRF 2025). AIIMS Delhi is India's #1 Medical College. FMS Delhi is India's best MBA value (₹2.8L fees, ₹32 LPA avg placement). Miranda House is NIRF #1 among all autonomous colleges. SRCC is India's #1 Commerce college. NLU Delhi is India's #1 Law college.",
   },
   {
     question: "What are the top 10 colleges in Delhi 2026 across all streams?",
@@ -261,7 +261,7 @@ const faqs = [
   {
     question: "What is the fee range for top colleges in Delhi?",
     answer:
-      "Fees at top Delhi colleges 2026: AIIMS Delhi MBBS: ₹1,628/year (cheapest top college). Miranda House / SRCC DU: ₹20K–30K/year. FMS Delhi MBA: ₹2.43L total (2 years). DTU/NSUT Engineering: ₹1.5L–2L/year. IIT Delhi BTech: ₹2.24L/year. MDI Gurgaon MBA: ₹22.5L total. Government and central university colleges are significantly cheaper than private alternatives while offering superior outcomes.",
+      "Fees at top Delhi colleges 2026: AIIMS Delhi MBBS: ₹1,628/year (cheapest top college). Miranda House / SRCC DU: ₹20K–30K/year. FMS Delhi MBA: ₹2.8L total (2 years). DTU/NSUT Engineering: ₹1.5L–2L/year. IIT Delhi BTech: ₹2.24L/year. MDI Gurgaon MBA: ₹26.55L total. Government and central university colleges are significantly cheaper than private alternatives while offering superior outcomes.",
   },
   {
     question: "How to get admission in top colleges in Delhi?",
@@ -345,7 +345,7 @@ export default function TopCollegesInDelhiPage() {
             <p className="text-green-900 text-sm leading-relaxed">
               <strong>Engineering:</strong> IIT Delhi (NIRF #2, ₹28 LPA avg). &nbsp;
               <strong>Medical:</strong> AIIMS Delhi (NIRF #1, ₹1,628/yr fees). &nbsp;
-              <strong>MBA:</strong> FMS Delhi (₹32 LPA avg, ₹2.43L fees). &nbsp;
+              <strong>MBA:</strong> FMS Delhi (₹32 LPA avg, ₹2.8L fees). &nbsp;
               <strong>Arts/Science:</strong> Miranda House DU (NIRF #1 college). &nbsp;
               <strong>Commerce:</strong> SRCC DU (NIRF #3 college). &nbsp;
               <strong>Law:</strong> NLU Delhi (NIRF #1 law). &nbsp;
@@ -484,11 +484,11 @@ export default function TopCollegesInDelhiPage() {
                 badge: "bg-green-600",
                 items: [
                   "Avg MBA placement: ₹32 LPA",
-                  "Total fees: ₹2.43L",
+                  "Total fees: ₹2.8L",
                   "Recruiters: McKinsey, BCG, Goldman Sachs",
                   "Exam: CAT 2025 (98+ %ile)",
                 ],
-                href: "/fms-delhi",
+                href: "/colleges/faculty-of-management-studies-delhi",
               },
             ].map(({ title, subtitle, color, badge, items, href }) => (
               <div key={title} className={`border-2 ${color} rounded-2xl p-5`}>

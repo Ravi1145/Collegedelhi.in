@@ -7,7 +7,7 @@ import { SITE_URL } from "@/lib/site"
 
 export const generateMetadata = staticMetadata({
   title: "Best MBA Colleges in Delhi 2026 | Top Rankings",
-  description: "Best MBA colleges in Delhi 2026: FMS Delhi (₹32 LPA), MDI Gurgaon, IMT Ghaziabad. Compare CAT cutoffs, fees ₹2.4L–₹22L, placements.",
+  description: "Best MBA colleges in Delhi 2026: FMS Delhi (₹32 LPA), MDI Gurgaon, IMT Ghaziabad. Compare CAT cutoffs, fees ₹2.8L–₹22L, placements.",
   path: "/mba-colleges-delhi",
   keywords: ["best mba colleges Delhi", "top mba colleges in Delhi 2026", "ranked mba colleges Delhi", "mba programs Delhi"],
 })
@@ -15,8 +15,8 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi (Faculty of Management Studies, DU)", location: "DU North Campus, Delhi", naac: "A++", fees: "₹2.43L (2yr total)", placement: "₹32 LPA avg", slug: "fms-delhi" },
-  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon", naac: "A+", fees: "₹22.5L (2yr total)", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "FMS Delhi (Faculty of Management Studies, DU)", location: "DU North Campus, Delhi", naac: "A++", fees: "₹2.8L (2yr total)", placement: "₹32 LPA avg", slug: "fms-delhi" },
+  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon", naac: "A+", fees: "₹26.55L (2yr total)", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "IMT Ghaziabad (Institute of Management Technology)", location: "Ghaziabad NCR", naac: "A+", fees: "₹16L (2yr total)", placement: "₹14.5 LPA avg", slug: "imt-ghaziabad" },
   { name: "IMI Delhi (International Management Institute)", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L (2yr total)", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "FORE School of Management Delhi", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹16.5L (2yr total)", placement: "₹12 LPA avg", slug: "fore-school-management-delhi" },
@@ -26,9 +26,9 @@ const colleges = [
 ]
 
 const faqs = [
-  { q: "Which is the best MBA college in Delhi?", a: "FMS Delhi (Faculty of Management Studies, Delhi University) is the best MBA college in Delhi — India's #1 MBA value with ₹2.43L total fees and ₹32 LPA average placement. MDI Gurgaon ranks #2 with ₹24 LPA average. IMT Ghaziabad (₹14.5 LPA) is a strong NCR option." },
+  { q: "Which is the best MBA college in Delhi?", a: "FMS Delhi (Faculty of Management Studies, Delhi University) is the best MBA college in Delhi — India's #1 MBA value with ₹2.8L total fees and ₹32 LPA average placement. MDI Gurgaon ranks #2 with ₹24 LPA average. IMT Ghaziabad (₹14.5 LPA) is a strong NCR option." },
   { q: "What is the CAT cutoff for top MBA colleges in Delhi?", a: "FMS Delhi: 98+ CAT percentile. MDI Gurgaon: 97+ percentile. IMI Delhi: 85+ percentile. FORE School: 80+ percentile. BIMTECH: 75+ percentile. IMT Ghaziabad: 75+ percentile. DSM DTU: 70+ percentile. LBSIM: 70+ percentile." },
-  { q: "What is the fee for MBA in Delhi?", a: "MBA fees in Delhi 2026: FMS Delhi ₹2.43L total (government), DSM DTU ₹2.5L total (government), LBSIM ₹12.5L, FORE School ₹16.5L, BIMTECH ₹9.2L, IMI Delhi ₹22L, IMT Ghaziabad ₹16L, MDI Gurgaon ₹22.5L. Government college FMS Delhi offers India's best MBA ROI." },
+  { q: "What is the fee for MBA in Delhi?", a: "MBA fees in Delhi 2026: FMS Delhi ₹2.8L total (government), DSM DTU ₹2.5L total (government), LBSIM ₹12.5L, FORE School ₹16.5L, BIMTECH ₹9.2L, IMI Delhi ₹22L, IMT Ghaziabad ₹16L, MDI Gurgaon ₹26.55L. Government college FMS Delhi offers India's best MBA ROI." },
   { q: "What is the average placement package from MBA colleges in Delhi?", a: "FMS Delhi: ₹32 LPA avg, ₹75 LPA highest. MDI Gurgaon: ₹26 LPA avg. IMI Delhi: ₹17 LPA avg. IMT Ghaziabad: ₹14.5 LPA avg. FORE School: ₹12 LPA avg. BIMTECH: ₹9.2 LPA avg. DSM DTU: ₹8.5 LPA avg. Consulting and BFSI roles command highest packages." },
   { q: "Is Delhi a good city for MBA?", a: "Yes. Delhi NCR has India's top MBA value (FMS Delhi), second-best private MBA (MDI Gurgaon), international trade specialist (IIFT Delhi), and 20+ other quality programs. Combined with Delhi's corporate ecosystem (Gurgaon tech hub, Delhi BFSI, Noida IT), it offers unmatched industry exposure." },
 ]
@@ -69,7 +69,7 @@ export default function BestMbaCollegesDELHIPage() {
         ]}
         introHeading="Best MBA colleges in Delhi: Complete Rankings 2026"
         introParagraphs={[
-          "Delhi NCR is India's premier MBA education destination, home to FMS Delhi (India's best MBA value at ₹2.43L fees with ₹32 LPA placements), MDI Gurgaon (India's top 10 private B-school), IIFT Delhi (best international business MBA), and 20+ other quality programs. The region's corporate hub status — Gurgaon tech corridor, Delhi BFSI sector, Noida IT hub — provides unmatched industry exposure for MBA students.",
+          "Delhi NCR is India's premier MBA education destination, home to FMS Delhi (India's best MBA value at ₹2.8L fees with ₹32 LPA placements), MDI Gurgaon (India's top 10 private B-school), IIFT Delhi (best international business MBA), and 20+ other quality programs. The region's corporate hub status — Gurgaon tech corridor, Delhi BFSI sector, Noida IT hub — provides unmatched industry exposure for MBA students.",
           "The best MBA colleges in Delhi are ranked on NIRF ranking, CAT cutoff percentile, total program fees, average and median placement packages, employer quality (McKinsey, BCG, Goldman Sachs vs. regional companies), NAAC grade, batch size, alumni network, and specialization depth. This guide provides transparent data on all parameters to help you make an informed decision.",
           "For 2026 MBA admissions in Delhi, the primary entrance exams are CAT (November 2025 — for FMS Delhi, MDI Gurgaon, IIFT, IMI Delhi, FORE, BIMTECH), IPU CET (March 2026 — for IP University affiliated colleges), XAT (January 2026 — accepted at many Delhi colleges), and CMAT/MAT (for budget options). GMAT is accepted for NRI/international applicants.",
         ]}
@@ -77,7 +77,7 @@ export default function BestMbaCollegesDELHIPage() {
         whyHeading="Why Pursue MBA from Delhi?"
         whyPoints={[
           { title: "India's Corporate Hub", description: "Delhi NCR hosts HQs of Maruti Suzuki, Hero MotoCorp, HCL Technologies, Bharti Airtel, and regional offices of Goldman Sachs, JP Morgan, BCG, and McKinsey — giving MBA graduates direct access to top-tier placements." },
-          { title: "FMS Delhi — Best MBA Value", description: "FMS Delhi (Faculty of Management Studies, DU) has ₹2.43L total fees and ₹32 LPA average placement — the best ROI MBA in India. MDI Gurgaon and IIFT Delhi offer world-class MBA education at competitive fees." },
+          { title: "FMS Delhi — Best MBA Value", description: "FMS Delhi (Faculty of Management Studies, DU) has ₹2.8L total fees and ₹32 LPA average placement — the best ROI MBA in India. MDI Gurgaon and IIFT Delhi offer world-class MBA education at competitive fees." },
           { title: "Lower Cost of Living", description: "Compared to Bengaluru and Hyderabad, Delhi offers 30–40% lower living costs with equivalent MBA quality. Students save ₹3–5L over 2 years on accommodation and daily expenses vs. tier-1 south India cities." },
           { title: "Diverse Industry Exposure", description: "Delhi NCR's industry diversity (IT in Noida/Gurgaon, auto in Gurgaon, pharma in Delhi, BFSI in Connaught Place) means MBA students experience multiple sectors during internships and final placements." },
           { title: "Strong Alumni Network", description: "FMS Delhi, MDI Gurgaon, and IIFT Delhi alumni hold C-suite and VP positions at top MNCs globally. These networks actively participate in placements, mentorship, and guest lectures at college campuses." },

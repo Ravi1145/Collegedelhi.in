@@ -1,40 +1,57 @@
-﻿import type { Metadata } from "next"
 import { collegeHref } from "@/lib/collegeLink"
 import { staticMetadata } from "@/lib/pageMeta"
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
+import ContentTrust, { type Source } from "@/components/seo/ContentTrust"
 import { SITE_URL } from "@/lib/site"
 
+// Figures come from each college's 2026-27 admission, fee and placement pages and its NIRF data;
+// the full detail and links are in src/content/colleges/<slug>.json.
+const LAST_CHECKED = "2026-12-15"
+
 export const generateMetadata = staticMetadata({
-  title: "8 Delhi MBA Colleges Accepting CAT 2026: Cutoff 70–99%ile",
+  title: "CAT Colleges in Delhi NCR 2027: Fees, Placements & Selection",
   absoluteTitle: true,
-  description: "8 Delhi NCR B-schools accepting CAT: FMS, MDI, IIFT, IMI, FORE, BIMTECH, LBSIM, DSM-DTU. Cutoffs 70–99 percentile, fees ₹2.4L–₹22.5L. Check your options.",
+  description: "MBA colleges in Delhi NCR that accept CAT 2026 for 2027 admission: FMS, MDI, IIFT, IMT, IMI, FORE, Great Lakes, LBSIM and more, with official fees, placements and CAT weightage.",
   path: "/cat-colleges-delhi",
-  keywords: ["cat colleges Delhi", "mba colleges Delhi cat 2025", "cat cutoff Delhi mba", "cat accepting colleges Delhi 2026"],
+  keywords: ["cat colleges delhi", "colleges accepting cat in delhi", "cat 2026 colleges delhi ncr", "mba colleges delhi cat score", "cat cutoff delhi mba"],
 })
 
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi (Faculty of Management Studies, DU)", location: "DU North Campus, Delhi", naac: "A++", fees: "₹2.43L (2yr)", placement: "₹32 LPA avg | CAT: 98%ile", slug: "fms-delhi" },
-  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon", naac: "A+", fees: "₹22.5L (2yr)", placement: "₹26 LPA avg | CAT: 97%ile", slug: "mdi-gurgaon-management-development-institute" },
-  { name: "IIFT Delhi (Indian Institute of Foreign Trade)", location: "Qutab Institutional Area, Delhi", naac: "A", fees: "₹20L (2yr)", placement: "₹22 LPA avg | CAT: 95%ile", slug: "iift-delhi-indian-institute-foreign-trade" },
-  { name: "IMI Delhi (International Management Institute)", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L (2yr)", placement: "₹17 LPA avg | CAT: 85%ile", slug: "imi-delhi-international-management-institute" },
-  { name: "FORE School of Management Delhi", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹16.5L (2yr)", placement: "₹12 LPA avg | CAT: 80%ile", slug: "fore-school-management-delhi" },
-  { name: "BIMTECH Greater Noida", location: "Greater Noida", naac: "A+", fees: "₹9.2L (2yr)", placement: "₹9.2 LPA avg | CAT: 75%ile", slug: "bimtech-birla-institute-management-technology-noida" },
-  { name: "LBSIM Delhi", location: "Dwarka Sector 7, Delhi", naac: "A", fees: "₹12.5L (2yr)", placement: "₹10.5 LPA avg | CAT: 70%ile", slug: "lbsim-lal-bahadur-shastri-institute-management-delhi" },
-  { name: "DSM DTU (Delhi School of Management)", location: "Rohini, Delhi", naac: "A+", fees: "₹2.5L (2yr)", placement: "₹8.5 LPA avg | CAT: 70%ile", slug: "dsm-dtu-delhi-school-management" },
+  { name: "FMS Delhi (Faculty of Management Studies)", location: "University of Delhi, North Campus", fees: "About ₹2.8L (2 yrs)", placement: "Avg ₹32.27L, median ₹29.59L (2024-26)", slug: "faculty-of-management-studies-delhi" },
+  { name: "MDI Gurgaon", location: "Sector 17, Gurugram", fees: "₹26.55L (2027-29)", placement: "Avg ₹29.5L, median ₹29.0L (2024-26)", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "IIFT Delhi", location: "Qutab Institutional Area, New Delhi", fees: "Not published openly", placement: "Avg ₹31.3L (2023-25)", slug: "indian-institute-of-foreign-trade-delhi" },
+  { name: "IMT Ghaziabad", location: "Raj Nagar, Ghaziabad", fees: "About ₹23L incl. hostel (provisional)", placement: "Avg ₹17.64L, median ₹16.5L (2026)", slug: "institute-of-management-technology-ghaziabad" },
+  { name: "IMI New Delhi", location: "Qutab Institutional Area, New Delhi", fees: "₹24.03L (2027-29)", placement: "Median ₹16.61L (2024-25)", slug: "international-management-institute-new-delhi" },
+  { name: "FORE School of Management", location: "Qutab Institutional Area, New Delhi", fees: "₹23.24L", placement: "Avg ₹16.52L, median ₹16.2L (2024-26)", slug: "fore-school-of-management-new-delhi" },
+  { name: "Great Lakes Gurgaon", location: "Gurugram", fees: "₹13.35L (₹19.82L with hostel)", placement: "Avg ₹12.1L (class of 2026)", slug: "great-lakes-institute-of-management-gurgaon" },
+  { name: "Jaipuria Institute of Management", location: "Sector 62, Noida", fees: "₹16.5L", placement: "Median ₹8.85L (2023-24)", slug: "jaipuria-institute-of-management-noida" },
+  { name: "BIMTECH", location: "Greater Noida", fees: "₹14L tuition", placement: "Avg ₹11.1L, median ₹10.5L (2022-24)", slug: "bimtech-greater-noida" },
+  { name: "LBSIM", location: "Sector 11, Dwarka, New Delhi", fees: "See LBSIM fee PDF", placement: "Median ₹12.05L (2023-24)", slug: "lal-bahadur-shastri-institute-of-management-delhi" },
+  { name: "JIMS Rohini", location: "Sector 5, Rohini, Delhi", fees: "₹10.75L (2026-28)", placement: "Median ₹9.83L (2024-25)", slug: "jims-rohini" },
+]
+
+const sources: Source[] = [
+  { label: "CAT 2026 official website", url: "https://iimcat.ac.in" },
+  { label: "CAT 2026 Information Bulletin", url: "https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf" },
+  { label: "NIRF 2025: Management ranking", url: "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html" },
+  { label: "MDI Gurgaon: PGDM admissions", url: "https://www.mdi.ac.in" },
+  { label: "IIFT: admissions", url: "https://www.iift.ac.in" },
+  { label: "FMS Delhi: MBA programme page", url: "https://fms.edu/programmes/mba-full-time" },
 ]
 
 const faqs = [
-  { q: "Which Delhi MBA colleges accept CAT 2025 scores?", a: "Top Delhi MBA colleges accepting CAT 2025: FMS Delhi (cutoff 98+ percentile), MDI Gurgaon (99+), IIFT Delhi (95+), IMI Delhi (85+), FORE School (80+), BIMTECH (75+), LBSIM (70+), DSM DTU (70+). Note: SNAP (Symbiosis Entrance Test) is NOT required for any of these colleges — all are CAT-based." },
-  { q: "What CAT percentile is needed for top MBA colleges in Delhi?", a: "FMS Delhi: 98+ CAT percentile. MDI Gurgaon: 97+ percentile. IIFT Delhi: 95+ percentile. IMI Delhi: 85+ percentile. FORE School: 80+ percentile. BIMTECH: 75+ percentile. DSM DTU: 70+ percentile. These are indicative cutoffs — actual selection also includes GD/PI/WAT performance." },
-  { q: "Is CAT mandatory for MBA admission in Delhi?", a: "For top colleges (FMS Delhi, MDI Gurgaon, IIFT), CAT is strongly recommended. However, many other MBA colleges accept MAT, XAT, CMAT, or GMAT as alternatives. IPU CET is required for IP University affiliated MBA programs in Delhi. SNAP is the Symbiosis entrance test. In Delhi NCR it applies to SIBM Noida, a Symbiosis institute, and not to FMS Delhi, MDI Gurgaon, IIFT or IMI Delhi." },
-  { q: "What is the difference between FMS Delhi and MDI Gurgaon?", a: "FMS Delhi (Faculty of Management Studies, Delhi University) has ₹2.43L total fees and ₹32 LPA average placement — best value MBA. MDI Gurgaon has ₹22.5L total fees and ₹26 LPA average — top private MBA. Both are CAT-based. FMS is far more affordable; MDI has a slightly lower CAT cutoff (97+ percentile vs 99+ for FMS)." },
-  { q: "Can I get MBA in FMS Delhi with 95 CAT percentile?", a: "FMS Delhi (Faculty of Management Studies, DU) typically requires 98+ CAT percentile for shortlisting, making it one of India's most competitive MBA programs despite the low fees. A 95 percentile might be borderline — focus on exceptional PI performance, strong academics, and relevant work experience to compensate." },
+  { q: "Which MBA colleges in Delhi NCR accept CAT 2026?", a: "FMS Delhi, MDI Gurgaon, IIFT Delhi, IMT Ghaziabad, IMI New Delhi, FORE School of Management, Great Lakes Gurgaon, Jaipuria Noida, BIMTECH, LBSIM and JIMS Rohini all accept CAT 2026 for 2027 admission. FMS, MDI (except PGDM-IB, which also takes GMAT) and IIFT admit only through CAT." },
+  { q: "How much does CAT count in Delhi MBA selection?", a: "It depends on the college. At FMS Delhi the weighted CAT score is 50% of final selection. MDI Gurgaon gives CAT 65% at shortlisting and 35% in final selection. IIFT gives CAT 75 of 100 marks at shortlisting and 40 of 100 at the final stage. LBSIM gives the test score 60% of final selection, and Jaipuria Noida 45%." },
+  { q: "What CAT percentile do I need for FMS or MDI?", a: "Neither publishes a percentile cutoff. They combine CAT with academics, work experience, diversity and interview marks. The one official benchmark we found is MDI Gurgaon's 2024-26 batch, whose average CAT percentile was 96. Percentile 'cutoffs' on other websites are estimates." },
+  { q: "When is the CAT 2026 result?", a: "The IIMs say CAT 2026 results are likely in the first week of January 2027. The exam was held on 29 November 2026, and the score is valid until 31 December 2027." },
+  { q: "Is FMS Delhi better value than MDI Gurgaon?", a: "On cost, yes. FMS charges about ₹2.8 lakh for two years against ₹26.55 lakh at MDI, and their 2024-26 placement figures are close (FMS median ₹29.59 lakh, MDI median ₹29.0 lakh). MDI is ranked 9th in NIRF 2025; FMS did not take part in NIRF 2025." },
+  { q: "Do I need SNAP or NMAT for Delhi MBA colleges?", a: "No, not for the colleges on this page. SNAP is used by Symbiosis institutes, and NMAT mainly by NMIMS and some other schools. The Delhi NCR colleges listed here use CAT, and most also accept XAT and GMAT." },
 ]
 
-export default function CatCollegesDELHIPage() {
+export default function CatCollegesDelhiPage() {
   const faqSchema = generateFAQSchema(faqs.map(f => ({ question: f.q, answer: f.a })))
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: "/" },
@@ -43,7 +60,7 @@ export default function CatCollegesDELHIPage() {
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "CAT MBA colleges in Delhi 2026",
+    name: "MBA colleges in Delhi NCR accepting CAT 2026",
     numberOfItems: colleges.length,
     itemListElement: colleges.map((c, i) => ({
       "@type": "ListItem",
@@ -60,52 +77,54 @@ export default function CatCollegesDELHIPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <SEOLandingPage
         breadcrumb={[{ label: "CAT colleges in Delhi", href: "/cat-colleges-delhi" }]}
-        h1="CAT MBA colleges in Delhi 2026"
-        subtitle="MBA colleges in Delhi accepting CAT 2025 scores. Compare CAT cutoffs (percentile-wise), total fees, placement packages, and GD/PI requirements for 2026 admission."
+        h1="CAT colleges in Delhi NCR 2027"
+        subtitle="MBA and PGDM colleges in Delhi NCR that accept CAT 2026 for 2027 admission, with official fees, placement figures and how much each college weighs your CAT score."
         heroStats={[
-          { value: "15+", label: "CAT MBA Colleges" },
-          { value: "₹28 LPA", label: "Best Avg Package" },
-          { value: "55-85%ile", label: "CAT Cutoff Range" },
-          { value: "Nov 2025", label: "CAT 2025 Date" },
+          { value: "11", label: "Colleges compared" },
+          { value: "29 Nov 2026", label: "CAT 2026 held" },
+          { value: "Early Jan 2027", label: "Result expected" },
+          { value: "₹2.8L–₹26.6L", label: "Fee range" },
         ]}
-        introHeading="CAT MBA colleges in Delhi: Percentile Guide for 2026"
+        introHeading="Which Delhi NCR colleges accept CAT?"
         introParagraphs={[
-          "CAT (Common Admission Test) conducted by IIMs is India's most prestigious MBA entrance exam, accepted by hundreds of B-schools including top Delhi management colleges. While IIMs require 98+ percentile, Delhi's top MBA colleges set high bars (FMS Delhi 99+ percentile, MDI Gurgaon 97+), while IMI Delhi, FORE and LBSIM shortlist from roughly 70–90 percentile, making them realistic options for strong CAT performers.",
-          "Delhi's MBA ecosystem is CAT-centric. FMS Delhi (Faculty of Management Studies, Delhi University), MDI Gurgaon, IIFT Delhi, and IMI Delhi all use CAT as their primary shortlisting criterion. Unlike Symbiosis institutes (which use SNAP), these top Delhi MBA programs shortlist on CAT, so a single exam can open several of them.",
-          "The 2026 MBA admission season begins with CAT 2025 (November 2025). After results (January 2026), Delhi MBA colleges issue shortlists for GD/PI/WAT rounds (February-April 2026). Merit lists follow in April-May 2026, with programs starting June 2026. Preparing a strong profile - work experience, leadership activities, SOP - is as crucial as CAT score for top Delhi B-schools.",
+          "CAT 2026 was held on 29 November 2026 at 307 centres in 170 cities, and about 2.44 lakh candidates took it. Every major MBA and PGDM school in Delhi NCR uses CAT 2026 for its 2027 intake. FMS Delhi, MDI Gurgaon and IIFT Delhi admit through CAT alone; IMT Ghaziabad, IMI, FORE, Great Lakes, LBSIM, BIMTECH, Jaipuria Noida and JIMS Rohini also accept XAT and GMAT.",
+          "Colleges do not use CAT the same way. At FMS Delhi the weighted CAT score is 50% of final selection, MDI gives it 65% at shortlisting and 35% at the final stage, and IIFT 75 of 100 marks at shortlisting. LBSIM weighs the test score at 60% of final selection, while Jaipuria Noida weighs it at 45%. Read each college's weightage before you decide where to apply, because academics, work experience and diversity can add or cost you more than a few percentile points.",
+          "Most Delhi NCR schools do not publish a percentile cutoff. Treat the 'cutoffs' you see on coaching sites as estimates, and use official data where it exists: MDI Gurgaon's 2024-26 batch had an average CAT percentile of 96.",
         ]}
         colleges={colleges}
-        whyHeading="CAT MBA in Delhi vs Other Cities"
+        whyHeading="How to shortlist CAT colleges in Delhi NCR"
         whyPoints={[
-          { title: "FMS Delhi as IIM Alternative", description: "FMS Delhi consistently ranks in India's top 15 B-schools and is often called 'the best non-IIM MBA' by recruiters. With a 85+ CAT percentile, FMS Delhi offers IIM-comparable placements at significantly lower fees." },
-          { title: "Industry-Integrated Learning", description: "Delhi's MBA colleges leverage the city's corporate density for live projects with Bajaj, Infosys, and Whirlpool. Students apply classroom learning to real business challenges, creating stronger career-ready graduates." },
-          { title: "CAT Alone Opens Multiple Doors", description: "A single CAT score gives access to FMS Delhi (₹32 LPA avg), MDI Gurgaon (₹26 LPA avg), IIFT Delhi (₹22 LPA avg), IMI Delhi (₹17 LPA avg), FORE School (₹12 LPA avg), and 10+ more Delhi MBA programs." },
-          { title: "Unbeatable Value at FMS Delhi", description: "FMS Delhi offers India's best MBA ROI: ₹2.43L total fees with ₹32 LPA average placement. It requires 98+ CAT percentile but the investment-to-return ratio is unmatched by any other program in India." },
-          { title: "Finance & Consulting Roles", description: "Delhi MBA graduates access finance roles at Goldman Sachs, Deutsche Bank, and HSBC; consulting roles at McKinsey, BCG, and Bain; and product management roles at Amazon, Flipkart, and tech startups." },
-          { title: "CAT + CMAT/XAT Backup Strategy", description: "Prepare primarily for CAT while attempting XAT (January) and CMAT (January) as backup options. XAT is accepted by IMT Ghaziabad, XLRI programs. CMAT opens mid-tier Delhi MBA programs. Triple exam strategy maximizes options." },
+          { title: "Compare fee with median salary", description: "FMS Delhi costs about ₹2.8 lakh for a median CTC of ₹29.59 lakh (2024-26). JIMS Rohini costs ₹10.75 lakh for a median of ₹9.83 lakh (2024-25). Use medians where colleges publish them." },
+          { title: "Check NIRF 2025 rank", description: "MDI Gurgaon is 9th, IIFT 17th, IMT Ghaziabad 30th, IMI 40th, Jaipuria Noida 41st, Great Lakes Gurgaon 50th, FORE 59th, BIMTECH 61st and JIMS 90th. FMS Delhi did not take part in NIRF 2025." },
+          { title: "Know each college's weightage", description: "A college that gives 60% to the test score rewards a high CAT score more than one that gives 45% and counts academics and interviews more." },
+          { title: "Apply separately to each college", description: "The CAT form does not cover non-IIM colleges. FMS, MDI, IIFT, IMI and the others each have their own application form, fee and deadline." },
+          { title: "Keep XAT and CMAT as backups", description: "XAT 2027 is on 3 January 2027 and is accepted by most private schools here. CMAT 2027 (11 February 2027) is accepted by Jaipuria Noida, BIMTECH and JIMS Rohini." },
+          { title: "Mind the score validity", description: "The CAT 2026 score is valid until 31 December 2027. Some colleges, such as Great Lakes Gurgaon, also accept the previous year's CAT score." },
         ]}
-        admissionHeading="CAT to Delhi MBA: Complete Admission Timeline 2026"
+        admissionHeading="CAT to Delhi MBA: admission timeline for 2027"
         admissionSteps={[
-          { step: "1", title: "Register for CAT 2025 (August-September 2025)", description: "Register at iimcat.ac.in from August-September 2025. Exam fee: ₹2,200 (general). Prepare 6 months in advance. Target: 80+ for MDI Gurgaon, 85+ for FMS Delhi. Focus on Verbal, DI/LR, and Quantitative Ability." },
-          { step: "2", title: "Register for XAT/CMAT Backup (Jan 2026)", description: "Register for XAT (January 2026 — accepted by IMT Ghaziabad, BIMTECH) and CMAT (January 2026 — accepted by LBSIM, IMS Ghaziabad). These backup exams add minimal prep effort. SNAP is only needed for Symbiosis institutes such as SIBM Noida; the colleges mentioned here do not require it." },
-          { step: "3", title: "Apply to Delhi MBA Colleges (Jan-Feb 2026)", description: "After CAT results (January 2026), apply to shortlisted colleges. Submit: SOP, updated CV, academic transcripts, work experience certificates. Application fees range from ₹1,500-2,500 per college." },
-          { step: "4", title: "Attend GD/PI/WAT Rounds (Feb-April 2026)", description: "Prepare for: Group Discussion (current business events, Delhi industry context), Personal Interview (HR questions, career story, MBA goal clarity), Written Ability Test (structured essay on business topics). FMS Delhi and MDI Gurgaon are very competitive at this stage." },
-          { step: "5", title: "Accept Offer & Plan Finances", description: "Final merit lists released April-May 2026. Accept offer within 7 days to secure seat. Arrange education loan or fees payment. Orientation begins June 2026 at most Delhi MBA colleges." },
+          { step: "1", title: "CAT 2026 (29 November 2026)", description: "Registration ran from 3 August to 22 September 2026; the fee was ₹2,700 (₹1,350 for SC, ST and PwBD candidates)." },
+          { step: "2", title: "Apply to colleges (December 2026 to February 2027)", description: "Fill each college's own form. Application fees vary: for example ₹3,000 at MDI and IIFT, ₹2,500 at IMI and ₹2,200 plus GST at LBSIM." },
+          { step: "3", title: "CAT result (early January 2027)", description: "Colleges issue shortlists after the result, combining CAT with academics, work experience and diversity." },
+          { step: "4", title: "Interviews (January to April 2027)", description: "Expect some mix of group discussion, written test, extempore and personal interview, depending on the college." },
+          { step: "5", title: "Offer and fee payment", description: "Final merit lists follow the interviews. Check the refund policy before paying the first instalment." },
         ]}
         faqs={faqs}
-        ctaHeading="Maximize Your CAT Score for the Best Delhi MBA College"
-        ctaSubtext="Get personalized college shortlisting based on your CAT percentile, work experience, and academic profile."
-      relatedGuides={[
-        { label: "Best MBA colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-        { label: "Top 10 MBA Colleges — Ranked", href: "/mba-colleges-delhi", icon: "" },
-        { label: "MBA Placement Guide — LPA Stats", href: "/mba-colleges-delhi-placement", icon: "" },
-        { label: "Low Fees MBA colleges in Delhi", href: "/low-fees-mba-colleges-delhi", icon: "" },
-        { label: "MBA Scholarships in Delhi", href: "/mba-colleges-delhi-scholarship", icon: "" },
-        { label: "PGDM colleges in Delhi", href: "/pgdm-colleges-delhi", icon: "" },
-        { label: "Admission Without CAT (IPU CET)", href: "/mba-admission-delhi-without-cat", icon: "" },
-      ]}
+        ctaHeading="Get a shortlist that matches your CAT score"
+        ctaSubtext="Talk to a counsellor about which Delhi NCR colleges fit your CAT score, academics and budget."
+        relatedGuides={[
+          { label: "CAT 2026: dates, pattern and result", href: "/exams/cat", icon: "" },
+          { label: "MBA colleges in Delhi NCR", href: "/mba-colleges-delhi", icon: "" },
+          { label: "XAT colleges in Delhi NCR", href: "/xat-colleges-delhi-ncr", icon: "" },
+          { label: "MBA placements in Delhi", href: "/mba-colleges-delhi-placement", icon: "" },
+          { label: "Low fees MBA colleges in Delhi", href: "/low-fees-mba-colleges-delhi", icon: "" },
+          { label: "PGDM colleges in Delhi", href: "/pgdm-colleges-delhi", icon: "" },
+          { label: "MBA admission without CAT", href: "/mba-admission-delhi-without-cat", icon: "" },
+        ]}
       />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-12">
+        <ContentTrust updated={LAST_CHECKED} sources={sources} />
+      </div>
     </>
   )
 }
-

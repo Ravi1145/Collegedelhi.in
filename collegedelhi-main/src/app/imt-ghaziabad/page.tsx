@@ -116,7 +116,7 @@ export default function IMTGhaziabadPage() {
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
           { label: "FORE School of Management Delhi", href: "/fore-school-management-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/fms-delhi", icon: "" },
           { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
           { label: "PGDM Colleges Delhi", href: "/pgdm-colleges-delhi", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },

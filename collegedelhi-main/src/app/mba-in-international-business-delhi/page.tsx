@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site"
 export const generateMetadata = staticMetadata({
   title: "6 Best MBA International Business Colleges in Delhi 2026",
   absoluteTitle: true,
-  description: "6 MBA International Business colleges in Delhi NCR: IIFT, FMS, MDI, FORE, IMI, BIMTECH. Fees ₹2.4L–₹22.5L, avg packages ₹10–32 LPA. Compare cutoffs.",
+  description: "6 MBA International Business colleges in Delhi NCR: IIFT, FMS, MDI, FORE, IMI, BIMTECH. Fees ₹2.8L–₹26.55L, avg packages ₹10–32 LPA. Compare cutoffs.",
   path: "/mba-in-international-business-delhi",
   keywords: [
     "mba in international business colleges in delhi",
@@ -33,8 +33,8 @@ export const revalidate = 300
 
 const colleges = [
   { name: "IIFT Delhi — MBA (International Business) — India's #1 IB Programme", location: "Qutab Institutional Area, New Delhi", naac: "A++", fees: "₹18.5L total", placement: "₹22 LPA avg", slug: "iift-delhi-indian-institute-foreign-trade" },
-  { name: "FMS Delhi — MBA with International Business Electives", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.43L total", placement: "₹32 LPA avg", slug: "fms-delhi" },
-  { name: "MDI Gurgaon — PGDM (International Business Track)", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹22.5L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "FMS Delhi — MBA with International Business Electives", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.8L total", placement: "₹32 LPA avg", slug: "fms-delhi" },
+  { name: "MDI Gurgaon — PGDM (International Business Track)", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹26.55L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "FORE School of Management — PGDM-International Business", location: "B-18, Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹16.5L total", placement: "₹12.5 LPA avg", slug: "fore-school-of-management-pgdm-ib-delhi" },
   { name: "IMI Delhi — PGDM with International Business Electives", location: "Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "BIMTECH Greater Noida — PGDM (International Business)", location: "Knowledge Park, Greater Noida", naac: "A", fees: "₹9.5L total", placement: "₹10 LPA avg", slug: "bimtech-birla-institute-management-technology-noida" },
@@ -82,7 +82,7 @@ export default function MBAInternationalBusinessDelhiPage() {
         subtitle="MBA International Business (MBA-IB) covers global trade, EXIM policy, trade finance, forex management, and cross-border supply chains. IIFT Delhi is India's only dedicated IB institution — NAAC A++, ₹22 LPA avg placement. Compare all IB MBA colleges in Delhi NCR by cutoff, fees, and global career scope."
         heroStats={[
           { value: "NIRF #17", label: "IIFT Delhi Management Rank" },
-          { value: "₹18.5L–₹22.5L", label: "Total Fees Range" },
+          { value: "₹18.5L–₹26.55L", label: "Total Fees Range" },
           { value: "₹22 LPA", label: "IIFT Avg Placement" },
           { value: "Dec 2025", label: "IIFT Exam Date" },
         ]}
@@ -90,7 +90,7 @@ export default function MBAInternationalBusinessDelhiPage() {
         introParagraphs={[
           "MBA in International Business (MBA-IB) is a specialized MBA track focused on cross-border commerce — covering international trade law, EXIM (export-import) finance, WTO regulations, forex and treasury management, global supply chain, and international marketing. Delhi is the ideal location for IB studies — as India's trade capital, Delhi NCR is home to EXIM Bank, the Ministry of Commerce, and hundreds of export-import companies.",
           "IIFT Delhi (Indian Institute of Foreign Trade) is India's premier IB institution — the only government-funded business school dedicated exclusively to international business. With NAAC A++ accreditation, NIRF #7 rank, and ₹22 LPA average placement (top package ₹50+ LPA for international postings), IIFT is the top MBA-IB choice for Delhi students. Admission requires the IIFT exam (separate from CAT) held every December. 220 seats for the Delhi campus.",
-          "For candidates who miss IIFT's cutoff, excellent IB tracks exist at FMS Delhi (IB electives, ₹2.43L total fees), MDI Gurgaon (IB specialization, CAT 95+ %ile), FORE Delhi (dedicated PGDM-IB, CAT 80+ %ile), and BIMTECH Greater Noida (PGDM-IB, affordable at ₹9.5L). Each offers a distinct IB-focused curriculum preparing students for global trade, EXIM banking, and international marketing roles.",
+          "For candidates who miss IIFT's cutoff, excellent IB tracks exist at FMS Delhi (IB electives, ₹2.8L total fees), MDI Gurgaon (IB specialization, CAT 95+ %ile), FORE Delhi (dedicated PGDM-IB, CAT 80+ %ile), and BIMTECH Greater Noida (PGDM-IB, affordable at ₹9.5L). Each offers a distinct IB-focused curriculum preparing students for global trade, EXIM banking, and international marketing roles.",
         ]}
         colleges={colleges}
         whyHeading="Why MBA International Business in Delhi NCR?"
@@ -115,10 +115,10 @@ export default function MBAInternationalBusinessDelhiPage() {
         ctaSubtext="Tell us your IIFT score or CAT percentile and target role (trade finance / IB sales / EXIM) — our counsellors will shortlist the best MBA-IB college in Delhi for your profile."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "IIFT Delhi — MBA International Business", href: "/iift-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
-          { label: "FORE School of Management Delhi", href: "/fore-school-management-delhi", icon: "" },
+          { label: "IIFT Delhi — MBA International Business", href: "/colleges/indian-institute-of-foreign-trade-delhi", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
+          { label: "FORE School of Management Delhi", href: "/colleges/fore-school-of-management-new-delhi", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },
           { label: "Government MBA Colleges Delhi", href: "/government-mba-colleges-delhi", icon: "" },

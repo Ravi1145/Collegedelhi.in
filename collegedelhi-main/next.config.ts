@@ -70,6 +70,14 @@ const nextConfig: NextConfig = {
       { source: "/top-10-mba-colleges-in-delhi", destination: "/mba-colleges-delhi", permanent: true },
       { source: "/top-10-medical-colleges-in-delhi", destination: "/medical-colleges-delhi", permanent: true },
       { source: "/fms-vs-iift", destination: "/fms-delhi-vs-iift-delhi", statusCode: 301 },
+      // Standalone college pages that duplicated (and contradicted) the sourced college profiles.
+      // One URL per college: /colleges/<slug> carries the fact-checked guide.
+      { source: "/fms-delhi", destination: "/colleges/faculty-of-management-studies-delhi", permanent: true },
+      { source: "/mdi-gurgaon", destination: "/colleges/mdi-gurgaon-management-development-institute", permanent: true },
+      { source: "/iift-delhi", destination: "/colleges/indian-institute-of-foreign-trade-delhi", permanent: true },
+      { source: "/lbsim-delhi", destination: "/colleges/lal-bahadur-shastri-institute-of-management-delhi", permanent: true },
+      { source: "/imt-ghaziabad", destination: "/colleges/institute-of-management-technology-ghaziabad", permanent: true },
+      { source: "/fore-school-management-delhi", destination: "/colleges/fore-school-of-management-new-delhi", permanent: true },
       // Page needs a fact-checked rewrite (was converted from a Pune MHT-CET page). Temporary redirect, not permanent.
       { source: "/engineering-admission-delhi-without-jee", destination: "/direct-admission-engineering-colleges-delhi", permanent: false },
     ]

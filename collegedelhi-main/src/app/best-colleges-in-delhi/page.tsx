@@ -32,21 +32,21 @@ export const revalidate = 300
 
 const colleges = [
   { name: "IIT Delhi (Indian Institute of Technology Delhi)", location: "Hauz Khas, South Delhi", naac: "A++", fees: "₹2.24L/yr", placement: "₹28 LPA avg", slug: "iit-delhi" },
-  { name: "FMS Delhi (Faculty of Management Studies, DU)", location: "DU North Campus, Delhi", naac: "A++", fees: "₹2.43L (MBA total)", placement: "₹32 LPA avg", slug: "fms-delhi" },
+  { name: "FMS Delhi (Faculty of Management Studies, DU)", location: "DU North Campus, Delhi", naac: "A++", fees: "₹2.8L (MBA total)", placement: "₹32 LPA avg", slug: "fms-delhi" },
   { name: "AIIMS Delhi (All India Institute of Medical Sciences)", location: "Ansari Nagar, South Delhi", naac: "A+", fees: "₹1,628/yr (MBBS)", placement: "Best medical", slug: "aiims-delhi" },
   { name: "DTU Delhi (Delhi Technological University)", location: "Rohini, North Delhi", naac: "A+", fees: "₹1.5L/yr", placement: "₹17 LPA avg", slug: "dtu-delhi" },
   { name: "NSUT Delhi (Netaji Subhas University of Technology)", location: "Dwarka, West Delhi", naac: "A+", fees: "₹1.4L/yr", placement: "₹14 LPA avg", slug: "nsut-delhi" },
   { name: "SRCC (Shri Ram College of Commerce, DU)", location: "DU North Campus, Delhi", naac: "A+", fees: "₹24K/yr", placement: "₹12 LPA avg", slug: "shri-ram-college-of-commerce" },
   { name: "Miranda House (DU)", location: "DU North Campus, Delhi", naac: "A+", fees: "₹22K/yr", placement: "₹8 LPA avg", slug: "miranda-house" },
   { name: "IIIT Delhi (Indraprastha Institute of Information Technology)", location: "Okhla, South Delhi", naac: "A+", fees: "₹3.5L/yr", placement: "₹22 LPA avg", slug: "indraprastha-institute-of-information-technology-delhi" },
-  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon NCR", naac: "A+", fees: "₹22.5L (MBA total)", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon NCR", naac: "A+", fees: "₹26.55L (MBA total)", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "Jamia Millia Islamia (JMI) Engineering", location: "Okhla, South Delhi", naac: "A++", fees: "₹42K/yr", placement: "₹9 LPA avg", slug: "jmi-delhi" },
 ]
 
 const faqs = [
   {
     question: "Which is the best college in Delhi?",
-    answer: "IIT Delhi is the best overall college in Delhi for engineering and research — it ranks #2 in India in NIRF 2024 with ₹28 LPA average placement. For MBA, FMS Delhi (Faculty of Management Studies, DU) is India's best value MBA with ₹2.43L fees and ₹32 LPA placement. For medical, AIIMS Delhi is the best medical college in India. For arts and humanities, Miranda House (DU) ranks #1 among autonomous colleges in NIRF 2024.",
+    answer: "IIT Delhi is the best overall college in Delhi for engineering and research — it ranks #2 in India in NIRF 2024 with ₹28 LPA average placement. For MBA, FMS Delhi (Faculty of Management Studies, DU) is India's best value MBA with ₹2.8L fees and ₹32 LPA placement. For medical, AIIMS Delhi is the best medical college in India. For arts and humanities, Miranda House (DU) ranks #1 among autonomous colleges in NIRF 2024.",
   },
   {
     question: "What are the top 10 colleges in Delhi across all streams?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     question: "What is the fee structure of best colleges in Delhi?",
-    answer: "Fees at best Delhi colleges 2026: IIT Delhi ₹2.24L/year (BTech), DTU Delhi ₹1.5L/year, NSUT Delhi ₹1.4L/year, IIIT Delhi ₹3.5L/year. For DU colleges — Miranda House/SRCC ₹20K–₹30K/year (government colleges). FMS Delhi MBA ₹2.43L total (2 years). AIIMS Delhi MBBS ₹1,628/year (central government). MDI Gurgaon MBA ₹22.5L total. Government colleges are significantly cheaper than private alternatives.",
+    answer: "Fees at best Delhi colleges 2026: IIT Delhi ₹2.24L/year (BTech), DTU Delhi ₹1.5L/year, NSUT Delhi ₹1.4L/year, IIIT Delhi ₹3.5L/year. For DU colleges — Miranda House/SRCC ₹20K–₹30K/year (government colleges). FMS Delhi MBA ₹2.8L total (2 years). AIIMS Delhi MBBS ₹1,628/year (central government). MDI Gurgaon MBA ₹26.55L total. Government colleges are significantly cheaper than private alternatives.",
   },
   {
     question: "Which stream has the best colleges in Delhi — Engineering, MBA, or Medical?",
@@ -96,11 +96,11 @@ export default function BestCollegesInDelhiPage() {
       <div className="max-w-5xl mx-auto px-4 pt-8">
         <GEOContentBlock
           question="Which is the best college in Delhi in 2026?"
-          answer="IIT Delhi is the best college in Delhi for Engineering (NIRF #2, ₹28 LPA avg placement). AIIMS Delhi is India's #1 Medical college. FMS Delhi is India's best MBA college by ROI (₹2.43L total fees, ₹32 LPA placement). Miranda House (DU) is NIRF #1 among all colleges. Delhi has 900+ colleges across all streams with multiple NAAC A++ institutions."
+          answer="IIT Delhi is the best college in Delhi for Engineering (NIRF #2, ₹28 LPA avg placement). AIIMS Delhi is India's #1 Medical college. FMS Delhi is India's best MBA college by ROI (₹2.8L total fees, ₹32 LPA placement). Miranda House (DU) is NIRF #1 among all colleges. Delhi has 900+ colleges across all streams with multiple NAAC A++ institutions."
           bulletPoints={[
             "IIT Delhi — Best Engineering: NIRF #2, NAAC A++, ₹28 LPA avg placement",
             "AIIMS Delhi — Best Medical: NIRF #1 Medical, ₹1,628/yr fees",
-            "FMS Delhi — Best MBA: ₹2.43L total fees, ₹32 LPA placement",
+            "FMS Delhi — Best MBA: ₹2.8L total fees, ₹32 LPA placement",
             "Miranda House — Best Arts: NIRF #1 College, NAAC A++",
             "SRCC — Best Commerce: NIRF #3 College, ₹24K/yr fees",
           ]}
@@ -129,7 +129,7 @@ export default function BestCollegesInDelhiPage() {
         whyPoints={[
           { title: "IIT Delhi — Engineering Excellence", description: "IIT Delhi ranks #2 in India (NIRF 2024) and top-200 globally (QS 2025). With ₹28 LPA average placement and recruiters like Google, Microsoft, McKinsey, and Goldman Sachs, it delivers the best BTech outcomes in North India." },
           { title: "AIIMS Delhi — Best Medical College", description: "AIIMS Delhi has been India's #1 medical college for 10+ consecutive years. With ₹1,628/year MBBS fees and clinical exposure across 60+ specialties, it is every medical aspirant's dream college." },
-          { title: "FMS Delhi — MBA Value Champion", description: "FMS Delhi (Faculty of Management Studies, Delhi University) charges just ₹2.43L for the full MBA program — roughly 10x cheaper than IIM Ahmedabad — while placing 90% of students at ₹32 LPA average. No MBA college anywhere offers better ROI." },
+          { title: "FMS Delhi — MBA Value Champion", description: "FMS Delhi (Faculty of Management Studies, Delhi University) charges just ₹2.8L for the full MBA program — roughly 10x cheaper than IIM Ahmedabad — while placing 90% of students at ₹32 LPA average. No MBA college anywhere offers better ROI." },
           { title: "NAAC A++ Universities", description: "Delhi has multiple NAAC A++ institutions — IIT Delhi, Jamia Millia Islamia, Delhi University system — the highest grade in India's accreditation system, indicating world-class academic standards and infrastructure." },
           { title: "Corporate Ecosystem & Placements", description: "Delhi NCR hosts 500+ Fortune 500 company offices, 5,000+ startups, and India's largest BFSI and IT corridors (Gurgaon, Noida). This translates into summer internships and final placements that are unmatched outside Mumbai." },
           { title: "All-India Rank Diversity", description: "Unlike IITs (JEE Advanced only) or IIMs (CAT only), Delhi's college ecosystem accepts JEE Main, NEET, CAT, CUET, and state-level exams — giving students from all academic backgrounds a path to quality education in the capital." },

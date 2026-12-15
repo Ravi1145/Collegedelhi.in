@@ -11,6 +11,8 @@ import { Clock, Calendar, ChevronRight, Tag, ArrowRight, Star, GraduationCap, Ph
 import ShareButtons from "@/components/blog/ShareButtons"
 import StickyAside from "@/components/ui/StickyAside"
 import LeadCapture from "@/components/leads/LeadCapture"
+import ContentTrust from "@/components/seo/ContentTrust"
+import { getGuide, guideToHtml, guideWords } from "@/lib/editorial"
 import { SITE_URL } from "@/lib/site"
 
 export const revalidate = 300
@@ -70,6 +72,27 @@ export async function generateStaticParams() {
 }
 
 async function resolvePost(slug: string): Promise<Post | null> {
+  const [fromDb, file] = await Promise.all([resolveDbPost(slug), getGuide("blog", slug)])
+  if (!file) return fromDb
+  // A repo guide (src/content/blog) is the newer, fuller version of the post: its text wins.
+  const words = guideWords(file)
+  return {
+    ...(fromDb ?? { id: slug, slug, tags: [], category: "General" }),
+    slug: fromDb?.slug ?? slug,
+    title: file.title || fromDb?.title || slug,
+    excerpt: file.description || fromDb?.excerpt || "",
+    body: guideToHtml(file),
+    author: file.author || fromDb?.author || "CollegeDelhi Editorial Team",
+    published_at: fromDb?.published_at ?? file.publishedAt ?? file.lastChecked,
+    updated_at: file.lastChecked,
+    read_time: `${Math.max(1, Math.round(words / 200))} min read`,
+    category: file.category || fromDb?.category || "General",
+    meta_title: file.title ? undefined : fromDb?.meta_title,
+    meta_desc: file.description ? undefined : fromDb?.meta_desc,
+  } as Post
+}
+
+async function resolveDbPost(slug: string): Promise<Post | null> {
     const db = await getDBBlog(slug)
     if (db && db.title && db.title.trim().length >= 10) {
       return {
@@ -424,6 +447,7 @@ export default async function BlogPostPage({ params }: Props) {
                     </p>
                   </div>
                 </div>
+                <ContentTrust author={post.author} updated={post.updated_at ?? post.published_at} className="mt-4" />
               </div>
             </article>
 

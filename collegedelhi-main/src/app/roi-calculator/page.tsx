@@ -272,7 +272,7 @@ export default function ROICalculatorPage() {
           </div>
           <h2 className="text-lg font-bold text-gray-900 mb-3">Best ROI colleges in Delhi 2026</h2>
           <p className="text-sm text-gray-600 leading-relaxed">
-            <strong>For Engineering:</strong> DTU Delhi offers the best ROI — government fees of ₹80K/yr vs ₹12 LPA average placement. NSUT Delhi offers strong ROI for CS/IT (₹1.4–1.9L fees, ₹7.5 LPA avg). <strong>For MBA:</strong> FMS Delhi (₹2.43L total, ₹32 LPA avg) has the best ROI by far if you can clear a 99+ CAT percentile. Below that, Jaipuria Institute of Management Noida (₹4.2–6.5L total fees, ₹7.2 LPA avg) is the budget option, and IMI Delhi (₹22L, ₹17 LPA avg) costs more but places higher. <strong>For Medical:</strong> AIIMS Delhi is unbeatable — near-zero fees, a prestigious armed forces medical career with service obligation, and unmatched national recognition.
+            <strong>For Engineering:</strong> DTU Delhi offers the best ROI — government fees of ₹80K/yr vs ₹12 LPA average placement. NSUT Delhi offers strong ROI for CS/IT (₹1.4–1.9L fees, ₹7.5 LPA avg). <strong>For MBA:</strong> FMS Delhi (₹2.8L total, ₹32 LPA avg) has the best ROI by far if you can clear a 99+ CAT percentile. Below that, Jaipuria Institute of Management Noida (₹4.2–6.5L total fees, ₹7.2 LPA avg) is the budget option, and IMI Delhi (₹22L, ₹17 LPA avg) costs more but places higher. <strong>For Medical:</strong> AIIMS Delhi is unbeatable — near-zero fees, a prestigious armed forces medical career with service obligation, and unmatched national recognition.
           </p>
         </div>
       </div>

@@ -1,40 +1,55 @@
-﻿import type { Metadata } from "next"
 import { collegeHref } from "@/lib/collegeLink"
 import { staticMetadata } from "@/lib/pageMeta"
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/seo"
 import SEOLandingPage from "@/components/seo/SEOLandingPage"
+import ContentTrust, { type Source } from "@/components/seo/ContentTrust"
 import { SITE_URL } from "@/lib/site"
 
+// Figures come from each institute's 2026-27 admission, fee and placement pages and its NIRF data;
+// the full detail and links are in src/content/colleges/<slug>.json.
+const LAST_CHECKED = "2026-12-15"
+
 export const generateMetadata = staticMetadata({
-  title: "8 Best PGDM Colleges in Delhi NCR 2026: Fees ₹4.5L–22.5L",
+  title: "PGDM Colleges in Delhi NCR 2027: Fees, NIRF Rank & Placements",
   absoluteTitle: true,
-  description: "8 AICTE-approved PGDM colleges in Delhi NCR: MDI, IMI, FORE, BIMTECH, LBSIM, IMT and more. Fees ₹4.5L–₹22.5L, avg packages ₹6.8–26 LPA. Compare cutoffs.",
+  description: "AICTE-approved PGDM colleges in Delhi NCR for 2027: MDI, IMT Ghaziabad, IMI, FORE, Great Lakes, Jaipuria, BIMTECH, LBSIM and JIMS. Official fees (₹10.75L–₹26.55L), NIRF 2025 ranks and placements.",
   path: "/pgdm-colleges-delhi",
-  keywords: ["pgdm colleges Delhi", "post graduate diploma management Delhi", "pgdm vs mba Delhi", "pgdm admission Delhi 2026"],
+  keywords: ["pgdm colleges delhi", "pgdm colleges in delhi ncr", "best pgdm colleges delhi", "pgdm admission delhi 2027", "pgdm fees delhi"],
 })
 
 export const revalidate = 300
 
 const colleges = [
-  { name: "MDI Gurgaon (Management Development Institute)", location: "Sector 17, Gurgaon", naac: "A+", fees: "₹22.5L (2yr)", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
-  { name: "IMI Delhi (International Management Institute)", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L (2yr)", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
-  { name: "FORE School of Management Delhi", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹16.5L (2yr)", placement: "₹12 LPA avg", slug: "fore-school-management-delhi" },
-  { name: "BIMTECH Greater Noida (Birla Institute of Management Technology)", location: "Greater Noida", naac: "A+", fees: "₹9.2L (2yr)", placement: "₹9.2 LPA avg", slug: "bimtech-birla-institute-management-technology-noida" },
-  { name: "LBSIM Delhi (Lal Bahadur Shastri Institute of Management)", location: "Dwarka Sector 7, Delhi", naac: "A", fees: "₹12.5L (2yr)", placement: "₹10.5 LPA avg", slug: "lbsim-lal-bahadur-shastri-institute-management-delhi" },
-  { name: "Jaipuria Institute of Management Noida", location: "Sector 62, Noida", naac: "A", fees: "₹7.5L (2yr)", placement: "₹7.5 LPA avg", slug: "jaipuria-institute-management-noida" },
-  { name: "IMT Ghaziabad (Institute of Management Technology)", location: "Ghaziabad, NCR", naac: "A+", fees: "₹15L (2yr)", placement: "₹13.5 LPA avg", slug: "imt-ghaziabad-institute-management-technology" },
-  { name: "IMS Ghaziabad (University Courses Campus)", location: "NH-9, Ghaziabad", naac: "A", fees: "₹4.5L (2yr)", placement: "₹6.8 LPA avg", slug: "ims-ghaziabad-university-courses-campus" },
+  { name: "MDI Gurgaon", location: "Sector 17, Gurugram", fees: "₹26.55L (2027-29)", placement: "Avg ₹29.5L, median ₹29.0L (2024-26)", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "IMT Ghaziabad", location: "Raj Nagar, Ghaziabad", fees: "About ₹23L incl. hostel (provisional)", placement: "Avg ₹17.64L, median ₹16.5L (2026)", slug: "institute-of-management-technology-ghaziabad" },
+  { name: "IMI New Delhi", location: "Qutab Institutional Area, New Delhi", fees: "₹24.03L (2027-29)", placement: "Median ₹16.61L (2024-25)", slug: "international-management-institute-new-delhi" },
+  { name: "Jaipuria Institute of Management", location: "Sector 62, Noida", fees: "₹16.5L", placement: "Median ₹8.85L (2023-24)", slug: "jaipuria-institute-of-management-noida" },
+  { name: "Great Lakes Gurgaon", location: "Gurugram", fees: "₹13.35L (₹19.82L with hostel)", placement: "Avg ₹12.1L (class of 2026)", slug: "great-lakes-institute-of-management-gurgaon" },
+  { name: "FORE School of Management", location: "Qutab Institutional Area, New Delhi", fees: "₹23.24L", placement: "Avg ₹16.52L, median ₹16.2L (2024-26)", slug: "fore-school-of-management-new-delhi" },
+  { name: "BIMTECH", location: "Greater Noida", fees: "₹14L tuition", placement: "Avg ₹11.1L, median ₹10.5L (2022-24)", slug: "bimtech-greater-noida" },
+  { name: "JIMS Rohini", location: "Sector 5, Rohini, Delhi", fees: "₹10.75L (2026-28)", placement: "Median ₹9.83L (2024-25)", slug: "jims-rohini" },
+  { name: "LBSIM", location: "Sector 11, Dwarka, New Delhi", fees: "See LBSIM fee PDF", placement: "Median ₹12.05L (2023-24)", slug: "lal-bahadur-shastri-institute-of-management-delhi" },
+]
+
+const sources: Source[] = [
+  { label: "NIRF 2025: Management ranking", url: "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html" },
+  { label: "MDI Gurgaon: PGDM admissions", url: "https://www.mdi.ac.in" },
+  { label: "IMI New Delhi: PGDM admission", url: "https://www.imi.edu/delhi/pgdm-admission" },
+  { label: "Great Lakes Gurgaon: PGDM financials", url: "https://www.greatlakes.edu.in/gurgaon/pgdm/fees" },
+  { label: "JIMS Rohini: PGDM", url: "https://www.jimsrohini.org/pgdm.aspx" },
+  { label: "LBSIM: admission brochure 2027", url: "https://media.lbsim.ac.in/media/Admission%20Brochure%202027-3.pdf" },
 ]
 
 const faqs = [
-  { q: "What is the difference between PGDM and MBA in Delhi?", a: "MBA is a university-affiliated degree (from Delhi University or IP University), while PGDM is an AICTE-approved diploma offered by autonomous institutes. PGDM is considered equivalent to MBA for employment and higher education purposes. Top PGDM institutes like MDI Gurgaon and IMI Delhi often outrank many university MBA programs in placements." },
-  { q: "Is PGDM from Delhi colleges recognized?", a: "Yes. AICTE-approved PGDM from institutes like MDI Gurgaon, IMI Delhi, FORE School, and BIMTECH is fully recognized by all employers, government bodies, and for higher education admission. These are considered equivalent to MBA by UGC and AICTE." },
-  { q: "What is the eligibility for PGDM admission in Delhi?", a: "Minimum 50% in graduation (45% for SC/ST) from any recognized university. Must appear in CAT, IPU CET, XAT, CMAT, or MAT. Work experience is not mandatory but is preferred by top institutes like MDI Gurgaon and IMI Delhi." },
-  { q: "What is the average fee for PGDM in Delhi?", a: "PGDM fees in Delhi NCR range from ₹4.5L (IMS Ghaziabad) to ₹22L (MDI Gurgaon) for 2 years. Mid-tier institutes charge ₹7.5–₹10.5L. Premium institutes like MDI and IMT Ghaziabad charge ₹15–₹22L. These fees include tuition but may exclude hostel and study materials." },
-  { q: "Which PGDM specializations are available in Delhi?", a: "Popular PGDM specializations in Delhi: Finance, Marketing, Human Resource Management, Operations Management, Business Analytics, International Business, Supply Chain Management, and Entrepreneurship. Finance and Marketing are the most popular for high-paying careers." },
+  { q: "What is the difference between PGDM and MBA?", a: "An MBA is a degree awarded by a university, such as the MBA at FMS Delhi (University of Delhi). A PGDM is a diploma awarded by an autonomous institute approved by AICTE, such as MDI Gurgaon, IMI or FORE. Many PGDM programmes, for example JIMS Rohini's, also hold AIU equivalence to an MBA, so they are treated on par for jobs and further study." },
+  { q: "Which is the best PGDM college in Delhi NCR?", a: "MDI Gurgaon is the highest-ranked PGDM school in Delhi NCR, at 9th in the NIRF 2025 Management ranking. It is followed by IMT Ghaziabad (30), IMI New Delhi (40), Jaipuria Noida (41), Great Lakes Gurgaon (50), FORE (59), BIMTECH (61) and JIMS Rohini (90)." },
+  { q: "What is the fee for PGDM in Delhi NCR?", a: "Published fees for the full programme range from ₹10.75 lakh at JIMS Rohini (2026-28) to ₹26.55 lakh at MDI Gurgaon (2027-29). IMI charges ₹24.03 lakh, FORE ₹23.24 lakh, IMT Ghaziabad about ₹23 lakh including hostel, Jaipuria Noida ₹16.5 lakh, BIMTECH ₹14 lakh in tuition and Great Lakes Gurgaon ₹13.35 lakh." },
+  { q: "Which entrance exams do PGDM colleges in Delhi accept?", a: "All the institutes on this page accept CAT. Most also accept XAT and GMAT. Jaipuria Noida, BIMTECH and JIMS Rohini also accept CMAT, and Jaipuria and JIMS accept MAT. MDI Gurgaon takes CAT for most programmes and GMAT only for PGDM-IB." },
+  { q: "What is the eligibility for PGDM in Delhi NCR?", a: "Most PGDM schools ask for a bachelor's degree with at least 50% marks, plus a valid entrance score. Some set more: Great Lakes Gurgaon asks for 50% in Class 10, Class 12 and graduation, and MDI asks for 50% in graduation. Final-year students can usually apply." },
+  { q: "Is PGDM good without work experience?", a: "Yes. Most Delhi NCR PGDM schools admit freshers, and some publish their batch mix: FORE's 2024-26 batch was 67% freshers. Work experience usually adds marks in selection; at MDI it is worth 10% at both stages." },
 ]
 
-export default function PgdmCollegesDELHIPage() {
+export default function PgdmCollegesDelhiPage() {
   const faqSchema = generateFAQSchema(faqs.map(f => ({ question: f.q, answer: f.a })))
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: "/" },
@@ -43,7 +58,7 @@ export default function PgdmCollegesDELHIPage() {
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "PGDM colleges in Delhi 2026",
+    name: "PGDM colleges in Delhi NCR 2027",
     numberOfItems: colleges.length,
     itemListElement: colleges.map((c, i) => ({
       "@type": "ListItem",
@@ -60,52 +75,54 @@ export default function PgdmCollegesDELHIPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <SEOLandingPage
         breadcrumb={[{ label: "PGDM colleges in Delhi", href: "/pgdm-colleges-delhi" }]}
-        h1="PGDM colleges in Delhi 2026"
-        subtitle="Explore the best PGDM (Post Graduate Diploma in Management) programs in Delhi. Compare fees, placement packages, specializations, and CAT cutoffs for 2026 admission."
+        h1="PGDM colleges in Delhi NCR 2027"
+        subtitle="AICTE-approved PGDM institutes in Delhi NCR compared by NIRF 2025 rank, the fees each one publishes and its latest placement figures."
         heroStats={[
-          { value: "20+", label: "PGDM Institutes" },
-          { value: "₹3.8L-12L", label: "Program Fees" },
-          { value: "₹24 LPA", label: "Best Avg Placement" },
-          { value: "AICTE", label: "Approved Programs" },
+          { value: "9", label: "Institutes compared" },
+          { value: "₹10.75L–₹26.55L", label: "Published fees" },
+          { value: "NIRF 9", label: "Top rank (MDI)" },
+          { value: "AICTE", label: "Approved" },
         ]}
-        introHeading="PGDM colleges in Delhi: Your Complete Guide for 2026"
+        introHeading="PGDM in Delhi NCR: what to know before you apply"
         introParagraphs={[
-          "PGDM (Post Graduate Diploma in Management) is a 2-year management program offered by AICTE-approved autonomous institutes in Delhi. Unlike university-affiliated MBA programs, PGDM institutes have more flexibility to update curricula, making them often more industry-relevant. Top PGDM institutes in Delhi like MDI Gurgaon have placement records rivaling IIMs in certain specializations.",
-          "The key advantage of PGDM over MBA is industry orientation. PGDM programs in Delhi frequently invite guest faculty from corporate leaders, incorporate live case studies from Delhi's business ecosystem, and structure internships with specific industry partners. This real-world immersion results in higher starting salaries and better career transitions for graduates.",
-          "For 2026 PGDM admissions, candidates need to appear for CAT (November 2025), IPU CET (March 2026), CMAT (January 2026), or XAT (January 2026). Most PGDM institutes in Delhi accept multiple exam scores. Work experience, while not mandatory, significantly strengthens applications to top institutes like MDI Gurgaon and IMI Delhi.",
+          "A PGDM (Post Graduate Diploma in Management) is a two-year programme run by an autonomous institute with AICTE approval, rather than a university degree. Most of Delhi NCR's best-known business schools, including MDI Gurgaon, IMT Ghaziabad, IMI New Delhi and FORE, offer the PGDM. Several also have AIU equivalence to an MBA, which matters if you plan further study or a government job.",
+          "Fees vary widely. For the full programme, JIMS Rohini lists ₹10.75 lakh (2026-28), Great Lakes Gurgaon ₹13.35 lakh before hostel, Jaipuria Noida ₹16.5 lakh, FORE ₹23.24 lakh, IMI ₹24.03 lakh and MDI ₹26.55 lakh (2027-29). Compare these with the median salary each school publishes, not only the average or the highest offer.",
+          "Admission for the 2027 intake is through CAT 2026 (held on 29 November 2026), XAT 2027 (3 January 2027), CMAT 2027 (11 February 2027) or GMAT, depending on the institute. Each school then runs its own interview process and combines the test score with academics, work experience and diversity using its published weightage.",
         ]}
         colleges={colleges}
-        whyHeading="Why Choose PGDM Over MBA in Delhi?"
+        whyHeading="How to compare PGDM colleges in Delhi NCR"
         whyPoints={[
-          { title: "Industry-Updated Curriculum", description: "PGDM institutes can revise curriculum every year without university approval, ensuring students learn relevant skills like business analytics, digital marketing, and ESG management from day one." },
-          { title: "Corporate Faculty Exposure", description: "Top Delhi PGDM institutes bring in CEOs, CFOs, and VPs from Delhi's corporate sector as regular faculty, giving students real-world perspectives unavailable in traditional MBA programs." },
-          { title: "Equivalent to MBA for Jobs", description: "AICTE-approved PGDM is fully equivalent to MBA for all employment purposes, government jobs, and higher education in India and internationally. Employers treat them identically." },
-          { title: "Better Placement Infrastructure", description: "Autonomous PGDM institutes invest heavily in dedicated placement cells, industry advisory boards, and corporate relations teams -- often achieving better placement outcomes than affiliated MBA programs." },
-          { title: "International Exposure", description: "Several Delhi PGDM institutes offer international immersion programs at partner universities in Europe, USA, and Singapore -- a common differentiator from regular MBA programs." },
-          { title: "Smaller Batch Sizes", description: "PGDM batches are typically 60-120 students vs. 300+ in university MBA programs, enabling personalized mentorship, stronger alumni bonds, and better individual placement attention." },
+          { title: "NIRF 2025 rank", description: "MDI 9, IMT Ghaziabad 30, IMI 40, Jaipuria Noida 41, Great Lakes Gurgaon 50, FORE 59, BIMTECH 61, JIMS 90; LBSIM is in the 101–125 band." },
+          { title: "Median salary against total cost", description: "JIMS Rohini's 2024-25 median of ₹9.83 lakh against a ₹10.75 lakh fee, or FORE's 2024-26 median of ₹16.2 lakh against ₹23.24 lakh, tells you more than the highest package." },
+          { title: "Test-score weightage", description: "LBSIM gives the test score 60% of final selection; Jaipuria Noida gives it 45%; MDI gives CAT 35% at the final stage. A strong profile counts for more where the test weight is lower." },
+          { title: "Exams accepted", description: "If you have only CMAT or MAT, your options in this list are Jaipuria Noida, BIMTECH and JIMS Rohini." },
+          { title: "Hostel and other costs", description: "Some fees include hostel and meals (IMT Ghaziabad's provisional fee does); others list hostel separately (Great Lakes adds ₹6.32 lakh, Jaipuria ₹1.65 lakh a year)." },
+          { title: "Batch profile", description: "Schools such as MDI and FORE publish batch profiles. FORE's 2024-26 batch was 67% freshers and 57% women." },
         ]}
-        admissionHeading="PGDM Admission Process in Delhi 2026"
+        admissionHeading="PGDM admission process for 2027"
         admissionSteps={[
-          { step: "1", title: "Select Entrance Exams to Attempt", description: "For PGDM admission in Delhi, attempt CAT (November 2025), IPU CET (March 2026), XAT (January 2026), or CMAT (January 2026). MAT is accepted by mid-tier institutes. Attempt multiple exams to maximize options." },
-          { step: "2", title: "Apply to Shortlisted PGDM Institutes", description: "Applications open from October 2025 for most Delhi PGDM institutes. Fill online applications, pay fees (₹1,000-2,500 per application), and submit SOP, CV, and academic documents." },
-          { step: "3", title: "Get Shortlisted for GDPI Process", description: "Based on entrance scores, institutes shortlist candidates for Group Discussion, Personal Interview, and Written Ability Test (GDPI/WAT). Notifications typically come in January-March 2026." },
-          { step: "4", title: "Attend GD, PI, and WAT Rounds", description: "Prepare thoroughly for GD (current business events, Delhi industry news), PI (HR and domain questions), and WAT (1-page essay on business topics). MDI Gurgaon and FLAME are highly competitive." },
-          { step: "5", title: "Receive Offer Letter & Confirm Admission", description: "Merit list released March-April 2026. Accept offer within deadline, pay first semester fees, and arrange accommodation. Orientation typically starts in June 2026." },
+          { step: "1", title: "Take an accepted exam", description: "CAT 2026 (29 November 2026), XAT 2027 (3 January 2027), CMAT 2027 (11 February 2027) or GMAT." },
+          { step: "2", title: "Apply to each institute", description: "Every institute has its own form and fee; for example ₹3,000 at MDI, ₹2,500 at IMI, ₹1,000 at Jaipuria Noida and ₹2,200 plus GST at LBSIM." },
+          { step: "3", title: "Shortlisting", description: "Institutes shortlist on test score, academics, work experience and diversity." },
+          { step: "4", title: "Interview rounds", description: "Expect some mix of group discussion, written test, extempore, case analysis and personal interview between January and April 2027." },
+          { step: "5", title: "Offer and first instalment", description: "Read the fee schedule and refund policy before you pay. Programmes usually start in June or July." },
         ]}
         faqs={faqs}
-        ctaHeading="Find the Best PGDM Program in Delhi for Your Profile"
-        ctaSubtext="Get expert guidance on choosing between MBA and PGDM in Delhi. Our counsellors will match your CAT/IPU CET scores with the best management programs available."
-      relatedGuides={[
-        { label: "Best MBA colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-        { label: "Top 10 MBA Colleges — Ranked", href: "/mba-colleges-delhi", icon: "" },
-        { label: "MBA Placement Guide — LPA Stats", href: "/mba-colleges-delhi-placement", icon: "" },
-        { label: "Low Fees MBA colleges in Delhi", href: "/low-fees-mba-colleges-delhi", icon: "" },
-        { label: "MBA Scholarships in Delhi", href: "/mba-colleges-delhi-scholarship", icon: "" },
-        { label: "CAT Score colleges in Delhi", href: "/cat-colleges-delhi", icon: "" },
-        { label: "Admission Without CAT (IPU CET)", href: "/mba-admission-delhi-without-cat", icon: "" },
-      ]}
+        ctaHeading="Find the right PGDM for your score and budget"
+        ctaSubtext="Talk to a counsellor about which Delhi NCR PGDM schools fit your exam score, academics and budget."
+        relatedGuides={[
+          { label: "MBA colleges in Delhi NCR", href: "/mba-colleges-delhi", icon: "" },
+          { label: "PGDM vs MBA", href: "/pgdm-vs-mba-delhi", icon: "" },
+          { label: "CAT colleges in Delhi", href: "/cat-colleges-delhi", icon: "" },
+          { label: "XAT colleges in Delhi NCR", href: "/xat-colleges-delhi-ncr", icon: "" },
+          { label: "MBA placements in Delhi", href: "/mba-colleges-delhi-placement", icon: "" },
+          { label: "Low fees MBA colleges in Delhi", href: "/low-fees-mba-colleges-delhi", icon: "" },
+          { label: "MBA admission without CAT", href: "/mba-admission-delhi-without-cat", icon: "" },
+        ]}
       />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-12">
+        <ContentTrust updated={LAST_CHECKED} sources={sources} />
+      </div>
     </>
   )
 }
-

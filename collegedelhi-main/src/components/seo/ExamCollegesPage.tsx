@@ -6,6 +6,7 @@ import { generateBreadcrumbSchema, generateFAQSchema, generateItemListSchema } f
 import { admissionYear, lpa } from "@/lib/text"
 import LeadCapture from "@/components/leads/LeadCapture"
 import PageContent from "@/components/seo/PageContent"
+import ContentTrust from "@/components/seo/ContentTrust"
 
 type College = {
   slug: string; name: string; city?: string; type?: string; naac_grade?: string; nirf_rank?: number | null
@@ -94,7 +95,7 @@ export default async function ExamCollegesPage({ exam, path, heading, about, exa
               </Link>
             )
           })}
-          <p className="text-xs text-gray-500 pt-2">Fees, packages and accepted exams change every year. Check the college&apos;s official admission page before you apply.</p>
+          <ContentTrust updated={new Date().toISOString().slice(0, 10)} className="mt-2" />
           <div className="flex flex-wrap gap-2 pt-2 text-sm">
             {examPage && <Link href={examPage} className="px-3 py-1.5 rounded-full border border-gray-200 bg-white hover:border-orange-300">{exam} exam: dates and pattern</Link>}
             <Link href="/mba-admission-delhi-without-cat" className="px-3 py-1.5 rounded-full border border-gray-200 bg-white hover:border-orange-300">MBA without CAT</Link>

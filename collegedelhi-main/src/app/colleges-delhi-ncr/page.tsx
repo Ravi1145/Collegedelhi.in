@@ -25,9 +25,9 @@ export const revalidate = 300
 const colleges = [
   { name: "IIT Delhi — Indian Institute of Technology", city: "Delhi (Hauz Khas)", naac: "A++", nirf: 2, fees: "₹2.24L/yr", streams: "B.Tech, M.Tech, MBA (DMS)", slug: "iit-delhi", highlight: "NIRF #2 India | ₹28 LPA avg | JEE Advanced", type: "Government" },
   { name: "AIIMS Delhi — All India Institute of Medical Sciences", city: "Delhi (Ansari Nagar)", naac: "A++", nirf: 1, fees: "₹1,628/yr (MBBS)", streams: "MBBS, MD, B.Sc Nursing", slug: "aiims-delhi", highlight: "India's #1 Medical College | NEET top 50 AIR", type: "Government" },
-  { name: "FMS Delhi — Faculty of Management Studies, DU", city: "Delhi (North Campus)", naac: "A++", nirf: null, fees: "₹2.43L (MBA total)", streams: "MBA, Executive MBA", slug: "fms-delhi", highlight: "India's Best MBA ROI | ₹32 LPA avg | CAT 98+", type: "Government" },
+  { name: "FMS Delhi — Faculty of Management Studies, DU", city: "Delhi (North Campus)", naac: "A++", nirf: null, fees: "₹2.8L (MBA total)", streams: "MBA, Executive MBA", slug: "fms-delhi", highlight: "India's Best MBA ROI | ₹32 LPA avg | CAT 98+", type: "Government" },
   { name: "DTU — Delhi Technological University", city: "Delhi (Rohini)", naac: "A+", nirf: 36, fees: "₹1.5L/yr", streams: "B.Tech, M.Tech, MBA", slug: "dtu-delhi", highlight: "Best Value Engineering | ₹17 LPA avg | JEE Main", type: "Government" },
-  { name: "MDI Gurgaon — Management Development Institute", city: "Gurugram", naac: "A", nirf: 9, fees: "₹22.5L (total)", streams: "PGPM (MBA), PGP-HRM", slug: "mdi-gurgaon-management-development-institute", highlight: "NIRF #9 MBA | ₹26 LPA avg | Corporate Hub", type: "Autonomous" },
+  { name: "MDI Gurgaon — Management Development Institute", city: "Gurugram", naac: "A", nirf: 9, fees: "₹26.55L (total)", streams: "PGPM (MBA), PGP-HRM", slug: "mdi-gurgaon-management-development-institute", highlight: "NIRF #9 MBA | ₹26 LPA avg | Corporate Hub", type: "Autonomous" },
   { name: "NSUT — Netaji Subhas University of Technology", city: "Delhi (Dwarka)", naac: "A+", nirf: 57, fees: "₹1.4L/yr", streams: "B.Tech, M.Tech, BBA", slug: "nsut-delhi", highlight: "Best for CS/IT | ₹14 LPA avg | JAC Delhi", type: "Government" },
   { name: "IIIT Delhi — Indraprastha Institute of Information Technology", city: "Delhi (Okhla)", naac: "A+", nirf: 87, fees: "₹3.5L/yr", streams: "B.Tech (CSE/ECE/AI), M.Tech, PhD", slug: "indraprastha-institute-of-information-technology-delhi", highlight: "Research Powerhouse | ₹22 LPA avg CSE", type: "Autonomous" },
   { name: "Miranda House — University of Delhi", city: "Delhi (North Campus)", naac: "A+", nirf: 1, fees: "₹22K/yr", streams: "BA, B.Sc (Women only)", slug: "miranda-house", highlight: "NIRF #1 College India | CUET", type: "Government" },
@@ -43,7 +43,7 @@ const colleges = [
 const faqs = [
   {
     question: "Which is the best college in Delhi NCR in 2026?",
-    answer: "IIT Delhi is the best overall college in Delhi NCR — NIRF #2 in India with ₹28 LPA average placement. By stream: AIIMS Delhi for medical (India's #1), FMS Delhi for MBA (₹32 LPA avg at just ₹2.43L fees), DTU for value engineering, MDI Gurgaon for private MBA (NIRF #9), and Miranda House for arts & science (NIRF #1 college). The NCR region uniquely has India's top college in almost every stream.",
+    answer: "IIT Delhi is the best overall college in Delhi NCR — NIRF #2 in India with ₹28 LPA average placement. By stream: AIIMS Delhi for medical (India's #1), FMS Delhi for MBA (₹32 LPA avg at just ₹2.8L fees), DTU for value engineering, MDI Gurgaon for private MBA (NIRF #9), and Miranda House for arts & science (NIRF #1 college). The NCR region uniquely has India's top college in almost every stream.",
   },
   {
     question: "What are the top 10 colleges in Delhi NCR 2026?",
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     question: "What are the fees of colleges in Delhi NCR 2026?",
-    answer: "Delhi NCR college fees 2026 vary hugely by type: Government Delhi colleges — AIIMS MBBS ₹1,628/yr, DU colleges ₹22K–30K/yr, DTU/NSUT ₹1.4L–1.5L/yr, IIT Delhi ₹2.24L/yr. Private NCR universities — Galgotias/Sharda ₹1L–2.5L/yr, Amity/Bennett ₹2.5L–5L/yr. MBA — FMS ₹2.43L total (government) vs MDI ₹22.5L and IMT Ghaziabad ₹19.5L (private). Government college seats via entrance exams offer 5–10x cheaper education.",
+    answer: "Delhi NCR college fees 2026 vary hugely by type: Government Delhi colleges — AIIMS MBBS ₹1,628/yr, DU colleges ₹22K–30K/yr, DTU/NSUT ₹1.4L–1.5L/yr, IIT Delhi ₹2.24L/yr. Private NCR universities — Galgotias/Sharda ₹1L–2.5L/yr, Amity/Bennett ₹2.5L–5L/yr. MBA — FMS ₹2.8L total (government) vs MDI ₹26.55L and IMT Ghaziabad ₹19.5L (private). Government college seats via entrance exams offer 5–10x cheaper education.",
   },
   {
     question: "Which entrance exams are needed for Delhi NCR colleges in 2026?",

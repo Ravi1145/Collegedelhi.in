@@ -410,7 +410,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "mdi-gurgaon",
-    "title": "MDI Gurgaon 2026: ₹22.5L Fees, ₹26 LPA Avg, 97%ile Cutoff",
+    "title": "MDI Gurgaon 2026: ₹26.55L Fees, ₹26 LPA Avg, 97%ile Cutoff",
     "category": "location"
   },
   {
@@ -425,7 +425,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "mba-colleges-delhi",
-    "title": "10 Best MBA Colleges in Delhi 2026: Fees ₹2.4L–22.5L",
+    "title": "10 Best MBA Colleges in Delhi 2026: Fees ₹2.8L–26.55L",
     "category": "mba"
   },
   {
@@ -450,7 +450,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "mba-colleges-gurgaon",
-    "title": "6 Best MBA Colleges in Gurgaon 2026: Fees ₹2.8L–22.5L",
+    "title": "6 Best MBA Colleges in Gurgaon 2026: Fees ₹2.8L–26.55L",
     "category": "mba"
   },
   {
@@ -460,7 +460,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "mba-in-hr-delhi",
-    "title": "6 Best MBA HR Colleges in Delhi NCR 2026: Fees ₹2.4L–22L",
+    "title": "6 Best MBA HR Colleges in Delhi NCR 2026: Fees ₹2.8L–22L",
     "category": "mba"
   },
   {
@@ -515,12 +515,12 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "part-time-mba-delhi",
-    "title": "6 Part-Time & Weekend MBA Colleges in Delhi 2026: ₹2.4L+",
+    "title": "6 Part-Time & Weekend MBA Colleges in Delhi 2026: ₹2.8L+",
     "category": "mba"
   },
   {
     "slug": "private-mba-colleges-delhi",
-    "title": "6 Private MBA Colleges in Delhi NCR 2026: Fees ₹2.8L–22.5L",
+    "title": "6 Private MBA Colleges in Delhi NCR 2026: Fees ₹2.8L–26.55L",
     "category": "mba"
   },
   {
@@ -535,7 +535,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "pgdm-colleges-delhi",
-    "title": "8 Best PGDM Colleges in Delhi NCR 2026: Fees ₹4.5L–22.5L",
+    "title": "8 Best PGDM Colleges in Delhi NCR 2026: Fees ₹4.5L–26.55L",
     "category": "mba"
   },
   {
@@ -555,7 +555,7 @@ export const GUIDE_INDEX: GuideIndexItem[] = [
   },
   {
     "slug": "fms-delhi",
-    "title": "FMS Delhi MBA 2026: ₹2.43L Fees, ₹32 LPA Avg, CAT 99+%ile",
+    "title": "FMS Delhi MBA 2026: ₹2.8L Fees, ₹32 LPA Avg, CAT 99+%ile",
     "category": "mba"
   },
   {

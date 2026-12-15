@@ -34,7 +34,7 @@ export const revalidate = 300
 const colleges = [
   { name: "LBSIM Delhi — PGDM Information Management (IT Focus)", location: "Plot No. 11/7, Sector-11, Dwarka, New Delhi", naac: "A", fees: "₹12.5L total", placement: "₹11 LPA avg", slug: "lbsim-pgdm-information-management-delhi" },
   { name: "IMI Delhi — PGDM with IT & Systems Electives", location: "Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
-  { name: "MDI Gurgaon — PGDM with IT Management Electives", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹22.5L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "MDI Gurgaon — PGDM with IT Management Electives", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹26.55L total", placement: "₹26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "Amity University Noida — MBA Information Technology", location: "Sector 125, Noida (Delhi NCR)", naac: "A+", fees: "₹4.5L per year", placement: "₹8 LPA avg", slug: "amity-university-noida-mba-information-technology" },
   { name: "FORE School — PGDM Big Data Analytics (Tech Management Focus)", location: "B-18, Qutab Institutional Area, New Delhi", naac: "A+", fees: "₹16.5L total", placement: "₹13 LPA avg", slug: "fore-school-of-management-pgdm-bda-delhi" },
   { name: "IP University (USMS) — MBA with IT Specialization", location: "Dwarka Campus, New Delhi", naac: "A+", fees: "₹1.8L per year", placement: "₹6 LPA avg", slug: "usms-ggsipu-university-school-management-studies-delhi" },
@@ -104,7 +104,7 @@ export default function MBAITDelhiPage() {
         ]}
         admissionHeading="MBA IT Admission Process Delhi 2026"
         admissionSteps={[
-          { step: "1", title: "Choose Programme by Budget & CAT Score", description: "CAT 95+ %ile → MDI Gurgaon PGDM (₹22.5L, IT management electives, ₹26 LPA avg). CAT 82–87 %ile → IMI Delhi PGDM (₹22L, IT electives, ₹17 LPA avg). CAT 80–85 %ile → FORE BDA (₹16.5L, tech analytics, ₹13 LPA avg). CAT 70–75 %ile → LBSIM PGDM-IM (₹12.5L, dedicated IT management, ₹11 LPA avg). Budget priority → Amity MBA-IT (₹4.5L/year, NAAC A+, ₹8 LPA avg) or USMS IP University (₹1.8L/year, ₹6 LPA avg). For working IT professionals: Great Lakes PGPM (1-year, Gurgaon campus) at ₹11.5L total." },
+          { step: "1", title: "Choose Programme by Budget & CAT Score", description: "CAT 95+ %ile → MDI Gurgaon PGDM (₹26.55L, IT management electives, ₹26 LPA avg). CAT 82–87 %ile → IMI Delhi PGDM (₹22L, IT electives, ₹17 LPA avg). CAT 80–85 %ile → FORE BDA (₹16.5L, tech analytics, ₹13 LPA avg). CAT 70–75 %ile → LBSIM PGDM-IM (₹12.5L, dedicated IT management, ₹11 LPA avg). Budget priority → Amity MBA-IT (₹4.5L/year, NAAC A+, ₹8 LPA avg) or USMS IP University (₹1.8L/year, ₹6 LPA avg). For working IT professionals: Great Lakes PGPM (1-year, Gurgaon campus) at ₹11.5L total." },
           { step: "2", title: "Apply to LBSIM PGDM-IM", description: "LBSIM PGDM-IM 2026: Apply at lbsim.ac.in (December 2025–March 2026). Accepts CAT, XAT, CMAT, MAT, GMAT. Indicate PGDM-IM preference in application (both PGDM and PGDM-IM have same application — preference selected at form submission). Shortlisting criteria: entrance score 50% + academic record 30% + work experience 20%. BTech/BCA graduates preferred for PGDM-IM; engineering background given additional weight in shortlisting." },
           { step: "3", title: "IT-Focused Personal Interview Preparation", description: "MBA IT Personal Interview at Delhi B-schools: 'Why IT Management?' — prepare with a specific example from work or projects where technology and business intersected. Know current IT trends: Cloud (AWS, Azure, GCP), AI/ML in enterprise, Digital Payments (UPI, RuPay), Cybersecurity regulations (DPDP Act 2023), IT outsourcing market. For LBSIM PGDM-IM: expect questions on ERP systems, IT project lifecycle, and agile methodology basics. For IMI/MDI: broader technology strategy questions." },
           { step: "4", title: "Learn Basic IT Tools Before Joining", description: "Before MBA IT starts (June–July 2026): complete these free foundations — Excel Advanced (pivot tables, VLOOKUP, basic VBA — critical for all management roles), SQL Basics (Mode Analytics tutorial, 4 hours — query databases, understand joins), and Project Management basics (PMI's free PMP Overview, or Coursera Google Project Management Certificate). These three tools are used in 80% of IT management roles — starting with them learned saves valuable time in Semester 1." },
@@ -115,10 +115,10 @@ export default function MBAITDelhiPage() {
         ctaSubtext="Tell us your background (BTech / BCA / Commerce), CAT score, and target role (IT consulting / product management / ERP) — our counsellors will recommend the best MBA IT programme in Delhi NCR."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "LBSIM Delhi — PGDM", href: "/lbsim-delhi", icon: "" },
+          { label: "LBSIM Delhi — PGDM", href: "/colleges/lal-bahadur-shastri-institute-of-management-delhi", icon: "" },
           { label: "MBA in Business Analytics Delhi", href: "/mba-in-business-analytics-delhi", icon: "" },
-          { label: "FORE School of Management Delhi", href: "/fore-school-management-delhi", icon: "" },
-          { label: "IMT Ghaziabad — PGDM", href: "/imt-ghaziabad", icon: "" },
+          { label: "FORE School of Management Delhi", href: "/colleges/fore-school-of-management-new-delhi", icon: "" },
+          { label: "IMT Ghaziabad — PGDM", href: "/colleges/institute-of-management-technology-ghaziabad", icon: "" },
           { label: "MBA Colleges Noida", href: "/mba-colleges-noida", icon: "" },
           { label: "MBA Colleges Greater Noida", href: "/mba-colleges-greater-noida", icon: "" },
           { label: "PGDM Colleges Delhi", href: "/pgdm-colleges-delhi", icon: "" },

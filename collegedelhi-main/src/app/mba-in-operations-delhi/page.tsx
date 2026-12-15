@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site"
 export const generateMetadata = staticMetadata({
   title: "6 Best MBA Operations Colleges in Delhi 2026: ₹7–32 LPA Avg",
   absoluteTitle: true,
-  description: "6 MBA Operations & Supply Chain colleges in Delhi NCR: FMS, MDI, IMI, FORE, BIMTECH, Amity. Fees ₹2.4L–₹22.5L total, avg packages ₹7–32 LPA.",
+  description: "6 MBA Operations & Supply Chain colleges in Delhi NCR: FMS, MDI, IMI, FORE, BIMTECH, Amity. Fees ₹2.8L–₹26.55L total, avg packages ₹7–32 LPA.",
   path: "/mba-in-operations-delhi",
   keywords: [
     "mba in operations management delhi",
@@ -27,8 +27,8 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi — MBA (Operations Elective)", location: "University Enclave, North Delhi", naac: "A++", fees: "Rs2.43L total", placement: "Rs32 LPA avg", slug: "fms-delhi" },
-  { name: "MDI Gurgaon — PGDM (Operations & SCM)", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "Rs22.5L total", placement: "Rs26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
+  { name: "FMS Delhi — MBA (Operations Elective)", location: "University Enclave, North Delhi", naac: "A++", fees: "Rs2.8L total", placement: "Rs32 LPA avg", slug: "fms-delhi" },
+  { name: "MDI Gurgaon — PGDM (Operations & SCM)", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "Rs26.55L total", placement: "Rs26 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
   { name: "IMI Delhi — PGDM (Operations Management)", location: "Qutab Institutional Area, New Delhi", naac: "A+", fees: "Rs22L total", placement: "Rs17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "FORE School — PGDM (Operations)", location: "B-18, Qutab Institutional Area, Delhi", naac: "A", fees: "Rs16.5L total", placement: "Rs12 LPA avg", slug: "fore-school-of-management-delhi" },
   { name: "BIMTECH Greater Noida — PGDM (Operations)", location: "Knowledge Park, Greater Noida", naac: "A", fees: "Rs9.5L total", placement: "Rs10 LPA avg", slug: "bimtech-birla-institute-management-technology-noida" },
@@ -36,7 +36,7 @@ const colleges = [
 ]
 
 const faqs = [
-  { q: "Which is the best college for MBA Operations in Delhi?", a: "MDI Gurgaon is the best for MBA Operations and Supply Chain in Delhi NCR — NIRF #9, NAAC A+, Rs26 LPA average placement. Amazon, Flipkart, Maersk, and McKinsey Operations Practice recruit from MDI. FMS Delhi (Rs2.43L total fees) is the best overall MBA with excellent Operations electives delivering Rs32 LPA avg. For lower CAT scores: BIMTECH Greater Noida (75+ percentile, Rs9.5L) has a strong PGDM Operations programme." },
+  { q: "Which is the best college for MBA Operations in Delhi?", a: "MDI Gurgaon is the best for MBA Operations and Supply Chain in Delhi NCR — NIRF #9, NAAC A+, Rs26 LPA average placement. Amazon, Flipkart, Maersk, and McKinsey Operations Practice recruit from MDI. FMS Delhi (Rs2.8L total fees) is the best overall MBA with excellent Operations electives delivering Rs32 LPA avg. For lower CAT scores: BIMTECH Greater Noida (75+ percentile, Rs9.5L) has a strong PGDM Operations programme." },
   { q: "What is the salary after MBA Operations in Delhi?", a: "Average salary after MBA Operations from Delhi colleges 2024: MDI Gurgaon Rs22-26 LPA avg. IMI Delhi Rs12-14 LPA. FORE School Rs12 LPA. BIMTECH Rs9-10 LPA. Top roles: Supply Chain Head (e-commerce) Rs18-30 LPA. Logistics Director Rs20-35 LPA. Operations Consultant (McKinsey/BCG/Kearney) Rs20-40 LPA. Amazon, Flipkart, Maersk, Mahindra Logistics, and DHL actively hire MBA Operations from Delhi colleges." },
   { q: "What jobs after MBA Operations in Delhi?", a: "MBA Operations career options in Delhi NCR 2026: Supply Chain Manager (Amazon, Flipkart) Rs12-22 LPA. Procurement Manager (L&T, BHEL, Maruti) Rs10-18 LPA. Operations Consultant (McKinsey, BCG, Kearney) Rs15-25 LPA. Plant Manager (Hero MotoCorp, Maruti, Samsung) Rs12-20 LPA. Logistics Manager (DHL, FedEx, Maersk) Rs10-18 LPA. Delhi NCR has India's largest e-commerce operations and manufacturing hub." },
   { q: "What CAT cutoff for MBA Operations Delhi 2026?", a: "CAT 2026 cutoffs: MDI Gurgaon — 92-97 percentile. FMS Delhi — 99+ percentile. IMI Delhi — 85-90 percentile. FORE School — 80-85 percentile. BIMTECH Greater Noida — 72-78 percentile. Amity Noida — own AUAT test. Engineering background is an advantage for Operations — quantitative strength and process-thinking are tested in GD-PI." },
@@ -77,7 +77,7 @@ export default function MBAOperationsDelhiPage() {
         subtitle="MBA in Operations Management covers Supply Chain, Logistics, Procurement, Manufacturing, and Project Management. Delhi NCR is India's largest e-commerce operations and manufacturing hub. MDI Gurgaon, IMI Delhi, FORE, and BIMTECH place students at Rs7-26 LPA in Operations roles."
         heroStats={[
           { value: "12+", label: "MBA Operations Colleges NCR" },
-          { value: "Rs2.43L-Rs22.5L", label: "Total Fees Range" },
+          { value: "Rs2.8L-Rs26.55L", label: "Total Fees Range" },
           { value: "Rs26 LPA", label: "MDI Gurgaon Avg Placement" },
           { value: "Rs40 LPA", label: "Top Operations Consultant" },
         ]}
@@ -110,8 +110,8 @@ export default function MBAOperationsDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and target sector (E-commerce / Manufacturing / Consulting) — we'll shortlist the best MBA Operations college in Delhi NCR for your profile."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in Marketing Delhi", href: "/mba-in-marketing-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },

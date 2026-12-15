@@ -5,6 +5,9 @@ import { admissionYear } from "@/lib/text"
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/seo"
 import { getAllColleges, getAllBlogs } from "@/lib/db"
 import ExamProfile from "@/components/exams/ExamProfile"
+import ContentTrust from "@/components/seo/ContentTrust"
+import EditorialGuide from "@/components/seo/EditorialGuide"
+import { getGuide } from "@/lib/editorial"
 import { fetchRecord } from "@/lib/backend"
 
 interface Props { params: Promise<{ slug: string }> }
@@ -19,7 +22,12 @@ export async function generateStaticParams() {
 // ExamProfile reads the raw backend document (importantDates, faqs, syllabus...), so fetch that directly.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 async function fetchExam(slug: string): Promise<any | null> {
-  return fetchRecord(`/exams/${encodeURIComponent(slug)}`)
+  const exam = await fetchRecord(`/exams/${encodeURIComponent(slug)}`)
+  if (exam && !exam.cycleYear) {
+    const guide = await getGuide("exams", slug)
+    if (guide?.cycleYear) exam.cycleYear = guide.cycleYear
+  }
+  return exam
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -27,6 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const exam = await fetchExam(slug)
   if (!exam) return {}
   return pageMeta({
+    keepYears: !!exam.cycleYear,
     exact: { title: !!exam.meta_title, description: !!exam.meta_desc },
     title: exam.meta_title || `${exam.name} ${exam.cycleYear || admissionYear()} — Dates, Eligibility & Colleges`,
     description: exam.meta_desc || `${exam.fullName || exam.name} ${exam.cycleYear || admissionYear()}: Eligibility, exam dates, syllabus overview, and top Delhi colleges accepting ${exam.name}.`,
@@ -85,11 +94,28 @@ export default async function ExamDetailPage({ params }: Props) {
         { question: `Which Delhi colleges accept ${exam.name} scores?`, answer: acceptingNames.length > 0 ? `Top Delhi colleges accepting ${exam.name}: ${acceptingNames.join(", ")}.` : `Many top Delhi colleges accept ${exam.name} scores. Check each college's admission page for details.` },
       ]
 
+  const guide = await getGuide("exams", slug)
+  const seen = new Set(faqs.map((f) => f.question.trim().toLowerCase()))
+  const allFaqs = [...faqs, ...(guide?.faqs ?? []).filter((f) => !seen.has(f.q.trim().toLowerCase())).map((f) => ({ question: f.q, answer: f.a }))]
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFAQSchema(faqs)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateFAQSchema(allFaqs)) }} />
       <ExamProfile exam={exam} featuredColleges={featuredColleges} latestBlogs={latestBlogs} />
+      <div className="bg-surface"><div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+        {guide && (
+          <div className="mb-6">
+            <h2 className="mb-4 text-xl font-extrabold text-gray-900 sm:text-2xl">{exam.name}: complete guide</h2>
+            <EditorialGuide guide={guide} faqSchema={false} />
+          </div>
+        )}
+        <ContentTrust
+          updated={guide?.lastChecked ?? (exam as { updatedAt?: string }).updatedAt}
+          author={guide?.author}
+          sources={[...(guide?.sources ?? []), ...(exam.officialWebsite ? [{ label: `${exam.conductedBy || exam.name} official website`, url: exam.officialWebsite }] : [])]}
+        />
+      </div></div>
     </>
   )
 }

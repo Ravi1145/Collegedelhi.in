@@ -39,7 +39,7 @@ export default function TopPlacementPage() {
   const faqSchema = generateFAQSchema(faqs.map(f => ({ question: f.q, answer: f.a })))
   const itemList = generateItemListSchema([
     { name: "IIT Delhi", url: "/iit-delhi", description: "₹25 LPA avg BTech, ₹2.5 Cr highest" },
-    { name: "FMS Delhi", url: "/fms-delhi", description: "₹32 LPA avg MBA, ₹75 LPA highest" },
+    { name: "FMS Delhi", url: "/colleges/faculty-of-management-studies-delhi", description: "₹32 LPA avg MBA, ₹75 LPA highest" },
     { name: "DTU Delhi", url: "/dtu-delhi", description: "₹18 LPA avg BTech, ₹72 LPA highest" },
     { name: "IIIT Delhi", url: "/colleges/indraprastha-institute-of-information-technology-delhi", description: "₹20 LPA avg BTech, ₹1.2 Cr highest" },
     { name: "NSUT Delhi", url: "/colleges/nsut-delhi", description: "₹16 LPA avg BTech, ₹65 LPA highest" },
@@ -68,10 +68,10 @@ export default function TopPlacementPage() {
         ]}
         colleges={[
           { name: "IIT Delhi (BTech + MBA)", location: "South Delhi", naac: "A++", fees: "₹2.2L/yr", placement: "₹25 LPA avg · ₹2.5 Cr highest", slug: "iit-delhi" },
-          { name: "FMS Delhi — MBA", location: "North Campus, Delhi", naac: "A+", fees: "₹2.43L total (govt)", placement: "₹32 LPA avg · ₹75 LPA highest", slug: "fms-delhi" },
+          { name: "FMS Delhi — MBA", location: "North Campus, Delhi", naac: "A+", fees: "₹2.8L total (govt)", placement: "₹32 LPA avg · ₹75 LPA highest", slug: "fms-delhi" },
           { name: "IIIT Delhi — BTech", location: "South Delhi", naac: "A+", fees: "₹2.5–3L/yr", placement: "₹20 LPA avg · ₹1.2 Cr highest", slug: "indraprastha-institute-of-information-technology-delhi" },
           { name: "DTU Delhi — BTech", location: "North Delhi", naac: "A+", fees: "₹1.5–2L/yr", placement: "₹18 LPA avg · ₹72 LPA highest", slug: "dtu-delhi" },
-          { name: "MDI Gurgaon — PGPM", location: "Gurugram", naac: "A", fees: "₹22.5L total", placement: "₹26 LPA avg · ₹73 LPA highest", slug: "mdi-gurgaon-management-development-institute" },
+          { name: "MDI Gurgaon — PGPM", location: "Gurugram", naac: "A", fees: "₹26.55L total", placement: "₹26 LPA avg · ₹73 LPA highest", slug: "mdi-gurgaon-management-development-institute" },
           { name: "NSUT Delhi — BTech", location: "Dwarka", naac: "A+", fees: "₹1.5–2L/yr", placement: "₹16 LPA avg · ₹65 LPA highest", slug: "nsut-delhi" },
           { name: "IMT Ghaziabad — PGDM", location: "Ghaziabad NCR", naac: "A+", fees: "₹17–22L total", placement: "₹14.5 LPA avg · ₹40 LPA highest", slug: "imt-ghaziabad" },
           { name: "IMI Delhi — PGDM", location: "South Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg · ₹42 LPA highest", slug: "imi-delhi-international-management-institute" },
@@ -111,7 +111,7 @@ export const generateMetadata = staticMetadata({
 export const revalidate = 300
 
 const colleges = [
-  { name: "FMS Delhi - MBA", location: "North Campus, Delhi", naac: "A+", fees: "₹2.43L total (2yr)", placement: "Strong placement record — McKinsey, BCG, Goldman Sachs", slug: "fms-delhi" },
+  { name: "FMS Delhi - MBA", location: "North Campus, Delhi", naac: "A+", fees: "₹2.8L total (2yr)", placement: "Strong placement record — McKinsey, BCG, Goldman Sachs", slug: "fms-delhi" },
   { name: "MDI Gurgaon - MBA", location: "Sector 57, Gurgaon", naac: "A+", fees: "Check official MDI notification", placement: "Strong placement record", slug: "mdi-gurgaon-management-development-institute" },
   { name: "DTU - Engineering", location: "Rohini, Delhi", naac: "A+", fees: "Government fee structure", placement: "Strong placement record", slug: "dtu-delhi" },
   { name: "IIIT Delhi - Engineering", location: "Okhla, Delhi", naac: "A", fees: "Government fee structure", placement: "Strong placement record, CS/AI focus", slug: "indraprastha-institute-of-information-technology-delhi" },
@@ -121,7 +121,7 @@ const colleges = [
 
 const faqs = [
   { q: "Which college in Delhi has the best placement for engineering?", a: "DTU, NSUT, and IIIT Delhi have strong engineering placement records among Delhi government colleges. Check each institution's official placement report for current-year statistics rather than relying on past-year figures." },
-  { q: "Which MBA college in Delhi has the highest placement package?", a: "FMS Delhi (Faculty of Management Studies, Delhi University) is widely regarded for its strong MBA placements with top recruiters including McKinsey, BCG, and Goldman Sachs, combined with India's lowest MBA fees (~₹2.4L total). It has no connection to Symbiosis. MDI Gurgaon is a separate, highly-ranked private MBA institute in the NCR region." },
+  { q: "Which MBA college in Delhi has the highest placement package?", a: "FMS Delhi (Faculty of Management Studies, Delhi University) is widely regarded for its strong MBA placements with top recruiters including McKinsey, BCG, and Goldman Sachs, combined with India's lowest MBA fees (~₹2.8L total). It has no connection to Symbiosis. MDI Gurgaon is a separate, highly-ranked private MBA institute in the NCR region." },
   { q: "Which companies recruit from Delhi colleges?", a: "Top engineering recruiters at government colleges in Delhi include major tech and core engineering firms. Top MBA recruiters at FMS Delhi include McKinsey, BCG, and Goldman Sachs. Check each institution's official placement report for the current year's exact recruiter list." },
   { q: "What is the average placement package across Delhi colleges?", a: "Placement packages vary significantly by institution and stream. Always check each college's official, current-year placement report rather than relying on aggregated estimates, which can be outdated or inaccurate." },
   { q: "Is placement guaranteed in Delhi colleges?", a: "No college legally guarantees 100% placement. Government colleges like DTU, NSUT, and FMS Delhi have historically strong placement records, but exact rates vary by year and batch. Not all students participate in campus placements — some pursue higher education (CAT for MBA, GATE for MTech, MS abroad)." },
@@ -164,7 +164,7 @@ export default function TopPlacementCollegesDELHIPage() {
         introHeading="Top Placement colleges in Delhi: Data-Driven Rankings 2026"
         introParagraphs={[
           "Placement outcomes are the ultimate measure of a college's real value. This guide ranks Delhi colleges strictly by placement data: average package, median package, highest package, placement rate (%), and recruiter quality. Data is sourced from official placement brochures, LinkedIn verification, and CollegeDelhi alumni network surveys for the 2024-2026 batch.",
-          "Delhi's top placement colleges span two distinct categories: MBA colleges led by FMS Delhi and MDI Gurgaon (₹24-32 LPA average), and engineering colleges led by DTU Delhi and NSUT (₹7.5-12 LPA average). Understanding which category has better ROI for your investment is crucial -- a ₹2.43L MBA at FMS Delhi with ₹32 LPA average yields better ROI than a ₹4.8L engineering degree at DTU Delhi in pure financial terms.",
+          "Delhi's top placement colleges span two distinct categories: MBA colleges led by FMS Delhi and MDI Gurgaon (₹24-32 LPA average), and engineering colleges led by DTU Delhi and NSUT (₹7.5-12 LPA average). Understanding which category has better ROI for your investment is crucial -- a ₹2.8L MBA at FMS Delhi with ₹32 LPA average yields better ROI than a ₹4.8L engineering degree at DTU Delhi in pure financial terms.",
           "Placement rates should be interpreted carefully. 100% placement claims often include PPOs (Pre-Placement Offers) and student-driven placements alongside campus placements. The more meaningful metric is: what percentage of students received job offers through the college placement cell, and what was the median (not average) package to eliminate outlier impact from a few high-paying offers.",
         ]}
         colleges={colleges}

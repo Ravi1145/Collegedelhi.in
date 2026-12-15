@@ -106,7 +106,7 @@ const faqs = [
   {
     question: "Does FMS Delhi have management quota or direct admission?",
     answer:
-      "No. FMS Delhi (Faculty of Management Studies, Delhi University) does NOT offer management quota admission. All seats are filled through CAT merit — requiring 98+ CAT percentile plus strong PI/WAT performance. FMS Delhi is a government central university program with ₹2.43L total fees and ₹32 LPA average placement. There is no direct/backdoor admission route.",
+      "No. FMS Delhi (Faculty of Management Studies, Delhi University) does NOT offer management quota admission. All seats are filled through CAT merit — requiring 98+ CAT percentile plus strong PI/WAT performance. FMS Delhi is a government central university program with ₹2.8L total fees and ₹32 LPA average placement. There is no direct/backdoor admission route.",
   },
   {
     question: "What is the fee for MBA in Delhi through direct admission?",

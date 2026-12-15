@@ -44,8 +44,8 @@ const topEngineeringColleges = [
 ]
 
 const topMBAColleges = [
-  { rank: 1, name: "FMS Delhi", fees: "₹2.43L total", placement: "₹32 LPA avg", exam: "CAT 99+ %ile" },
-  { rank: 2, name: "MDI Gurgaon", fees: "₹22.5L total", placement: "₹26 LPA avg", exam: "CAT 97+ %ile" },
+  { rank: 1, name: "FMS Delhi", fees: "₹2.8L total", placement: "₹32 LPA avg", exam: "CAT 99+ %ile" },
+  { rank: 2, name: "MDI Gurgaon", fees: "₹26.55L total", placement: "₹26 LPA avg", exam: "CAT 97+ %ile" },
   { rank: 3, name: "BIMTECH Delhi", fees: "₹14L–₹18L total", placement: "₹18 LPA avg", exam: "SNAP 50+ %ile" },
   { rank: 4, name: "IMI Delhi", fees: "₹22L total", placement: "₹17 LPA avg", exam: "CAT / MAT / CMAT" },
   { rank: 5, name: "Fore School Delhi", fees: "₹16.5L total", placement: "₹12 LPA avg", exam: "CAT / MAT / CMAT" },
@@ -62,11 +62,11 @@ const faqs = [
   },
   {
     question: "Which has a better return on investment — Engineering or MBA in Delhi?",
-    answer: "Government engineering colleges offer the best ROI: DTU Delhi total fee ₹4–7L → ₹12 LPA average placement = break-even in 6 months. For MBA, Jaipuria Institute of Management Noida (₹4.2–6.5L total, ₹7.2 LPA avg) offers the best ROI. FMS Delhi (₹2.43L fees, ₹32 LPA avg) has the best MBA ROI, but needs a 99+ CAT percentile. Avoid deemed private engineering colleges with ₹16–20L total fees and only ₹5–7 LPA placements.",
+    answer: "Government engineering colleges offer the best ROI: DTU Delhi total fee ₹4–7L → ₹12 LPA average placement = break-even in 6 months. For MBA, Jaipuria Institute of Management Noida (₹4.2–6.5L total, ₹7.2 LPA avg) offers the best ROI. FMS Delhi (₹2.8L fees, ₹32 LPA avg) has the best MBA ROI, but needs a 99+ CAT percentile. Avoid deemed private engineering colleges with ₹16–20L total fees and only ₹5–7 LPA placements.",
   },
   {
     question: "What are the fees for engineering vs MBA in Delhi?",
-    answer: "Engineering (4 years): Government (DTU Delhi) — ₹4–7L total. Autonomous (NSUT, IIIT Delhi) — ₹6–9L total. MBA (2 years): Budget (Suryadatta, Indira) — ₹3–6.5L total. Mid-range (Fore School Delhi, IMI Delhi) — ₹16.5–22L total. Premium (MDI Gurgaon) — ₹22.5L total. Government (FMS Delhi) — ₹2.43L total. Engineering has lower cost for equivalent quality institutions.",
+    answer: "Engineering (4 years): Government (DTU Delhi) — ₹4–7L total. Autonomous (NSUT, IIIT Delhi) — ₹6–9L total. MBA (2 years): Budget (Suryadatta, Indira) — ₹3–6.5L total. Mid-range (Fore School Delhi, IMI Delhi) — ₹16.5–22L total. Premium (MDI Gurgaon) — ₹26.55L total. Government (FMS Delhi) — ₹2.8L total. Engineering has lower cost for equivalent quality institutions.",
   },
   {
     question: "Which entrance exam is harder — JEE Main or CAT?",

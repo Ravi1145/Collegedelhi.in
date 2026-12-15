@@ -6,6 +6,9 @@ import { getAllCutoffParams } from "@/data/cutoffs"
 import { SITE_URL } from "@/lib/site"
 import { ROADMAPS } from "@/data/roadmaps"
 import { getListingPageSlugs } from "@/lib/cms"
+import { isDuplicateCollege } from "@/lib/collegeLink"
+import { isThinCourse } from "@/lib/courseDepth"
+import { listGuides } from "@/lib/editorial"
 
 const BASE_URL = SITE_URL
 
@@ -26,7 +29,8 @@ async function records(resource: "colleges" | "blogs" | "exams" | "courses"): Pr
     if (!res.ok) throw new Error(`sitemap: ${resource} unavailable`)   // better a retry by Google than a half-empty map
     const { data, totalPages } = await res.json()
     for (const r of data as { slug: string; updatedAt?: string }[])
-      if (!r.slug.includes("test")) out.push({ url: `${BASE_URL}/${resource === "blogs" ? "blog" : resource}/${r.slug}`, lastModified: r.updatedAt ? new Date(r.updatedAt) : CONTENT_DATE })
+      if (!r.slug.includes("test") && !(resource === "colleges" && isDuplicateCollege(r.slug))
+        && !(resource === "courses" && isThinCourse({ ...staticCourses.find((c) => c.slug === r.slug), ...r }))) out.push({ url: `${BASE_URL}/${resource === "blogs" ? "blog" : resource}/${r.slug}`, lastModified: r.updatedAt ? new Date(r.updatedAt) : CONTENT_DATE })
     if (page >= (totalPages ?? 1)) break
   }
   return out
@@ -68,9 +72,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     records("colleges"), records("blogs"), records("exams"), records("courses"),
   ])
   const known = new Set(courseRows.map(r => r.url))
+  // Blog posts written as repo guides (src/content/blog) and not yet in the database
+  const blogUrls = new Set(blogPages.map(r => r.url))
+  const fileBlogPages = (await listGuides("blog"))
+    .map(({ slug, guide }) => ({ url: `${BASE_URL}/blog/${slug}`, lastModified: new Date(guide.lastChecked) }))
+    .filter(r => !blogUrls.has(r.url))
   const coursePages = [
     ...courseRows,
-    ...staticCourses.map(c => ({ url: `${BASE_URL}/courses/${c.slug}`, lastModified: CONTENT_DATE })).filter(r => !known.has(r.url)),
+    ...staticCourses.filter(c => !isThinCourse(c)).map(c => ({ url: `${BASE_URL}/courses/${c.slug}`, lastModified: CONTENT_DATE })).filter(r => !known.has(r.url)),
   ]
 
   // Delhi SEO landing pages
@@ -156,13 +165,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/mba-in-marketing-delhi`,                     lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/mba-in-operations-delhi`,                    lastModified: CONTENT_DATE },
     // College-specific MBA pages
-    { url: `${BASE_URL}/lbsim-delhi`,                                lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/amity-university-mba-delhi`,                 lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/jamia-millia-islamia-mba-delhi`,             lastModified: CONTENT_DATE },
-    { url: `${BASE_URL}/fore-school-management-delhi`,               lastModified: CONTENT_DATE },
-    { url: `${BASE_URL}/iift-delhi`,                                 lastModified: CONTENT_DATE },
-    { url: `${BASE_URL}/mdi-gurgaon`,                                lastModified: CONTENT_DATE },
-    { url: `${BASE_URL}/imt-ghaziabad`,                              lastModified: CONTENT_DATE },
     // MBA comparison pages
     { url: `${BASE_URL}/fms-delhi-vs-iift-delhi`,                    lastModified: CONTENT_DATE },
     // New gap pages vs competitors
@@ -251,7 +255,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const orphanPages: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/dtu-delhi`,                      lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/iit-delhi`,                      lastModified: CONTENT_DATE },
-    { url: `${BASE_URL}/fms-delhi`,                      lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/fms-vs-imi-delhi`,               lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/imi-delhi-vs-fore`,              lastModified: CONTENT_DATE },
     { url: `${BASE_URL}/imi-delhi-vs-lbsim`,             lastModified: CONTENT_DATE },
@@ -285,7 +288,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const roadmapPages: MetadataRoute.Sitemap = ROADMAPS.map(r => ({ url: `${BASE_URL}/roadmap/${r.slug}`, lastModified: CONTENT_DATE }))
 
-  const all = [...staticPages, ...roadmapPages, ...seoPages, ...ncrPages, ...universityPages, ...newPages, ...orphanPages, ...comparisonPages, ...cutoffExamPages, ...cutoffCollegePages, ...collegePages, ...listingPages, ...blogPages, ...examPages, ...coursePages]
+  const all = [...staticPages, ...roadmapPages, ...seoPages, ...ncrPages, ...universityPages, ...newPages, ...orphanPages, ...comparisonPages, ...cutoffExamPages, ...cutoffCollegePages, ...collegePages, ...listingPages, ...blogPages, ...fileBlogPages, ...examPages, ...coursePages]
 
   // Leave out anything that redirects (admin rules and next.config) and never list a URL twice
   const moved = new Set([...(await getRedirects()).map(r => r.from), ...CONFIG_REDIRECTS])

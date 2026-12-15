@@ -42,7 +42,7 @@ const faqs = [
   { question: "Which is the best MBA college in Noida in 2026?", answer: "Jaipuria Institute of Management Noida is the best autonomous MBA/PGDM college in Noida — NAAC A, ₹9 LPA average placement, ₹10L–14L fees. Amity Business School is the largest (NAAC A+, ₹10 LPA avg, ₹12L–18L fees). For best ROI, GL Bajaj (NAAC A+, ₹7 LPA avg, ₹5L–8L fees) and IMS Ghaziabad offer excellent value. Near-Noida options: MDI Gurgaon and IMI Delhi have better placements but higher fees and CAT cutoffs." },
   { question: "What CAT percentile is needed for MBA colleges in Noida?", answer: "CAT cutoffs for Noida MBA colleges: Jaipuria Noida — 70-80 percentile. Amity Business School — 60-75 percentile (own GSAT also accepted). IMS Ghaziabad — 65-75 percentile. IILM — 65-75 percentile. GL Bajaj — 60-70 percentile. Galgotias University MBA — 50-65 percentile. NIET MBA — 50-60 percentile. Noida MBA colleges are significantly more accessible than FMS Delhi (99+) or MDI Gurgaon (96+)." },
   { question: "What is the total MBA fee at Noida colleges?", answer: "Total MBA/PGDM fees for 2-year programs at Noida colleges 2026: Amity Business School — ₹12L–18L. Jaipuria Noida — ₹10L–14L. IILM — ₹8L–12L. IMS Ghaziabad — ₹7L–10L. GL Bajaj — ₹5L–8L. Galgotias University — ₹5L–8L. Sharda University — ₹4L–7L. NIET MBA — ₹3L–5L. Education loans available through SBI and HDFC Credila for all these institutions." },
-  { question: "Is MBA from Amity University Noida worth it?", answer: "Amity Business School's MBA/PGDM is worth it for students who can't get into FMS or MDI: ₹10 LPA average placement against ₹12L–18L total fees gives a payback period of about 18 months. Top recruiters include KPMG, Deloitte, Cognizant, Amazon, and Paytm. However, for ₹12L+ fees, students should weigh whether MDI Gurgaon (₹22.5L fees, ₹26 LPA avg) gives better long-term ROI." },
+  { question: "Is MBA from Amity University Noida worth it?", answer: "Amity Business School's MBA/PGDM is worth it for students who can't get into FMS or MDI: ₹10 LPA average placement against ₹12L–18L total fees gives a payback period of about 18 months. Top recruiters include KPMG, Deloitte, Cognizant, Amazon, and Paytm. However, for ₹12L+ fees, students should weigh whether MDI Gurgaon (₹26.55L fees, ₹26 LPA avg) gives better long-term ROI." },
   { question: "Which is better — Jaipuria Noida or Amity Business School for MBA?", answer: "Jaipuria Noida is better overall: lower fees (₹10L–14L vs ₹12L–18L at Amity) with similar or better placement outcomes at top companies. Jaipuria has a more focused MBA culture and stronger alumni network in Delhi NCR corporate circle. Amity wins on brand recognition internationally and program diversity. For pure placement quality at lower cost, Jaipuria Noida is the better choice." },
 ]
 
@@ -128,9 +128,9 @@ export default function MBACollegesNoidaPage() {
         <div className="flex flex-wrap gap-2 mb-8">
           {[
             { label: "MBA Colleges Delhi 2026", href: "/mba-colleges-delhi" },
-            { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi" },
-            { label: "IIFT Delhi — MBA IB", href: "/iift-delhi" },
-            { label: "MDI Gurgaon — PGDM", href: "/mdi-gurgaon" },
+            { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi" },
+            { label: "IIFT Delhi — MBA IB", href: "/colleges/indian-institute-of-foreign-trade-delhi" },
+            { label: "MDI Gurgaon — PGDM", href: "/colleges/mdi-gurgaon-management-development-institute" },
             { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi" },
             { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi" },
             { label: "Executive MBA Delhi", href: "/executive-mba-delhi" },

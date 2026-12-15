@@ -6,9 +6,9 @@ import SEOLandingPage from "@/components/seo/SEOLandingPage"
 import { SITE_URL } from "@/lib/site"
 
 export const generateMetadata = staticMetadata({
-  title: "6 Best MBA HR Colleges in Delhi NCR 2026: Fees ₹2.4L–22L",
+  title: "6 Best MBA HR Colleges in Delhi NCR 2026: Fees ₹2.8L–22L",
   absoluteTitle: true,
-  description: "6 MBA HR colleges in Delhi NCR: MDI PGDM-HRM, FMS, IMI, LBSIM, BIMTECH, Amity. Fees ₹2.4L–₹22L total, HR avg packages ₹7–20 LPA. Compare cutoffs.",
+  description: "6 MBA HR colleges in Delhi NCR: MDI PGDM-HRM, FMS, IMI, LBSIM, BIMTECH, Amity. Fees ₹2.8L–₹22L total, HR avg packages ₹7–20 LPA. Compare cutoffs.",
   path: "/mba-in-hr-delhi",
   keywords: [
     "mba in hr colleges in delhi",
@@ -30,7 +30,7 @@ export const revalidate = 300
 
 const colleges = [
   { name: "MDI Gurgaon — PGDM-HRM (Human Resource Management)", location: "MG Road, Gurgaon, Haryana", naac: "A+", fees: "₹21L total", placement: "₹20 LPA avg", slug: "mdi-gurgaon-management-development-institute" },
-  { name: "FMS Delhi — MBA (HR Elective Track)", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.43L total", placement: "₹32 LPA avg (all tracks)", slug: "fms-delhi" },
+  { name: "FMS Delhi — MBA (HR Elective Track)", location: "University Enclave, North Delhi", naac: "A++", fees: "₹2.8L total", placement: "₹32 LPA avg (all tracks)", slug: "fms-delhi" },
   { name: "IMI Delhi — PGDM (HR Specialization)", location: "Qutab Institutional Area, Delhi", naac: "A+", fees: "₹22L total", placement: "₹17 LPA avg", slug: "imi-delhi-international-management-institute" },
   { name: "LBSIM Delhi — PGDM (HR)", location: "Rohini, North Delhi", naac: "A", fees: "₹12.5L total", placement: "₹10.5 LPA avg", slug: "lbsim-lal-bahadur-shastri-institute-management" },
   { name: "BIMTECH Greater Noida — PGDM (HR)", location: "Knowledge Park, Greater Noida", naac: "A", fees: "₹9.5L total", placement: "₹10 LPA avg", slug: "bimtech-birla-institute-management-technology-noida" },
@@ -38,7 +38,7 @@ const colleges = [
 ]
 
 const faqs = [
-  { q: "Which is the best college for MBA HR in Delhi?", a: "MDI Gurgaon PGDM-HRM is the best dedicated MBA in Human Resource Management in Delhi NCR — NIRF #9, NAAC A+, ₹20 LPA average placement with top HR recruiters including Hindustan Unilever, Deloitte, Accenture, and Amazon. FMS Delhi is the best overall MBA with excellent HR elective track at just ₹2.43L total fees. For dedicated HR programmes with accessible CAT cutoff: LBSIM Delhi (70–75 percentile) and BIMTECH Greater Noida (75+ percentile) are strong options." },
+  { q: "Which is the best college for MBA HR in Delhi?", a: "MDI Gurgaon PGDM-HRM is the best dedicated MBA in Human Resource Management in Delhi NCR — NIRF #9, NAAC A+, ₹20 LPA average placement with top HR recruiters including Hindustan Unilever, Deloitte, Accenture, and Amazon. FMS Delhi is the best overall MBA with excellent HR elective track at just ₹2.8L total fees. For dedicated HR programmes with accessible CAT cutoff: LBSIM Delhi (70–75 percentile) and BIMTECH Greater Noida (75+ percentile) are strong options." },
   { q: "What is the CAT cutoff for MBA HR in Delhi 2026?", a: "CAT 2026 cutoffs for MBA HR colleges in Delhi NCR: MDI Gurgaon PGDM-HRM — 92–95 percentile shortlist, 95+ final admission. FMS Delhi — 99+ percentile (all tracks combined). IMI Delhi — 85–90 percentile. LBSIM Delhi — 70–75 percentile. BIMTECH Greater Noida — 72–78 percentile. Amity Noida — own AUAT entrance (no CAT required). MDI PGDM-HRM has slightly lower CAT cutoff than MDI flagship PGDM." },
   { q: "What is the salary after MBA HR from Delhi colleges?", a: "Average salary after MBA HR from Delhi colleges 2024: MDI Gurgaon PGDM-HRM ₹20 LPA avg, IMI Delhi HR ₹17 LPA, LBSIM Delhi HR ₹9.5 LPA, BIMTECH HR ₹9 LPA. Top HR roles: HR Business Partner (MNC/Tech) ₹12–22 LPA, Talent Acquisition Manager ₹8–15 LPA, L&D Manager ₹10–18 LPA, CHRO track (10 years post MBA) ₹40–80 LPA. Tech companies (Google, Amazon, Microsoft) and FMCG (HUL, P&G) offer highest HR packages." },
   { q: "Is MBA HR better than MBA Finance or Marketing?", a: "MBA HR vs Finance/Marketing: HR offers stable, people-focused roles with ₹8–22 LPA range at mid-career. Finance peaks higher (₹25–50 LPA in IB) but is more volatile. Marketing is broader (any stream eligible) at ₹8–28 LPA. Choose HR if you want to work with people strategy, talent, and organizational culture — not financial models or brand campaigns. HR is the best MBA track for those targeting MNC Chief People Officer or HRBP roles. At MDI Gurgaon, PGDM-HRM is equally prestigious as the flagship PGDM." },
@@ -76,10 +76,10 @@ export default function MBAHRDelhiPage() {
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi" },
         ]}
         h1="Best MBA in HR Colleges in Delhi 2026"
-        subtitle="MBA Human Resource Management is a people-strategy specialization covering Talent Acquisition, L&D, HRBP, and Organizational Development. MDI Gurgaon's PGDM-HRM is India's top dedicated HR MBA. Compare HR MBA colleges in Delhi NCR — CAT cutoffs, fees ₹2.4L–₹21L, placements ₹7–20 LPA."
+        subtitle="MBA Human Resource Management is a people-strategy specialization covering Talent Acquisition, L&D, HRBP, and Organizational Development. MDI Gurgaon's PGDM-HRM is India's top dedicated HR MBA. Compare HR MBA colleges in Delhi NCR — CAT cutoffs, fees ₹2.8L–₹21L, placements ₹7–20 LPA."
         heroStats={[
           { value: "15+", label: "MBA HR Colleges Delhi NCR" },
-          { value: "₹2.4L–₹21L", label: "Total Fees" },
+          { value: "₹2.8L–₹21L", label: "Total Fees" },
           { value: "₹20 LPA", label: "MDI HRM Avg Placement" },
           { value: "92+ %ile", label: "MDI HRM CAT Cutoff" },
         ]}
@@ -87,7 +87,7 @@ export default function MBAHRDelhiPage() {
         introParagraphs={[
           "MBA in Human Resource Management (HRM) equips students for people-strategy roles — HR Business Partner, Talent Acquisition, Learning & Development, Compensation & Benefits, and Organizational Development. Delhi NCR is an ideal location for HR MBA students, with Google India, Amazon, Microsoft, Deloitte, Accenture, and HUL all having major HR teams within the NCR catchment.",
           "The best MBA HR college in Delhi NCR is MDI Gurgaon's PGDM-HRM — a dedicated 2-year programme with 60 seats, ₹21L total fees, and ₹20 LPA average placement. Unlike general MBA programmes where HR is one of many tracks, MDI PGDM-HRM is fully focused on people-management curriculum including Organizational Behaviour, Strategic HRM, Labour Law, and HR Analytics. CAT cutoff: 92–95 percentile.",
-          "For students targeting HR with a lower CAT score, LBSIM Delhi (70–75 percentile, ₹12.5L) and BIMTECH Greater Noida (72–78 percentile, ₹9.5L) offer strong HR PGDM programmes. FMS Delhi (₹2.43L total, CAT 99+ %ile) is the best overall MBA in Delhi where choosing HR electives in Year 2 still delivers ₹32 LPA average placement.",
+          "For students targeting HR with a lower CAT score, LBSIM Delhi (70–75 percentile, ₹12.5L) and BIMTECH Greater Noida (72–78 percentile, ₹9.5L) offer strong HR PGDM programmes. FMS Delhi (₹2.8L total, CAT 99+ %ile) is the best overall MBA in Delhi where choosing HR electives in Year 2 still delivers ₹32 LPA average placement.",
         ]}
         colleges={colleges}
         whyHeading="Why MBA HR in Delhi?"
@@ -112,8 +112,8 @@ export default function MBAHRDelhiPage() {
         ctaSubtext="Tell us your CAT percentile and target HR role (HRBP / Consulting / TA) — our counsellors will shortlist the best MBA HR colleges in Delhi NCR for your profile."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
-          { label: "MDI Gurgaon — PGDM-HRM", href: "/mdi-gurgaon", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
+          { label: "MDI Gurgaon — PGDM-HRM", href: "/colleges/mdi-gurgaon-management-development-institute", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in Marketing Delhi", href: "/mba-in-marketing-delhi", icon: "" },
           { label: "MBA in Operations Delhi", href: "/mba-in-operations-delhi", icon: "" },

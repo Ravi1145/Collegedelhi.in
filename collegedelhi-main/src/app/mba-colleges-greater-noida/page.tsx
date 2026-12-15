@@ -121,7 +121,7 @@ export default function MBACollegesGreaterNoidaPage() {
         ctaSubtext="Tell us your CAT/MAT percentile and target salary — our counsellors will shortlist the best Greater Noida MBA colleges matching your budget and career goals."
         relatedGuides={[
           { label: "MBA Colleges in Delhi 2026", href: "/mba-colleges-delhi", icon: "" },
-          { label: "FMS Delhi — ₹2.4L MBA", href: "/fms-delhi", icon: "" },
+          { label: "FMS Delhi — ₹2.8L MBA", href: "/colleges/faculty-of-management-studies-delhi", icon: "" },
           { label: "MBA in Finance Delhi", href: "/mba-in-finance-delhi", icon: "" },
           { label: "MBA in HR Delhi", href: "/mba-in-hr-delhi", icon: "" },
           { label: "MBA Colleges in Noida", href: "/mba-colleges-noida", icon: "" },

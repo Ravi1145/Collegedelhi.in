@@ -84,8 +84,8 @@ const scholarships = [
 ]
 
 const collegeFeeReduction = [
-  { college: "FMS Delhi (DU)", originalFee: "₹2.43L total", afterScholarship: "₹25K–₹45K", saving: "Up to ₹30K (already cheapest)", exam: "CAT 98+ %ile" },
-  { college: "MDI Gurgaon", originalFee: "₹22.5L total", afterScholarship: "₹15.5L–₹20.5L", saving: "Up to ₹2–7L", exam: "CAT 99+ %ile" },
+  { college: "FMS Delhi (DU)", originalFee: "₹2.8L total", afterScholarship: "₹25K–₹45K", saving: "Up to ₹30K (already cheapest)", exam: "CAT 98+ %ile" },
+  { college: "MDI Gurgaon", originalFee: "₹26.55L total", afterScholarship: "₹15.5L–₹20.5L", saving: "Up to ₹2–7L", exam: "CAT 99+ %ile" },
   { college: "IMI Delhi", originalFee: "₹22L total", afterScholarship: "From ₹20.5L", saving: "Up to ₹1.5L", exam: "CAT / MAT / CMAT" },
   { college: "Fore School Delhi", originalFee: "₹16.5L", afterScholarship: "From ₹14L", saving: "Up to ₹2.5L (Govt.)", exam: "CAT / MAT / CMAT" },
   { college: "Indira Institute", originalFee: "₹4.2L–₹6.5L", afterScholarship: "₹2L–₹4.5L", saving: "Up to ₹2.2L (Govt.)", exam: "CAT / MAT / CMAT" },
@@ -95,7 +95,7 @@ const collegeFeeReduction = [
 const faqs = [
   {
     question: "Which MBA college in Delhi gives the best scholarship?",
-    answer: "FMS Delhi (DU) already has ₹2.43L total fees — the best value by far. For scholarships at private colleges, IMI Delhi's Academic Excellence Fellowship (₹1.5L/yr) and MDI Gurgaon's need-cum-merit scholarship are significant. Government EBC/SC/ST scholarships at FORE School, BIMTECH, and LBSIM can reduce fees by 50%, bringing MBA cost below ₹5 lakh.",
+    answer: "FMS Delhi (DU) already has ₹2.8L total fees — the best value by far. For scholarships at private colleges, IMI Delhi's Academic Excellence Fellowship (₹1.5L/yr) and MDI Gurgaon's need-cum-merit scholarship are significant. Government EBC/SC/ST scholarships at FORE School, BIMTECH, and LBSIM can reduce fees by 50%, bringing MBA cost below ₹5 lakh.",
   },
   {
     question: "Can I get an MBA in Delhi for free with a scholarship?",
@@ -107,7 +107,7 @@ const faqs = [
   },
   {
     question: "Does FMS Delhi offer scholarship on CAT score?",
-    answer: "FMS Delhi (Faculty of Management Studies, Delhi University) already has ₹2.43L total fees — making it the most affordable top MBA in India without any scholarship. The college does provide merit scholarships to top CAT performers and reserved category students can also claim Delhi government scholarships additionally. FMS Delhi does NOT use SNAP — admission is through CAT only.",
+    answer: "FMS Delhi (Faculty of Management Studies, Delhi University) already has ₹2.8L total fees — making it the most affordable top MBA in India without any scholarship. The college does provide merit scholarships to top CAT performers and reserved category students can also claim Delhi government scholarships additionally. FMS Delhi does NOT use SNAP — admission is through CAT only.",
   },
   {
     question: "How to apply for MBA scholarship in Delhi 2026?",

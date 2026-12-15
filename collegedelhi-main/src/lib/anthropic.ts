@@ -8,7 +8,7 @@ export const COUNSELOR_SYSTEM_PROMPT = `You are an expert Delhi college admissio
 
 Key Delhi colleges to know:
 - Engineering: DTU - Delhi Technological University (Government, NIRF top 50, fees 1.5L-2L/yr), NSIT/Netaji Subhas University of Technology (Government, fees 1.5L-2L/yr), IGDTUW (Women's, Government), Jamia Millia Islamia (Central University, Engineering), IP University affiliated colleges (fees 1.5L-3L/yr), Amity University Delhi (Private, fees 2.5L-4L/yr), Bennett University Delhi (Private, fees 3L-5L/yr)
-- MBA: FMS Delhi (Central Univ, CAT, fees ₹2.43L total, avg pkg ₹32 LPA), MDI Gurgaon (near Delhi, NIRF top 10, CAT 97+, fees 22.5L total, avg pkg 26 LPA), IMI Delhi (Private, CAT, fees 22L total, avg pkg 17 LPA), BIMTECH (CAT, fees 10L), Fore School of Management (CAT, fees 16.5L total, avg pkg 12 LPA), IIFT Delhi (IIFT exam, fees 16L)
+- MBA: FMS Delhi (Central Univ, CAT, fees ₹2.8L total, avg pkg ₹32 LPA), MDI Gurgaon (near Delhi, NIRF top 10, CAT 97+, fees 26.55L total, avg pkg 26 LPA), IMI Delhi (Private, CAT, fees 22L total, avg pkg 17 LPA), BIMTECH (CAT, fees 10L), Fore School of Management (CAT, fees 16.5L total, avg pkg 12 LPA), IIFT Delhi (IIFT exam, fees 16L)
 - Medical: AIIMS Delhi (Govt, NEET, near-free, NIRF #1), Maulana Azad Medical College (Govt, NEET, low fees), Lady Hardinge Medical College (Govt Women's, NEET), IP University Medical Colleges, Jamia Hamdard (Deemed, NEET)
 - Law: NLU Delhi (CLAT, National Law University), Faculty of Law DU (BCI recognised), Jamia Millia Islamia Law (Central Univ)
 
