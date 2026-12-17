@@ -59,7 +59,7 @@ export async function listGuides(kind: GuideKind): Promise<{ slug: string; guide
 /** Words of written content in a guide, for checking it meets the content-depth target. */
 export function guideWords(g: Guide): number {
   const t = [g.summary, g.about, ...g.sections.flatMap((s) => [s.heading, s.answer, ...(s.paragraphs ?? []), ...(s.bullets ?? []), ...(s.steps ?? []), ...(s.table ? [s.table.caption, ...s.table.head, ...s.table.rows.flat()] : [])]), ...(g.faqs ?? []).flatMap((f) => [f.q, f.a])]
-  return t.filter(Boolean).join(" ").split(/\s+/).filter(Boolean).length
+  return t.filter(Boolean).join(" ").replace(/\]\(\/[^)\s]*\)/g, "]").split(/\s+/).filter(Boolean).length
 }
 
 const empty = (v: unknown) => v == null || v === "" || (Array.isArray(v) && v.length === 0) || (typeof v === "object" && !Array.isArray(v) && Object.keys(v as object).length === 0)
@@ -73,23 +73,28 @@ export function fillDetails(admin: CollegeDetails | undefined, guide: Guide | nu
 }
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+/** Escaped text with [label](/path) turned into links. Only site-internal paths are linked. */
+const rich = (s: string) => esc(s).replace(/\[([^\]]+)\]\((\/[A-Za-z0-9\-\/#?=_.]*)\)/g, (_m, label: string, href: string) => `<a href="${href}">${label}</a>`)
+/** Plain text with link syntax removed (FAQ answers feed the FAQ schema). */
+const plain = (s: string) => s.replace(/\[([^\]]+)\]\(\/[^)\s]*\)/g, "$1")
 
 /** A guide as blog-body HTML (all text escaped). FAQs use h2 + h3/p so the blog page builds its FAQ schema from them. */
 export function guideToHtml(g: Guide): string {
   const out: string[] = []
-  if (g.summary) out.push(`<p><strong>${esc(g.summary)}</strong></p>`)
+  if (g.summary) out.push(`<p><strong>${rich(g.summary)}</strong></p>`)
   for (const s of g.sections) {
     out.push(`<h2>${esc(s.heading)}</h2>`)
-    if (s.answer) out.push(`<p>${esc(s.answer)}</p>`)
-    for (const p of s.paragraphs ?? []) out.push(`<p>${esc(p)}</p>`)
-    if (s.bullets) out.push(`<ul>${s.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>`)
-    if (s.steps) out.push(`<ol>${s.steps.map((b) => `<li>${esc(b)}</li>`).join("")}</ol>`)
-    if (s.table) out.push(`<table>${s.table.caption ? `<caption>${esc(s.table.caption)}</caption>` : ""}<thead><tr>${s.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`)
+    if (s.answer) out.push(`<p>${rich(s.answer)}</p>`)
+    for (const p of s.paragraphs ?? []) out.push(`<p>${rich(p)}</p>`)
+    if (s.bullets) out.push(`<ul>${s.bullets.map((b) => `<li>${rich(b)}</li>`).join("")}</ul>`)
+    if (s.steps) out.push(`<ol>${s.steps.map((b) => `<li>${rich(b)}</li>`).join("")}</ol>`)
+    if (s.table) out.push(`<table>${s.table.caption ? `<caption>${esc(s.table.caption)}</caption>` : ""}<thead><tr>${s.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`)
   }
   if (g.faqs?.length) {
     out.push(`<h2>Frequently Asked Questions</h2>`)
-    for (const f of g.faqs) out.push(`<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
+    for (const f of g.faqs) out.push(`<h3>${esc(plain(f.q))}</h3><p>${esc(plain(f.a))}</p>`)
   }
+  if (g.related?.length) out.push(`<h2>Related guides on CollegeDelhi</h2><ul>${g.related.filter((r) => r.href.startsWith("/")).map((r) => `<li><a href="${esc(r.href)}">${esc(r.label)}</a></li>`).join("")}</ul>`)
   if (g.sources.length) out.push(`<h2>Sources</h2><ul>${g.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul>`)
   return out.join("\n")
 }
